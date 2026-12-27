@@ -1,0 +1,42 @@
+52 matches, 1794 arrivals, 38 pairs of contacts with two perpendicular walls within 0.5 s
+   2026 03_11-34_GROUP_PHASE_T gap 0.00 s, 0.35 and 0.47 m/s, slip left at wall 2:  81 % | not: seen, rolls, place, fast
+   2026 05_02-21_FRIENDLY_The_ gap 0.00 s, 1.52 and 1.89 m/s, slip left at wall 2:  87 % | not: seen, place
+   2026 02_20-48_GROUP_PHASE_R gap 0.00 s, 0.98 and 0.86 m/s, slip left at wall 2: 104 % | not: seen
+   2026 05_00-27_FRIENDLY_Wart gap 0.00 s, 0.36 and 0.47 m/s, slip left at wall 2:  81 % | not: seen, fast
+   2026 05_00-27_FRIENDLY_Wart gap 0.00 s, 0.88 and 0.91 m/s, slip left at wall 2:  95 % | not: seen, place
+   2025 17_19-32_GROUP_PHASE_R gap 0.01 s, 0.33 and 1.28 m/s, slip left at wall 2:  30 % | not: seen, fast
+   2025 19_18-59_ELIMINATION_P gap 0.01 s, 0.69 and 0.31 m/s, slip left at wall 2: 142 % | not: seen, place
+   2025 17_15-00_GROUP_PHASE_I gap 0.04 s, 1.70 and 2.28 m/s, slip left at wall 2:  86 % | usable
+   2025 19_21-32_ELIMINATION_P gap 0.06 s, 0.44 and 2.35 m/s, slip left at wall 2:   5 % | not: fast
+   2025 18_15-03_GROUP_PHASE_E gap 0.09 s, 1.60 and 1.44 m/s, slip left at wall 2:  83 % | not: robot
+   2025 19_15-29_ELIMINATION_P gap 0.10 s, 5.57 and 1.84 m/s, slip left at wall 2: 151 % | not: seen, rolls
+   2026 05_10-04_ELIMINATION_P gap 0.11 s, 1.74 and 2.02 m/s, slip left at wall 2:  56 % | usable
+   2025 16_20-42_FRIENDLY_TIGE gap 0.14 s, 0.90 and 3.89 m/s, slip left at wall 2:   0 % | not: seen
+   2025 20_15-31_ELIMINATION_P gap 0.17 s, 1.59 and 0.82 m/s, slip left at wall 2:  24 % | usable
+   2025 18_15-03_GROUP_PHASE_E gap 0.19 s, 1.04 and 1.63 m/s, slip left at wall 2:   0 % | usable
+   2025 18_18-31_ELIMINATION_P gap 0.23 s, 1.25 and 0.80 m/s, slip left at wall 2:   0 % | usable
+   2025 20_16-30_FRIENDLY_A-Te gap 0.23 s, 1.17 and 0.71 m/s, slip left at wall 2:   0 % | not: seen
+   2025 20_15-31_ELIMINATION_P gap 0.23 s, 1.72 and 4.08 m/s, slip left at wall 2:   5 % | no track over both contacts
+   2026 02_14-46_GROUP_PHASE_Z gap 0.30 s, 1.54 and 1.89 m/s, slip left at wall 2:   0 % | usable
+   2026 03_10-06_FRIENDLY_ER-F gap 0.31 s, 2.34 and 0.87 m/s, slip left at wall 2:  19 % | no track over both contacts
+   2025 19_21-30_ELIMINATION_P gap 0.31 s, 3.22 and 3.24 m/s, slip left at wall 2:  35 % | not: rolls
+   2026 04_10-29_ELIMINATION_P gap 0.33 s, 1.53 and 1.28 m/s, slip left at wall 2:   0 % | no track over both contacts
+   2025 18_20-00_ELIMINATION_P gap 0.34 s, 2.15 and 1.72 m/s, slip left at wall 2:   0 % | usable
+   2025 20_15-31_ELIMINATION_P gap 0.34 s, 0.87 and 0.57 m/s, slip left at wall 2:   0 % | not: robot, rolls
+   2025 18_19-02_GROUP_PHASE_T gap 0.34 s, 1.87 and 1.74 m/s, slip left at wall 2:   0 % | usable
+   2025 17_15-00_GROUP_PHASE_I gap 0.36 s, 0.28 and 0.34 m/s, slip left at wall 2:   0 % | not: seen, fast
+   2026 03_10-06_FRIENDLY_ER-F gap 0.38 s, 1.00 and 1.31 m/s, slip left at wall 2:   0 % | no track over both contacts
+   2026 05_00-27_FRIENDLY_Wart gap 0.38 s, 0.45 and 1.08 m/s, slip left at wall 2:   0 % | not: seen, fast
+   2025 18_15-03_GROUP_PHASE_E gap 0.40 s, 1.14 and 1.53 m/s, slip left at wall 2:   0 % | usable
+   2025 18_18-31_ELIMINATION_P gap 0.40 s, 2.38 and 1.06 m/s, slip left at wall 2:   0 % | not: seen
+   2026 02_14-46_GROUP_PHASE_Z gap 0.42 s, 1.45 and 0.67 m/s, slip left at wall 2:   0 % | usable
+   2025 18_15-03_GROUP_PHASE_E gap 0.43 s, 1.08 and 1.42 m/s, slip left at wall 2:   0 % | usable
+   2026 03_12-55_FRIENDLY_ER-F gap 0.44 s, 1.48 and 0.59 m/s, slip left at wall 2:   0 % | no track over both contacts
+   2025 20_15-31_ELIMINATION_P gap 0.47 s, 1.41 and 1.55 m/s, slip left at wall 2:   0 % | usable
+   2025 18_16-34_FRIENDLY_The_ gap 0.47 s, 1.47 and 0.95 m/s, slip left at wall 2:   0 % | not: robot
+   2026 02_20-48_GROUP_PHASE_R gap 0.48 s, 0.34 and 1.58 m/s, slip left at wall 2:   0 % | not: seen, rolls, fast
+   2026 04_10-29_ELIMINATION_P gap 0.49 s, 2.10 and 1.74 m/s, slip left at wall 2:   0 % | usable
+   2026 04_17-31_ELIMINATION_P gap 0.50 s, 1.14 and 2.14 m/s, slip left at wall 2:   0 % | usable
+usable (all rules): 14; usable and still sliding at wall 2 = corner balls: 3; sliding at wall 2 if every rule except the speed is dropped (upper bound): 11
+   gain and spread as in simulator C (32 mm, 43 mm): 12 corner balls for a power of 80 % = 198 matches at the strict rate, 54 at the upper bound
+   gain 25 mm, spread 70 mm (real balls scatter more): 49 corner balls for a power of 80 % = 841 matches at the strict rate, 229 at the upper bound
