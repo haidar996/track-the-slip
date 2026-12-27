@@ -48,10 +48,19 @@ python3 example.py      # a ball rolls to a wall and back; the filter forecasts 
 - **The match logs and parts of them.** The logs of the RoboCup Small Size League are public at
   <https://ssl.robocup.org/game-logs/>. We do not distribute them. The files we used are listed, with
   checksums for the files of the locked tests, in `docs/real_ball_match_files.csv`. The programs that read the wall hits are included.
-- **The planner of the catching tests.** It belongs to our study of self-occlusion:
-  <https://doi.org/10.5281/zenodo.25377639>.
+- **The planner of the catching tests.** It belongs to our other paper, *Grasping Moving Objects with One Fixed
+  Camera: A Preregistered Simulation Study of Self-Occlusion* (A. Hussein and H. Saad).
 - **The meshes of the robot arm** and the compiled libraries.
 - **The simulated launches.** The programs make them again.
 - **The manuscript.** `paper/check_numbers.py` needs it and therefore does not run from this repository alone.
 
 Locked programs are unchanged, so that their checksums still hold. Some of them contain absolute paths of our computer.
+
+## Authors
+
+- **Haidar Saad**: method, software (filter, simulators, evaluation), tests, analysis, writing
+- **Alaa Hussein**: software (planner), review and editing
+
+## License
+
+MIT, see `LICENSE`.
