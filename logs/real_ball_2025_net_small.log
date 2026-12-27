@@ -1,0 +1,12 @@
+   2026_90 seed 0: 67 hits, 23 for the epoch; validation 61.5 -> 44.4 mm, epoch 43 of 294
+   2026_90 seed 1: 67 hits, 23 for the epoch; validation 57.3 -> 41.0 mm, epoch 45 of 294
+   2026_90 seed 2: 68 hits, 22 for the epoch; validation 58.9 -> 41.2 mm, epoch 41 of 294
+2026_90 hits: network on the rolling filter [ 27.9  69.9 136.4], seeds at 0.5 s [69.3, 69.7, 70.6]; rolling [ 33.8  84.1 150.7]; ours [ 30.9  74.7 139.6] mm
+   ours against the network, 0.5 s: +4.8 [-0.2, +9.5], 2 of 17 matches
+   network against rolling, 0.5 s: -14.2 [-18.3, -10.4], 17 of 17 matches
+   2025_40 seed 0: 33 hits, 7 for the epoch; validation 41.0 -> 29.6 mm, epoch 37 of 440
+   2025_40 seed 1: 24 hits, 16 for the epoch; validation 124.3 -> 68.3 mm, epoch 93 of 880
+   2025_40 seed 2: 23 hits, 17 for the epoch; validation 99.1 -> 81.8 mm, epoch 54 of 880
+2025_40 hits: network on the rolling filter [ 27.5  83.8 140.6], seeds at 0.5 s [76.3, 70.5, 104.7]; rolling [ 33.1  94.  139. ]; ours [ 25.   65.3 119.7] mm
+   ours against the network, 0.5 s: -18.6 [-28.5, -9.5], 16 of 20 matches
+   network against rolling, 0.5 s: -10.2 [-21.5, +1.4], 17 of 20 matches

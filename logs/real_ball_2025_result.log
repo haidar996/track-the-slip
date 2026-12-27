@@ -1,0 +1,54 @@
+248 locked files checked, changed or missing: none
+evaluated 2026-12-26 12:56:29: 281 useful hits, wall offset -9.6 mm, double hits left out 0, errors that are no numbers 0
+
+mean error (mm), useful hits    0.2 s   0.5 s   1.0 s  | 0.5 s ahead: hit comes later, over the hit, after the hit  | sliding balls 0.2 / 0.5 / 1.0 s
+   rolling                      33.1    94.0   139.0  |    63.8    70.2   115.3  |    52.2   151.2   331.4
+   ours                         25.0    65.3   119.7  |    44.6    58.5    67.6  |    36.6   110.2   318.8
+   rolling + hop                32.4    93.7   141.4  |    63.4    70.8   114.6  |    51.2   150.8   328.6
+   extended                     24.0    63.0   120.0  |    38.6    58.5    65.4  |    34.2   108.1   281.8
+   rolling (2026)               39.6   107.6   182.9  |    71.2    93.9   126.0  |    60.5   161.9   324.9
+   ours (2026)                  30.4    79.7   157.9  |    60.4    80.9    79.1  |    47.2   131.9   294.4
+   rolling + hop (2026)         35.8   110.2   204.2  |    63.8   102.9   126.1  |    53.1   169.4   336.5
+   extended (2026)              32.0    82.1   164.0  |    52.0    84.1    84.2  |    47.8   142.6   272.7
+
+PRIMARY TEST, ours against rolling, 0.5 s ahead: CONFIRMED
+     94.0 ->   65.3 mm,  -28.8 [-34.1, -23.8], p = 1.4e-37, better in 250 of 279 hits and 20 of 20 matches
+   by match: 6 hits -36.8  29 hits -35.1  5 hits -18.2  12 hits -26.3  30 hits -23.0  6 hits -40.7  15 hits -28.6  18 hits -10.4  10 hits -44.0  20 hits -39.2  11 hits -15.1  10 hits -25.5  23 hits -22.9  19 hits -48.6  6 hits -53.7  10 hits -25.9  10 hits -21.2  13 hits -40.1  15 hits -15.4  11 hits -17.7
+
+SECONDARY TESTS (Holm over 4); free balls that still slide: 11 from 7 matches
+   1 extended against ours: confirmed (corrected p = 2.9e-02)
+        65.3 ->   63.0 mm,   -2.3 [-3.7, -0.8], p = 2.9e-02, better in 148 of 279 hits and 14 of 20 matches
+   2 extended against rolling + hop: confirmed (corrected p = 4.6e-37)
+        93.7 ->   63.0 mm,  -30.8 [-36.6, -25.2], p = 1.5e-37, better in 247 of 279 hits and 20 of 20 matches
+   3 ours against rolling, numbers of 2026: confirmed (corrected p = 9.8e-44)
+       107.6 ->   79.7 mm,  -27.9 [-31.7, -24.2], p = 2.4e-44, better in 258 of 279 hits and 20 of 20 matches
+   4 extended against ours, faster than 1.5 m/s: confirmed (corrected p = 2.6e-03)
+        91.1 ->   85.3 mm,   -5.8 [-9.2, -2.0], p = 1.3e-03, better in 80 of 126 hits and 13 of 20 matches
+
+ALSO REPORTED (no test)
+   0.2 s ahead: ours against rolling:   33.1 ->   25.0 mm,   -8.1 [-10.0, -6.5], p = 7.2e-28, better in 223 of 280 hits and 20 of 20 matches
+   0.5 s ahead: ours against rolling:   94.0 ->   65.3 mm,  -28.8 [-34.1, -23.8], p = 1.4e-37, better in 250 of 279 hits and 20 of 20 matches
+   1.0 s ahead: ours against rolling:  139.0 ->  119.7 mm,  -19.3 [-23.6, -13.7], p = 3.2e-17, better in 195 of 269 hits and 18 of 20 matches
+   0.2 s ahead: extended against ours:   25.0 ->   24.0 mm,   -1.0 [-1.5, -0.5], p = 4.0e-03, better in 156 of 280 hits and 15 of 20 matches
+   0.5 s ahead: extended against ours:   65.3 ->   63.0 mm,   -2.3 [-3.7, -0.8], p = 2.9e-02, better in 148 of 279 hits and 14 of 20 matches
+   1.0 s ahead: extended against ours:  119.7 ->  120.0 mm,   +0.3 [-2.4, +2.4], p = 7.0e-01, better in 130 of 269 hits and 9 of 20 matches
+   0.2 s ahead: extended against rolling + hop:   32.4 ->   24.0 mm,   -8.3 [-10.3, -6.7], p = 5.4e-28, better in 219 of 280 hits and 20 of 20 matches
+   0.5 s ahead: extended against rolling + hop:   93.7 ->   63.0 mm,  -30.8 [-36.6, -25.2], p = 1.5e-37, better in 247 of 279 hits and 20 of 20 matches
+   1.0 s ahead: extended against rolling + hop:  141.4 ->  120.0 mm,  -21.4 [-27.1, -15.1], p = 2.2e-15, better in 193 of 269 hits and 18 of 20 matches
+   0.2 s ahead: extended (2026) against ours (2026):   30.4 ->   32.0 mm,   +1.7 [+0.6, +2.7], p = 9.3e-01, better in 144 of 280 hits and 5 of 20 matches
+   0.5 s ahead: extended (2026) against ours (2026):   79.7 ->   82.1 mm,   +2.4 [-0.2, +4.9], p = 5.7e-01, better in 152 of 279 hits and 8 of 20 matches
+   1.0 s ahead: extended (2026) against ours (2026):  157.9 ->  164.0 mm,   +6.0 [+1.9, +10.1], p = 4.4e-02, better in 166 of 269 hits and 7 of 20 matches
+   0.2 s ahead: ours against ours (2026):   30.4 ->   25.0 mm,   -5.4 [-6.7, -3.9], p = 4.2e-19, better in 203 of 280 hits and 17 of 20 matches
+   0.5 s ahead: ours against ours (2026):   79.7 ->   65.3 mm,  -14.5 [-18.0, -10.3], p = 7.6e-22, better in 213 of 279 hits and 19 of 20 matches
+   1.0 s ahead: ours against ours (2026):  157.9 ->  119.7 mm,  -38.3 [-50.2, -27.0], p = 7.0e-23, better in 212 of 269 hits and 20 of 20 matches
+   0.2 s ahead: extended against extended (2026):   32.0 ->   24.0 mm,   -8.0 [-10.3, -5.5], p = 9.3e-19, better in 200 of 280 hits and 18 of 20 matches
+   0.5 s ahead: extended against extended (2026):   82.1 ->   63.0 mm,  -19.2 [-24.9, -12.9], p = 1.7e-19, better in 202 of 279 hits and 18 of 20 matches
+   1.0 s ahead: extended against extended (2026):  164.0 ->  120.0 mm,  -44.0 [-56.5, -31.6], p = 2.1e-21, better in 205 of 269 hits and 20 of 20 matches
+   0.5 s ahead, hit comes later: ours against rolling:   63.8 ->   44.6 mm,  -19.2 [-22.1, -15.1], p = 5.5e-35, better in 228 of 236 hits and 19 of 20 matches
+   0.5 s ahead, over the hit: ours against rolling:   70.2 ->   58.5 mm,  -11.8 [-14.4, -8.9], p = 1.9e-20, better in 207 of 275 hits and 19 of 20 matches
+   0.5 s ahead, after the hit: ours against rolling:  115.3 ->   67.6 mm,  -47.7 [-58.9, -38.2], p = 2.2e-33, better in 224 of 269 hits and 20 of 20 matches
+   sliding balls, 0.5 s: extended against ours:  110.2 ->  108.1 mm,   -2.1 [-20.7, +15.2], p = 3.5e-01, better in 6 of 10 hits and 3 of 6 matches
+   sliding balls, 0.5 s: ours against rolling:  151.2 ->  110.2 mm,  -41.0 [-72.8, -11.6], p = 9.8e-03, better in 9 of 10 hits and 5 of 6 matches
+   sliding balls, 0.5 s: extended against rolling + hop:  150.8 ->  108.1 mm,  -42.7 [-56.8, -31.4], p = 9.8e-04, better in 10 of 10 hits and 6 of 6 matches
+   sliding balls, 0.5 s: extended (2026) against rolling + hop (2026):  169.4 ->  142.6 mm,  -26.8 [-44.3, -4.2], p = 4.2e-02, better in 8 of 10 hits and 4 of 6 matches
+   0.5 s ahead, without the match with the most hits: ours against rolling:   92.7 ->   64.6 mm,  -28.1 [-34.0, -22.8], p = 2.5e-33, better in 223 of 250 hits and 19 of 19 matches

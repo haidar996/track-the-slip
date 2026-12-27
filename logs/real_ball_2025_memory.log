@@ -1,0 +1,37 @@
+forgets 0 87.6 r = 0.0
+forgets 1 87.9 r = 0.0
+forgets 2 87.8 r = 0.0
+learns r 0 69.4 r = 0.91
+learns r 1 69.0 r = 0.9
+learns r 2 69.6 r = 0.9
+check: r = 1 is the tested filter, largest difference (mm): 7.4e-12
+mean error (mm): ['0.2 s', '0.5 s', '1.0 s', 'hit comes later', 'over the hit', 'after the hit']
+   forgets        [ 30.2  87.5 156.3  50.8  71.1 105.2]
+   learns r       [ 25.   66.4 123.7  44.8  60.2  69.3]
+   rolling        [ 33.1  94.  139.   63.8  70.2 115.3]
+   ours, tested   [ 25.   65.3 119.7  44.6  58.5  67.6]
+   ours, tested against forgets, 0.2 s: -5.2 [-6.2, -4.3], 20 of 20 matches
+   ours, tested against forgets, 0.5 s: -22.2 [-25.2, -19.0], 20 of 20 matches
+   ours, tested against forgets, 1.0 s: -36.6 [-44.8, -26.8], 19 of 20 matches
+   ours, tested against forgets, hit comes later: -6.2 [-9.1, -2.9], 16 of 20 matches
+   ours, tested against forgets, over the hit: -12.6 [-15.2, -9.7], 19 of 20 matches
+   ours, tested against forgets, after the hit: -37.7 [-43.5, -32.1], 20 of 20 matches
+   forgets against rolling, 0.2 s: -2.9 [-4.1, -1.9], 17 of 20 matches
+   forgets against rolling, 0.5 s: -6.6 [-9.9, -3.6], 17 of 20 matches
+   forgets against rolling, 1.0 s: +17.4 [+11.5, +22.8], 1 of 20 matches
+   forgets against rolling, hit comes later: -13.0 [-15.4, -10.4], 19 of 20 matches
+   forgets against rolling, over the hit: +0.8 [-0.5, +2.1], 6 of 20 matches
+   forgets against rolling, after the hit: -10.1 [-16.3, -4.8], 17 of 20 matches
+   learns r against ours, tested, 0.2 s: -0.0 [-0.4, +0.3], 9 of 20 matches
+   learns r against ours, tested, 0.5 s: +1.1 [-0.4, +2.4], 5 of 20 matches
+   learns r against ours, tested, 1.0 s: +4.0 [+1.7, +6.5], 5 of 20 matches
+   learns r against ours, tested, hit comes later: +0.2 [-1.4, +1.4], 10 of 20 matches
+   learns r against ours, tested, over the hit: +1.8 [+0.8, +2.8], 6 of 20 matches
+   learns r against ours, tested, after the hit: +1.7 [+0.3, +3.4], 4 of 20 matches
+   ours, tested against rolling, 0.2 s: -8.1 [-10.0, -6.5], 20 of 20 matches
+   ours, tested against rolling, 0.5 s: -28.8 [-34.1, -23.8], 20 of 20 matches
+   ours, tested against rolling, 1.0 s: -19.3 [-23.6, -13.7], 18 of 20 matches
+   ours, tested against rolling, hit comes later: -19.2 [-22.1, -15.1], 19 of 20 matches
+   ours, tested against rolling, over the hit: -11.8 [-14.4, -8.9], 19 of 20 matches
+   ours, tested against rolling, after the hit: -47.7 [-58.9, -38.2], 20 of 20 matches
+exit 0

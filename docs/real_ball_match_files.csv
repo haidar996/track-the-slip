@@ -1,0 +1,55 @@
+event,use,path on the public server,bytes,useful wall hits,sha256 (empty = not stored)
+RoboCup 2026,writing the programs,/gamelogs/2026/robocup/div-a/2026-07-02_09-16_GROUP_PHASE_TIGERs_Mannheim-vs-Ri-one.log.gz,194519950,,
+RoboCup 2026,learning,/gamelogs/2026/robocup/friendly/2026-07-01_11-45_FRIENDLY_Warthog_Robotics-vs-UBC_Thunderbots.log.gz,165182267,,
+RoboCup 2026,learning,/gamelogs/2026/robocup/div-b/2026-07-02_18-17_GROUP_PHASE_Tritons_RCSC-vs-Delft_Mercurians.log.gz,52595442,,
+RoboCup 2026,learning,/gamelogs/2026/robocup/div-a/2026-07-02_21-42_GROUP_PHASE_KIKS-vs-RobôCin.log.gz,168093977,,
+RoboCup 2026,learning,/gamelogs/2026/robocup/div-a/2026-07-03_11-34_GROUP_PHASE_TIGERs_Mannheim-vs-RoboDragons.log.gz,205061230,,
+RoboCup 2026,learning,/gamelogs/2026/robocup/div-b/2026-07-03_14-14_ELIMINATION_PHASE_The_Bots-vs-TurtleRabbit.log.gz,135285683,,
+RoboCup 2026,learning,/gamelogs/2026/robocup/div-b/2026-07-04_09-56_ELIMINATION_PHASE_Warthog_Robotics-vs-RoboJackets.log.gz,98275977,,
+RoboCup 2026,learning,/gamelogs/2026/robocup/div-b/2026-07-04_10-29_ELIMINATION_PHASE_Delft_Mercurians-vs-ITAndroids.log.gz,145541348,,
+RoboCup 2026,learning,/gamelogs/2026/robocup/div-b/2026-07-04_17-30_ELIMINATION_PHASE_The_Bots-vs-TRAPS.log.gz,170782814,,
+RoboCup 2026,learning,/gamelogs/2026/robocup/friendly/2026-07-05_02-21_FRIENDLY_The_Bots-vs-Delft_Mercurians.log.gz,116979661,,
+RoboCup 2026,locked test,/gamelogs/2026/robocup/div-a/2026-07-02_14-46_GROUP_PHASE_ZJUNlict-vs-RobôCin.log.gz,254965728,28,dc075356de79bca950baf0291ef026cbb302fb9ef81350ee447eae7cc7ccfc3f
+RoboCup 2026,locked test,/gamelogs/2026/robocup/div-a/2026-07-05_10-04_ELIMINATION_PHASE_RobôCin-vs-ER-Force.log.gz,364264680,21,eb6fc7c73bc903fa5c67e17da8c95d2ea539d6ba8961c3551c741502fb9353ec
+RoboCup 2026,locked test,/gamelogs/2026/robocup/div-b/2026-07-03_10-04_GROUP_PHASE_NAMeC-vs-RoboJackets.log.gz,96721310,0,a0d370236567f2e988ded911ede0128c843fc245f857f60dcaaa035b2c5bbdcc
+RoboCup 2026,locked test,/gamelogs/2026/robocup/div-a/2026-07-04_17-31_ELIMINATION_PHASE_TIGERs_Mannheim-vs-ER-Force.log.gz,154884701,8,958cb9a6f0be8f061fca0991c08558a507835c62ba368176483b3d86b8f2ab92
+RoboCup 2026,locked test,/gamelogs/2026/robocup/div-b/2026-07-02_08-28_GROUP_PHASE_Robocup_Junior_SSL_Team-vs-RoboJackets.log.gz,153790571,2,09a0384ac1dce3eb771beaaf7120adf126f66788c3bbe23ee339d3c524a167ae
+RoboCup 2026,locked test,/gamelogs/2026/robocup/div-b/2026-07-04_08-30_ELIMINATION_PHASE_The_Bots-vs-SeeGoals.log.gz,247306637,15,43e9d5e6380a3d26e3f3cb4bf4d927ff3a38a87582d603811f4229f52d5aefc9
+RoboCup 2026,locked test,/gamelogs/2026/robocup/div-b/2026-07-02_13-47_GROUP_PHASE_Robocup_Junior_SSL_Team-vs-NAMeC.log.gz,65544288,0,099e8d6a0b9cb8699fd04bea98a6005870a718534793997d0b72c3fdf975fadd
+RoboCup 2026,locked test,/gamelogs/2026/robocup/friendly/2026-07-03_10-06_FRIENDLY_ER-Force-vs-Delft_Mercurians.log.gz,214538913,23,b24b91ccd712ebcf2f02771dd81a6d198b8a949fe49dbd0fa8bf16be2b437ad1
+RoboCup 2026,locked test,/gamelogs/2026/robocup/div-b/2026-07-04_12-59_ELIMINATION_PHASE_Delft_Mercurians-vs-TRAPS.log.gz,206857295,10,653451a6b1e213ed691a7c770876199c4b00e98cef2172171d5706175510a300
+RoboCup 2026,locked test,/gamelogs/2026/robocup/friendly/2026-07-03_12-55_FRIENDLY_ER-Force-vs-Delft_Mercurians.log.gz,117068866,9,534a14a7c80bb18e7e568be80b6bad36880c5fe9ac8bde77fb502204f1af6f75
+RoboCup 2026,locked test,/gamelogs/2026/robocup/div-a/2026-07-03_10-24_GROUP_PHASE_luhbots-vs-RobôCin.log.gz,48365273,0,c26cebd4b21e5187654658c4831b9866fefdb28f0e481ba652616221bee88c07
+RoboCup 2026,locked test,/gamelogs/2026/robocup/div-b/2026-07-03_14-40_ELIMINATION_PHASE_NAMeC-vs-GreenTea.log.gz,194495574,5,673d98708d80d27b687c18c2b85adb3e902fd96bfd2ecd6d864cd72b1ee40459
+RoboCup 2026,locked test,/gamelogs/2026/robocup/div-b/2026-07-04_15-59_ELIMINATION_PHASE_Warthog_Robotics-vs-ITAndroids.log.gz,138439341,27,fafbad788abbf4898b99c3dbe70855896407a636fc6b2638de8fdbe13dd88979
+RoboCup 2026,locked test,/gamelogs/2026/robocup/div-b/2026-07-05_11-33_ELIMINATION_PHASE_Warthog_Robotics-vs-TRAPS.log.gz,204745709,18,79d89c56622c7379a01ec3516a3c79382cf2e98b2ce209abe7c9d4df9e070360
+RoboCup 2026,locked test,/gamelogs/2026/robocup/div-b/2026-07-02_08-42_GROUP_PHASE_The_Bots-vs-GreenTea.log.gz,193300196,7,a94085a166f35a9d743d749521abebcdf2da76ad4e73c1565f2ca29f0cdf1933
+RoboCup 2026,locked test,/gamelogs/2026/robocup/div-b/2026-07-03_16-03_ELIMINATION_PHASE_UBC_Thunderbots-vs-TRAPS.log.gz,149304910,4,5ef9f8ae35c76e2557a31f90acab1ba49ee339263dc6f2111b7e5caa2aeaceca
+RoboCup 2026,locked test,/gamelogs/2026/robocup/div-a/2026-07-04_15-30_ELIMINATION_PHASE_RoboDragons-vs-KIKS.log.gz,373131186,15,08884b99e5a283baa6e60b26db5482f2f1bf616ed8126cac57b456473ff1077d
+RoboCup 2026,locked test,/gamelogs/2026/robocup/friendly/2026-07-05_00-27_FRIENDLY_Warthog_Robotics-vs-Delft_Mercurians.log.gz,127111214,24,5a985688e0f361bd22a04f66da3b81f550253c52d02fb69a357e6f60fc222eb4
+RoboCup 2026,locked test,/gamelogs/2026/robocup/div-a/2026-07-02_20-48_GROUP_PHASE_RoboDragons-vs-ER-Force.log.gz,309635074,3,89e8f24eaed35d1cc2aadf6b82a6647ff3896149783bdf99f853493ca9f2f367
+RoboCup 2026,locked test,/gamelogs/2026/robocup/div-b/2026-07-03_17-34_ELIMINATION_PHASE_The_Bots-vs-ITAndroids.log.gz,132894998,23,c73037f312dd2aa232c999a9d8afdb02f2ff548ae5295d82fc0f33541432c019
+RoboCup 2025,format check,/gamelogs/2025/robocup/friendly/2025-07-16_20-12_FRIENDLY_Delft_Mercurians-vs-RoboDragons.log.gz,54440721,4,16ded1d7572efc1c85179a752b6fae47eecd14543a03ba42d2362353f6a9c2c0
+RoboCup 2025,learning,/gamelogs/2025/robocup/div-b/2025-07-17_12-07_UNKNOWN_MATCH_The_Bots-vs-A-Team.log.gz,198059770,7,ffb0af448bb3b1db797a6130cc424078a961fe4c255f53606d2cbdec95731111
+RoboCup 2025,learning,/gamelogs/2025/robocup/div-a/2025-07-20_15-31_ELIMINATION_PHASE_TIGERs_Mannheim-vs-ZJUNlict.log.gz,293740092,17,36441db553898e30e595bea2929f04b77ae3674149b2643503536787603e9473
+RoboCup 2025,learning,/gamelogs/2025/robocup/div-b/2025-07-18_18-31_ELIMINATION_PHASE_RoboJackets-vs-ITAndroids.log.gz,118451223,16,65ddd3294c94a35eb618c836c4d09fbbf1cbb644b42512f01f46d8c936fca4cc
+RoboCup 2025,locked test,/gamelogs/2025/robocup/div-a/2025-07-18_19-02_GROUP_PHASE_TIGERs_Mannheim-vs-ZJUNlict.log.gz,256737057,11,00de41e6254359fa3810a275b9de15a8cb1b069893f6019272174ab12f1cb234
+RoboCup 2025,locked test,/gamelogs/2025/robocup/div-a/2025-07-17_19-32_GROUP_PHASE_RobôCin-vs-TIGERs_Mannheim.log.gz,283266539,30,80e8ab1a8cbaefacbefea2ec2dcafb5eb079af817d62247dcc64d61a74467e4d
+RoboCup 2025,locked test,/gamelogs/2025/robocup/div-b/2025-07-19_21-30_ELIMINATION_PHASE_Warthog_Robotics-vs-RoboJackets.log.gz,134882758,14,e0bce89a6d4cfe29ce876ee9a6ccf3ace12d82142a020f8a66d26209a69aede1
+RoboCup 2025,locked test,/gamelogs/2025/robocup/friendly/2025-07-18_16-34_FRIENDLY_The_Bots-vs-TIGERs_Mannheim.log.gz,123935404,20,6e33de128d89ad71ee7e52c23580d186467df4f6f7c5721ac3b38dd2fe1b8e32
+RoboCup 2025,locked test,/gamelogs/2025/robocup/div-b/2025-07-19_17-02_ELIMINATION_PHASE_Warthog_Robotics-vs-RoboFEI.log.gz,149914669,6,5e504cf9d8abf32d1c9238c4a50558135b171339d222f81b165449ab1f138f08
+RoboCup 2025,locked test,/gamelogs/2025/robocup/div-b/2025-07-17_15-00_GROUP_PHASE_ITAndroids-vs-RoboFEI.log.gz,139948446,30,452c583325a127d87f49fc16ad2b66dce2d8864c91ab66e767dc40401cb1f4ff
+RoboCup 2025,locked test,/gamelogs/2025/robocup/friendly/2025-07-16_20-42_FRIENDLY_TIGERs_Mannheim-vs-RobôCin.log.gz,135881305,6,2084436dc2f63e30b2f85add7350242f3507239220cde230496271db91c7b47f
+RoboCup 2025,locked test,/gamelogs/2025/robocup/div-b/2025-07-18_20-00_ELIMINATION_PHASE_Delft_Mercurians-vs-RoboFEI.log.gz,162315472,10,cd1f250df3d2581bb87b49bfab9af13435f3645609230f945818f889884682e8
+RoboCup 2025,locked test,/gamelogs/2025/robocup/div-a/2025-07-18_21-29_GROUP_PHASE_ER-Force-vs-RobôCin.log.gz,369474437,23,4575d2e648b95dac56169fd37c69c109cbc168b9443abaa8df0820616d7f4bee
+RoboCup 2025,locked test,/gamelogs/2025/robocup/div-a/2025-07-19_17-10_ELIMINATION_PHASE_TIGERs_Mannheim-vs-ZJUNlict.log.gz,266759256,10,7a76c5df0714f09e6fed744392a17f2cc2105d705cf44985eeadf8428e5eaeea
+RoboCup 2025,locked test,/gamelogs/2025/robocup/div-b/2025-07-19_18-59_ELIMINATION_PHASE_The_Bots-vs-ITAndroids.log.gz,75097015,10,f047560d190ca2654cee9fe4cd5380dd87512e3357cd057f2ef919989b75d224
+RoboCup 2025,locked test,/gamelogs/2025/robocup/div-b/2025-07-17_18-00_GROUP_PHASE_RoboFEI-vs-A-Team.log.gz,172244109,12,ad2dcbcae0587297a3c1c9b968b39e59c3af7949b021b727f4fb5ffbe9b0db0b
+RoboCup 2025,locked test,/gamelogs/2025/robocup/div-b/2025-07-17_16-34_GROUP_PHASE_Delft_Mercurians-vs-Sysmic_Robotics.log.gz,134193432,5,9237009f9d9bbdff942ee2b6ac127ff282d6c85bd9387143d4c1a581dc907c26
+RoboCup 2025,locked test,/gamelogs/2025/robocup/div-a/2025-07-17_21-33_GROUP_PHASE_RoboDragons-vs-ZJUNlict.log.gz,260364374,15,33008c5d1020c55e71b2716cdb1b319c785bc45d04a797fa6af6be62097e7324
+RoboCup 2025,locked test,/gamelogs/2025/robocup/div-a/2025-07-19_21-32_ELIMINATION_PHASE_RobôCin-vs-RoboDragons.log.gz,289379994,15,b417181e93256ac3226c09b175a5f037086b3b8909fe02212f2f164e1f779181
+RoboCup 2025,locked test,/gamelogs/2025/robocup/div-b/2025-07-17_19-35_GROUP_PHASE_RoboJackets-vs-Sysmic_Robotics.log.gz,106339991,6,777e745fbb3085b7602bdb1303337592a5c38fc4efc08ccdf81e6df5f3708979
+RoboCup 2025,locked test,/gamelogs/2025/robocup/div-b/2025-07-18_16-32_GROUP_PHASE_RoboJackets-vs-Delft_Mercurians.log.gz,156015845,10,ee535f8180e70f859939ce54c26a0148965a3a8b507fbcc14bcbaaea79971068
+RoboCup 2025,locked test,/gamelogs/2025/robocup/friendly/2025-07-20_16-30_FRIENDLY_A-Team-vs-RoboDragons.log.gz,85950875,11,27e1d792a60a301740913b90d7d5c6dd38d6337967155673ea549dcddaf92ac0
+RoboCup 2025,locked test,/gamelogs/2025/robocup/div-b/2025-07-19_15-29_ELIMINATION_PHASE_RoboJackets-vs-Delft_Mercurians.log.gz,126834876,19,ac2c92ae6ba1900a6b851c68706de93431f7938441264fc31358bac7f79c4946
+RoboCup 2025,locked test,/gamelogs/2025/robocup/div-a/2025-07-18_15-03_GROUP_PHASE_ER-Force-vs-ZJUNlict.log.gz,203042897,18,4d863b65de3b6824ca7b3d1dc643d53838f11e25a7ef0ddbc67559439543bbd0

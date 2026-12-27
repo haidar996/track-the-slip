@@ -1,0 +1,12 @@
+"""ONE test on the free balls that still slide before the wall, matches of the first real-ball test.  Rules: docs/sliding_test_design.md.   python3 -W ignore -B experiments/real_ball_2025/sliding.py"""
+import sys; sys.dont_write_bytecode = True; sys.argv = sys.argv[:1]
+import test25 as Q, numpy as np, json, time
+assert not Q.changed(); f, out = Q.T.NEW, Q.ROOT / "outputs/real_ball_sliding"; assert not (out / "result.json").exists(), "evaluated already, and this is done only once"
+k = sorted(p.stem for p in (f / "fits").glob("2026-*.npz")); H, cam, kind, _ = Q.hits(f, k, 12.0, out / "tmp"); old = Q.old_hits(out / "tmp_old")[0]; ok = Q.T.once(H, old) & (kind == 1); H = [h for h, x in zip(H, ok) if x]; cam = cam[ok]; m = np.array([h["match"] for h in H]); Q.RD.OFFSET = 12.0
+E, _, bad = Q.errors(H, cam, {"": Q.NEW / "learned_2026"}); R = {}; c = lambda a, b, j=1: Q.compare(E[a][:, j], E[b][:, j], m)
+R["1"], R["2"] = c("extended", "rolling + hop"), c("extended", "ours"); p = [R["1"]["p"], R["2"]["p"]]; o = np.argsort(p); h = [0, 0]; h[o[0]] = min(1, 2 * p[o[0]]); h[o[1]] = max(h[o[0]], p[o[1]])
+line = lambda x: f"{x['b']:.1f} -> {x['a']:.1f} mm, {x['difference']:+.1f} [{x['low']:+.1f}, {x['high']:+.1f}], p = {x['p']:.2g}, better in {x['hits_better']} of {x['hits']} balls and {x['matches_better']} of {x['matches']} matches"
+print(f"{time.strftime('%F %T')}: {len(H)} free sliding balls from {len(set(m))} matches, errors that are no numbers {bad}"); [print(f"   {n:14s}", np.nanmean(e, 0).round(1), "mm at 0.2 / 0.5 / 1.0 s") for n, e in E.items()]
+for i, (n, t) in enumerate((("1", "extended against rolling + hop"), ("2", "extended against ours"))): R[n].update(holm=float(h[i]), confirmed=bool(h[i] < .05 and R[n]["high"] < 0)); print(f"TEST {n}, {t}: {'CONFIRMED' if R[n]['confirmed'] else 'NOT CONFIRMED'} (corrected p = {h[i]:.2g})\n   {line(R[n])}\n   by match:", "  ".join(f"{a}: {b:+.0f}" for a, b in R[n]["by_match"].values()))
+print("no tests:"); [print(f"   {a} against {b}, {t} s: {line(c(a, b, j))}") for a, b in (("ours", "rolling"), ("extended", "rolling + hop"), ("extended", "ours")) for j, t in enumerate(Q.HS)]
+out.mkdir(exist_ok=True); np.savez(out / "result.npz", match=m, **E); (out / "result.json").write_text(json.dumps(dict(evaluated=time.strftime("%F %T"), balls=len(H), means={n: np.nanmean(e, 0).tolist() for n, e in E.items()}, tests=R, ours_rolling=c("ours", "rolling")), indent=1))

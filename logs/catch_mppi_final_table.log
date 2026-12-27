@@ -1,0 +1,12 @@
+500 launches; 155 balls lifted with perfect knowledge, 49 of them while still rolling (ball speed 0.13 / 0.30 / 0.45 m/s = 5 / 50 / 95 %): these launches count
+method                   lifted in motion           draws  lifted at all  never closed  time to the grasp  hand - ball at the first closing  ball hidden before it  errors
+perfect knowledge                 100.0 %             100        100.0 %         0.0 %             2.98 s         1.5 mm (90 %   3.9)               0.10 s       0
+slip filter (ours)                 43.5 %    43 / 47 / 41         85.7 %        11.6 %             4.47 s         3.7 mm (90 %   8.8)               0.12 s       0
+rolling filter                     34.0 %    37 / 33 / 33         76.9 %        20.4 %             4.92 s         4.3 mm (90 %  10.3)               0.14 s       0
+IMM                                36.1 %    35 / 37 / 37         82.3 %        15.0 %             4.68 s         3.4 mm (90 %   8.7)               0.12 s       0
+KalmanNet                          30.6 %    35 / 29 / 29         68.0 %        29.3 %             5.49 s         5.5 mm (90 %  12.2)               0.13 s       0
+constant velocity                   4.1 %       6 / 2 / 4         26.5 %        62.6 %             7.99 s         9.8 mm (90 %  40.9)               0.21 s       0
+runs in which the arm touches itself: 1, the floor: 6
+slip filter (ours) against rolling filter, lifted in motion (points) - THE TEST: +9.52 [-2.04, +21.09], better in 20, worse in 12 launches, exact one-sided p = 0.07856
+slip filter (ours) against rolling filter, lifted at all (points): +8.84 [+2.72, +15.65], better in 13, worse in 4 launches, exact one-sided p = 0.01119
+slip filter (ours) against rolling filter, time to the grasp (s, never = 9): -0.45 [-0.90, -0.04], faster in 30, slower in 17 launches

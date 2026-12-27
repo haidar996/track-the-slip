@@ -1,0 +1,232 @@
+{
+ "2025-07-17_12-07_UNKNOWN_MATCH_The_Bots-vs-A-Team": {
+  "state": "done",
+  "number": 1,
+  "bytes": 198059770,
+  "sha256": "ffb0af448bb3b1db797a6130cc424078a961fe4c255f53606d2cbdec95731111",
+  "arrivals": 20,
+  "useful": 7,
+  "read": "2026-12-26 06:56:17",
+  "tries": 1
+ },
+ "2025-07-20_15-31_ELIMINATION_PHASE_TIGERs_Mannheim-vs-ZJUNlict": {
+  "state": "done",
+  "number": 2,
+  "bytes": 293740092,
+  "sha256": "36441db553898e30e595bea2929f04b77ae3674149b2643503536787603e9473",
+  "arrivals": 46,
+  "useful": 17,
+  "read": "2026-12-26 06:57:58",
+  "tries": 1
+ },
+ "2025-07-18_18-31_ELIMINATION_PHASE_RoboJackets-vs-ITAndroids": {
+  "state": "done",
+  "number": 3,
+  "bytes": 118451223,
+  "sha256": "65ddd3294c94a35eb618c836c4d09fbbf1cbb644b42512f01f46d8c936fca4cc",
+  "arrivals": 51,
+  "useful": 16,
+  "read": "2026-12-26 06:58:39",
+  "tries": 1
+ },
+ "2025-07-18_19-02_GROUP_PHASE_TIGERs_Mannheim-vs-ZJUNlict": {
+  "state": "done",
+  "number": 4,
+  "bytes": 256737057,
+  "sha256": "00de41e6254359fa3810a275b9de15a8cb1b069893f6019272174ab12f1cb234",
+  "arrivals": 33,
+  "useful": 11,
+  "read": "2026-12-26 12:21:50",
+  "tries": 1
+ },
+ "2025-07-17_19-32_GROUP_PHASE_RoboCin-vs-TIGERs_Mannheim": {
+  "state": "done",
+  "number": 5,
+  "bytes": 283266539,
+  "sha256": "80e8ab1a8cbaefacbefea2ec2dcafb5eb079af817d62247dcc64d61a74467e4d",
+  "arrivals": 68,
+  "useful": 30,
+  "read": "2026-12-26 12:23:46",
+  "tries": 1
+ },
+ "2025-07-19_21-30_ELIMINATION_PHASE_Warthog_Robotics-vs-RoboJackets": {
+  "state": "done",
+  "number": 6,
+  "bytes": 134882758,
+  "sha256": "e0bce89a6d4cfe29ce876ee9a6ccf3ace12d82142a020f8a66d26209a69aede1",
+  "arrivals": 43,
+  "useful": 14,
+  "read": "2026-12-26 12:24:34",
+  "tries": 1
+ },
+ "2025-07-18_16-34_FRIENDLY_The_Bots-vs-TIGERs_Mannheim": {
+  "state": "done",
+  "number": 7,
+  "bytes": 123935404,
+  "sha256": "6e33de128d89ad71ee7e52c23580d186467df4f6f7c5721ac3b38dd2fe1b8e32",
+  "arrivals": 50,
+  "useful": 20,
+  "read": "2026-12-26 12:25:20",
+  "tries": 1
+ },
+ "2025-07-19_17-02_ELIMINATION_PHASE_Warthog_Robotics-vs-RoboFEI": {
+  "state": "done",
+  "number": 8,
+  "bytes": 149914669,
+  "sha256": "5e504cf9d8abf32d1c9238c4a50558135b171339d222f81b165449ab1f138f08",
+  "arrivals": 34,
+  "useful": 6,
+  "read": "2026-12-26 12:26:26",
+  "tries": 1
+ },
+ "2025-07-17_15-00_GROUP_PHASE_ITAndroids-vs-RoboFEI": {
+  "state": "done",
+  "number": 9,
+  "bytes": 139948446,
+  "sha256": "452c583325a127d87f49fc16ad2b66dce2d8864c91ab66e767dc40401cb1f4ff",
+  "arrivals": 51,
+  "useful": 30,
+  "read": "2026-12-26 12:27:16",
+  "tries": 1
+ },
+ "2025-07-16_20-42_FRIENDLY_TIGERs_Mannheim-vs-RoboCin": {
+  "state": "done",
+  "number": 10,
+  "bytes": 135881305,
+  "sha256": "2084436dc2f63e30b2f85add7350242f3507239220cde230496271db91c7b47f",
+  "arrivals": 27,
+  "useful": 6,
+  "read": "2026-12-26 12:28:06",
+  "tries": 1
+ },
+ "2025-07-18_20-00_ELIMINATION_PHASE_Delft_Mercurians-vs-RoboFEI": {
+  "state": "done",
+  "number": 11,
+  "bytes": 162315472,
+  "sha256": "cd1f250df3d2581bb87b49bfab9af13435f3645609230f945818f889884682e8",
+  "arrivals": 35,
+  "useful": 10,
+  "read": "2026-12-26 12:29:04",
+  "tries": 1
+ },
+ "2025-07-18_21-29_GROUP_PHASE_ER-Force-vs-RoboCin": {
+  "state": "done",
+  "number": 12,
+  "bytes": 369474437,
+  "sha256": "4575d2e648b95dac56169fd37c69c109cbc168b9443abaa8df0820616d7f4bee",
+  "arrivals": 58,
+  "useful": 23,
+  "read": "2026-12-26 12:31:32",
+  "tries": 1
+ },
+ "2025-07-19_17-10_ELIMINATION_PHASE_TIGERs_Mannheim-vs-ZJUNlict": {
+  "state": "done",
+  "number": 13,
+  "bytes": 266759256,
+  "sha256": "7a76c5df0714f09e6fed744392a17f2cc2105d705cf44985eeadf8428e5eaeea",
+  "arrivals": 40,
+  "useful": 10,
+  "read": "2026-12-26 12:33:23",
+  "tries": 1
+ },
+ "2025-07-19_18-59_ELIMINATION_PHASE_The_Bots-vs-ITAndroids": {
+  "state": "done",
+  "number": 14,
+  "bytes": 75097015,
+  "sha256": "f047560d190ca2654cee9fe4cd5380dd87512e3357cd057f2ef919989b75d224",
+  "arrivals": 28,
+  "useful": 10,
+  "read": "2026-12-26 12:33:55",
+  "tries": 1
+ },
+ "2025-07-17_18-00_GROUP_PHASE_RoboFEI-vs-A-Team": {
+  "state": "done",
+  "number": 15,
+  "bytes": 172244109,
+  "sha256": "ad2dcbcae0587297a3c1c9b968b39e59c3af7949b021b727f4fb5ffbe9b0db0b",
+  "arrivals": 29,
+  "useful": 12,
+  "read": "2026-12-26 12:35:28",
+  "tries": 1
+ },
+ "2025-07-17_16-34_GROUP_PHASE_Delft_Mercurians-vs-Sysmic_Robotics": {
+  "state": "done",
+  "number": 16,
+  "bytes": 134193432,
+  "sha256": "9237009f9d9bbdff942ee2b6ac127ff282d6c85bd9387143d4c1a581dc907c26",
+  "arrivals": 15,
+  "useful": 5,
+  "read": "2026-12-26 12:36:55",
+  "tries": 1
+ },
+ "2025-07-17_21-33_GROUP_PHASE_RoboDragons-vs-ZJUNlict": {
+  "state": "done",
+  "number": 17,
+  "bytes": 260364374,
+  "sha256": "33008c5d1020c55e71b2716cdb1b319c785bc45d04a797fa6af6be62097e7324",
+  "arrivals": 41,
+  "useful": 15,
+  "read": "2026-12-26 12:38:40",
+  "tries": 1
+ },
+ "2025-07-19_21-32_ELIMINATION_PHASE_RoboCin-vs-RoboDragons": {
+  "state": "done",
+  "number": 18,
+  "bytes": 289379994,
+  "sha256": "b417181e93256ac3226c09b175a5f037086b3b8909fe02212f2f164e1f779181",
+  "arrivals": 51,
+  "useful": 15,
+  "read": "2026-12-26 12:40:29",
+  "tries": 1
+ },
+ "2025-07-17_19-35_GROUP_PHASE_RoboJackets-vs-Sysmic_Robotics": {
+  "state": "done",
+  "number": 19,
+  "bytes": 106339991,
+  "sha256": "777e745fbb3085b7602bdb1303337592a5c38fc4efc08ccdf81e6df5f3708979",
+  "arrivals": 11,
+  "useful": 6,
+  "read": "2026-12-26 12:41:06",
+  "tries": 1
+ },
+ "2025-07-18_16-32_GROUP_PHASE_RoboJackets-vs-Delft_Mercurians": {
+  "state": "done",
+  "number": 20,
+  "bytes": 156015845,
+  "sha256": "ee535f8180e70f859939ce54c26a0148965a3a8b507fbcc14bcbaaea79971068",
+  "arrivals": 14,
+  "useful": 10,
+  "read": "2026-12-26 12:42:05",
+  "tries": 1
+ },
+ "2025-07-20_16-30_FRIENDLY_A-Team-vs-RoboDragons": {
+  "state": "done",
+  "number": 21,
+  "bytes": 85950875,
+  "sha256": "27e1d792a60a301740913b90d7d5c6dd38d6337967155673ea549dcddaf92ac0",
+  "arrivals": 28,
+  "useful": 11,
+  "read": "2026-12-26 12:42:42",
+  "tries": 1
+ },
+ "2025-07-19_15-29_ELIMINATION_PHASE_RoboJackets-vs-Delft_Mercurians": {
+  "state": "done",
+  "number": 22,
+  "bytes": 126834876,
+  "sha256": "ac2c92ae6ba1900a6b851c68706de93431f7938441264fc31358bac7f79c4946",
+  "arrivals": 48,
+  "useful": 19,
+  "read": "2026-12-26 12:43:32",
+  "tries": 1
+ },
+ "2025-07-18_15-03_GROUP_PHASE_ER-Force-vs-ZJUNlict": {
+  "state": "done",
+  "number": 23,
+  "bytes": 203042897,
+  "sha256": "4d863b65de3b6824ca7b3d1dc643d53838f11e25a7ef0ddbc67559439543bbd0",
+  "arrivals": 46,
+  "useful": 18,
+  "read": "2026-12-26 12:45:00",
+  "tries": 1
+ }
+}

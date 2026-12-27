@@ -1,0 +1,12 @@
+nothing changed after the lock
+3500 launches, 451 count (ball speed at the grasp 0.11 / 0.27 / 0.57 m/s); runs with an error: 0
+slip filter (ours)   lifted while rolling  45.3 % (draws 44.6 / 45.0 / 46.3), lifted at all  88.7 %, never closed 10.4 %, time 4.03 s, touches itself 1, the floor 8
+rolling filter       lifted while rolling  32.9 % (draws 33.9 / 32.8 / 31.9), lifted at all  85.1 %, never closed 12.7 %, time 4.40 s, touches itself 1, the floor 8
+IMM                  lifted while rolling  36.7 % (draws 39.0 / 35.5 / 35.7), lifted at all  85.4 %, never closed 13.4 %, time 4.36 s, touches itself 0, the floor 8
+
+PRIMARY TEST: CONFIRMED 
+   slip filter (ours) against rolling filter, motion: +12.42 [+9.09, +15.82], better in 173, worse in 70 launches, p = 7.3e-13
+SECONDARY (Holm over 3):
+   confirmed (corrected p = 0.00017) slip filter (ours) against rolling filter, lifted: +3.55 [+1.70, +5.47], better in 70, worse in 38 launches, p = 0.00017
+   confirmed (corrected p = 1e-05) slip filter (ours) against rolling filter, time: -0.37 [-0.49, -0.25], better in 294, worse in 139 launches, p = 5e-06
+   confirmed (corrected p = 2.9e-07) slip filter (ours) against IMM, motion: +8.57 [+5.47, +11.83], better in 146, worse in 72 launches, p = 9.6e-08

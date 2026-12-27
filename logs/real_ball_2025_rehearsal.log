@@ -1,0 +1,99 @@
+rolling start 0: 23 hits, learning error 56.0 mm, 4 s
+rolling start 1: 23 hits, learning error 57.2 mm, 4 s
+rolling start 2: 23 hits, learning error 56.6 mm, 4 s
+ours start 0: 23 hits, learning error 48.0 mm, 7 s
+ours start 1: 23 hits, learning error 49.9 mm, 8 s
+ours start 2: 23 hits, learning error 50.0 mm, 7 s
+rolling + hop start 0: 27 hits, learning error 69.5 mm, 6 s
+rolling + hop start 1: 27 hits, learning error 69.5 mm, 6 s
+rolling + hop start 2: 27 hits, learning error 69.4 mm, 6 s
+extended start 0: 27 hits, learning error 59.1 mm, 23 s
+extended start 1: 27 hits, learning error 58.4 mm, 22 s
+extended start 2: 27 hits, learning error 58.0 mm, 19 s
+Traceback (most recent call last):
+  File "/home/haidar/dynamic-grasping-7dof/src/franka_grasping/ball_estimation/experiments/real_ball_2025/rehearsal.py", line 18, in <module>
+    P = keep[:5], keep[5:]; (H, c, k, _), *_ = Q.prepare(T.OLD, *P, tmp); Q.learn(H, c, k, tmp / "learned"); Q.evaluate(T.OLD, *P, tmp, tmp / "learned", tmp / "learned")
+  File "/home/haidar/dynamic-grasping-7dof/src/franka_grasping/ball_estimation/experiments/real_ball_2025/test25.py", line 147, in evaluate
+    (HL, *_), (H, cam, kind, info), off = prepare(folder, a, b, tmp); ok = T.once(H, HL); H, cam, kind = [h for h, x in zip(H, ok) if x], cam[ok], kind[ok]; m, sp = np.array([h["match"] for h in H]), np.array([h["speed"] for h in H]); E, P, bad = errors(H, cam, {"": learned, " (2026)": learned_old}); R = judge(E, P, m, kind, sp); R.update(info, evaluated=time.strftime("%F %T"), offset_mm=off, learning_matches=a, test_matches=b, double=int((~ok).sum()), no_number=bad, useful=int((kind == 0).sum()))
+  File "/home/haidar/dynamic-grasping-7dof/src/franka_grasping/ball_estimation/experiments/real_ball_2025/test25.py", line 124, in judge
+    R["secondary"] = Q; R["also"] = {f"{t} s ahead: {a} against {b}": c(a, b, u, j) for a, b in (("ours", "rolling"), ("extended", "ours"), ("extended", "rolling + hop"), ("extended (2026)", "ours (2026)"), ("ours", "ours (2026)"), ("extended", "extended (2026)")) for j, t in enumerate(HS)}
+  File "/home/haidar/dynamic-grasping-7dof/src/franka_grasping/ball_estimation/experiments/real_ball_2025/test25.py", line 124, in <dictcomp>
+    R["secondary"] = Q; R["also"] = {f"{t} s ahead: {a} against {b}": c(a, b, u, j) for a, b in (("ours", "rolling"), ("extended", "ours"), ("extended", "rolling + hop"), ("extended (2026)", "ours (2026)"), ("ours", "ours (2026)"), ("extended", "extended (2026)")) for j, t in enumerate(HS)}
+  File "/home/haidar/dynamic-grasping-7dof/src/franka_grasping/ball_estimation/experiments/real_ball_2025/test25.py", line 118, in <lambda>
+    u, s, fast = kind == 0, kind == 1, (kind == 0) & (sp > 1.5); c = lambda a, b, w, j=1: T.compare(E[a][w, j], E[b][w, j], m[w]); R = dict(primary=c("ours", "rolling", u)); Q = {"1 extended against ours": c("extended", "ours", u), "2 extended against rolling + hop": c("extended", "rolling + hop", u), "3 ours against rolling, numbers of 2026": c("ours (2026)", "rolling (2026)", u)}
+  File "/home/haidar/dynamic-grasping-7dof/src/franka_grasping/ball_estimation/experiments/real_ball/real_test.py", line 146, in compare
+    return dict(hits=len(d), a=a[o].mean(), b=b[o].mean(), difference=d.mean(), low=lo, high=hi, p=wilcoxon(d, alternative="less").pvalue, hits_better=int((d < 0).sum()), matches=len(u), matches_better=int((S < 0).sum()), by_match={x: [int(n), s / n] for x, n, s in zip(u, N, S)})
+  File "/home/haidar/.local/lib/python3.10/site-packages/scipy/_lib/_util.py", line 700, in wrapper
+    return fun(*args, **kwargs)
+  File "/home/haidar/.local/lib/python3.10/site-packages/scipy/stats/_axis_nan_policy.py", line 502, in axis_nan_policy_wrapper
+    res = hypotest_fun_out(*samples, **kwds)
+  File "/home/haidar/.local/lib/python3.10/site-packages/scipy/stats/_morestats.py", line 3420, in wilcoxon
+    raise ValueError("zero_method 'wilcox' and 'pratt' do not "
+ValueError: zero_method 'wilcox' and 'pratt' do not work if x - y is zero for all elements.
+exit 1
+stand-in for the second set: rolling start 0: 22 hits, learning error 57.1 mm, 4 s
+stand-in for the second set: rolling start 1: 22 hits, learning error 58.1 mm, 4 s
+stand-in for the second set: rolling start 2: 22 hits, learning error 57.7 mm, 4 s
+stand-in for the second set: ours start 0: 22 hits, learning error 50.6 mm, 7 s
+stand-in for the second set: ours start 1: 22 hits, learning error 49.4 mm, 7 s
+stand-in for the second set: ours start 2: 22 hits, learning error 50.2 mm, 7 s
+stand-in for the second set: rolling + hop start 0: 25 hits, learning error 67.2 mm, 6 s
+stand-in for the second set: rolling + hop start 1: 25 hits, learning error 67.4 mm, 6 s
+stand-in for the second set: rolling + hop start 2: 25 hits, learning error 67.2 mm, 6 s
+stand-in for the second set: extended start 0: 25 hits, learning error 55.6 mm, 21 s
+stand-in for the second set: extended start 1: 25 hits, learning error 56.1 mm, 21 s
+stand-in for the second set: extended start 2: 25 hits, learning error 56.1 mm, 19 s
+evaluated 2026-12-26 06:54:42: 67 useful hits, wall offset 13.0 mm, double hits left out 0, errors that are no numbers 0
+
+mean error (mm), useful hits    0.2 s   0.5 s   1.0 s  | 0.5 s ahead: hit comes later, over the hit, after the hit  | sliding balls 0.2 / 0.5 / 1.0 s
+   rolling                      28.9    82.6   131.2  |    42.2    70.6   100.6  |    44.2   141.6   367.4
+   ours                         28.8    73.8   133.1  |    41.4    70.4    77.7  |    45.8   133.9   313.9
+   rolling + hop                26.3    75.8   131.3  |    42.4    72.0    86.6  |    38.7   123.1   323.8
+   extended                     23.9    64.4   125.8  |    30.4    68.5    61.0  |    69.9   236.6   201.3
+   rolling (2026)               28.9    82.4   131.6  |    42.5    70.5   100.2  |    44.2   142.4   371.9
+   ours (2026)                  29.4    76.4   133.8  |    41.5    70.7    82.4  |    46.9   139.9   307.7
+   rolling + hop (2026)         26.1    75.5   131.6  |    41.9    71.6    86.4  |    38.6   123.2   327.7
+   extended (2026)              24.1    64.9   125.0  |    30.9    68.7    63.7  |    67.2   196.8   196.3
+
+PRIMARY TEST, ours against rolling, 0.5 s ahead: CONFIRMED
+     82.6 ->   73.8 mm,   -8.7 [-11.2, -3.3], p = 1.5e-03, better in 43 of 67 hits and 4 of 4 matches
+   by match: 4 hits -0.1  36 hits -11.9  16 hits -6.7  11 hits -4.5
+
+SECONDARY TESTS (Holm over 4); free balls that still slide: 15 from 3 matches
+   1 extended against ours: NOT confirmed (corrected p = 1.2e-04)
+        73.8 ->   64.4 mm,   -9.5 [-16.2, +2.1], p = 5.8e-05, better in 46 of 67 hits and 3 of 4 matches
+   2 extended against rolling + hop: confirmed (corrected p = 6.4e-05)
+        75.8 ->   64.4 mm,  -11.4 [-17.8, -2.0], p = 1.6e-05, better in 52 of 67 hits and 4 of 4 matches
+   3 ours against rolling, numbers of 2026: confirmed (corrected p = 1.1e-02)
+        82.4 ->   76.4 mm,   -6.0 [-7.2, -2.4], p = 1.1e-02, better in 42 of 67 hits and 3 of 4 matches
+   4 extended against ours, faster than 1.5 m/s: NOT confirmed (corrected p = 7.5e-05)
+       109.8 ->   89.4 mm,  -20.4 [-27.2, +7.6], p = 2.5e-05, better in 27 of 31 hits and 3 of 4 matches
+
+ALSO REPORTED (no test)
+   0.2 s ahead: ours against rolling:   28.9 ->   28.8 mm,   -0.1 [-2.7, +2.4], p = 3.2e-01, better in 37 of 67 hits and 2 of 4 matches
+   0.5 s ahead: ours against rolling:   82.6 ->   73.8 mm,   -8.7 [-11.2, -3.3], p = 1.5e-03, better in 43 of 67 hits and 4 of 4 matches
+   1.0 s ahead: ours against rolling:  131.2 ->  133.1 mm,   +1.9 [-2.2, +7.5], p = 6.8e-01, better in 33 of 65 hits and 1 of 4 matches
+   0.2 s ahead: extended against ours:   28.8 ->   23.9 mm,   -5.0 [-8.6, +1.2], p = 4.9e-06, better in 52 of 67 hits and 3 of 4 matches
+   0.5 s ahead: extended against ours:   73.8 ->   64.4 mm,   -9.5 [-16.2, +2.1], p = 5.8e-05, better in 46 of 67 hits and 3 of 4 matches
+   1.0 s ahead: extended against ours:  133.1 ->  125.8 mm,   -7.3 [-10.7, -0.6], p = 2.3e-02, better in 38 of 65 hits and 3 of 4 matches
+   0.2 s ahead: extended against rolling + hop:   26.3 ->   23.9 mm,   -2.4 [-3.7, -1.4], p = 7.2e-04, better in 45 of 67 hits and 4 of 4 matches
+   0.5 s ahead: extended against rolling + hop:   75.8 ->   64.4 mm,  -11.4 [-17.8, -2.0], p = 1.6e-05, better in 52 of 67 hits and 4 of 4 matches
+   1.0 s ahead: extended against rolling + hop:  131.3 ->  125.8 mm,   -5.5 [-12.8, +7.7], p = 1.8e-01, better in 40 of 65 hits and 3 of 4 matches
+   0.2 s ahead: extended (2026) against ours (2026):   29.4 ->   24.1 mm,   -5.3 [-9.2, +1.3], p = 1.8e-04, better in 44 of 67 hits and 3 of 4 matches
+   0.5 s ahead: extended (2026) against ours (2026):   76.4 ->   64.9 mm,  -11.6 [-19.3, +1.7], p = 7.1e-04, better in 39 of 67 hits and 3 of 4 matches
+   1.0 s ahead: extended (2026) against ours (2026):  133.8 ->  125.0 mm,   -8.8 [-12.8, +0.9], p = 1.4e-02, better in 38 of 65 hits and 3 of 4 matches
+   0.2 s ahead: ours against ours (2026):   29.4 ->   28.8 mm,   -0.6 [-0.8, -0.1], p = 7.4e-03, better in 42 of 67 hits and 4 of 4 matches
+   0.5 s ahead: ours against ours (2026):   76.4 ->   73.8 mm,   -2.6 [-3.8, -0.5], p = 1.8e-03, better in 43 of 67 hits and 4 of 4 matches
+   1.0 s ahead: ours against ours (2026):  133.8 ->  133.1 mm,   -0.7 [-0.9, -0.0], p = 8.1e-01, better in 27 of 65 hits and 3 of 4 matches
+   0.2 s ahead: extended against extended (2026):   24.1 ->   23.9 mm,   -0.3 [-3.0, +0.3], p = 2.7e-01, better in 39 of 67 hits and 2 of 4 matches
+   0.5 s ahead: extended against extended (2026):   64.9 ->   64.4 mm,   -0.5 [-7.4, +0.9], p = 3.3e-01, better in 34 of 67 hits and 3 of 4 matches
+   1.0 s ahead: extended against extended (2026):  125.0 ->  125.8 mm,   +0.8 [-1.9, +2.4], p = 4.7e-01, better in 37 of 65 hits and 3 of 4 matches
+   0.5 s ahead, hit comes later: ours against rolling:   42.2 ->   41.4 mm,   -0.8 [-4.0, +0.9], p = 5.6e-01, better in 29 of 53 hits and 2 of 4 matches
+   0.5 s ahead, over the hit: ours against rolling:   70.6 ->   70.4 mm,   -0.2 [-2.2, +2.8], p = 5.4e-01, better in 37 of 67 hits and 2 of 4 matches
+   0.5 s ahead, after the hit: ours against rolling:  100.6 ->   77.7 mm,  -23.0 [-25.1, -11.8], p = 4.4e-05, better in 49 of 65 hits and 3 of 4 matches
+   sliding balls, 0.5 s: extended against ours:  133.9 ->  236.6 mm, +102.8 [-12.2, +137.4], p = 6.4e-01, better in 9 of 15 hits and 1 of 3 matches
+   sliding balls, 0.5 s: ours against rolling:  141.6 ->  133.9 mm,   -7.7 [-38.3, -4.4], p = 2.1e-01, better in 8 of 15 hits and 3 of 3 matches
+   sliding balls, 0.5 s: extended against rolling + hop:  123.1 ->  236.6 mm, +113.5 [-11.1, +155.2], p = 7.0e-01, better in 7 of 15 hits and 1 of 3 matches
+   sliding balls, 0.5 s: extended (2026) against rolling + hop (2026):  123.2 ->  196.8 mm,  +73.6 [-32.9, +110.2], p = 4.0e-01, better in 10 of 15 hits and 2 of 3 matches
+   0.5 s ahead, without the match with the most hits: ours against rolling:   63.7 ->   58.6 mm,   -5.1 [-6.7, -0.1], p = 1.0e-01, better in 18 of 31 hits and 3 of 3 matches
+exit 0

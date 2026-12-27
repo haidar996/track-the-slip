@@ -1,0 +1,13 @@
+mean error (mm) at 0.2 / 0.5 / 1.0 s | hit comes later, over the hit, after the hit
+   rolling                              [ 33.1  94.  139.   63.8  70.2 115.3] 
+   ours                                 [ 25.   65.3 119.7  44.6  58.5  67.6] 
+   IMM                                  [ 33.6  90.8 133.8  56.7  69.7 108.9] 
+   IMM+mu                               [ 33.6  90.9 133.8  56.4  69.6 109. ] 
+   rolling, learned on the test hits    [ 32.7  93.3 137.2  60.8  70.2 115. ] 
+   straight on                          [ 130.9  473.8 1475.8   83.5  689.1  294.6] 
+   ours against rolling: -28.8 [-34.1, -23.8], 20 of 20 matches, better in 250 of 279
+   ours against IMM: -25.5 [-30.0, -21.2], 20 of 20 matches, better in 235 of 279
+   ours against IMM+mu: -25.6 [-30.5, -21.0], 20 of 20 matches, better in 236 of 279
+   ours against rolling, learned on the test hits: -28.0 [-33.3, -23.2], 20 of 20 matches, better in 251 of 279
+   ours against straight on: -408.6 [-437.5, -377.8], 20 of 20 matches, better in 278 of 279
+match as the unit: 20 of 20 means below zero; exact two-sided sign-flip p = 1.9e-06

@@ -1,0 +1,12 @@
+{
+ "python": "3.10.12",
+ "numpy": "1.26.4",
+ "scipy": "1.10.1",
+ "mujoco": "3.17.0",
+ "torch": "2.14.1+cpu",
+ "cv2": "4.5.4",
+ "pinocchio": "3.9.0",
+ "compiler": "11.4.0",
+ "graphics": "libgl1-mesa-dri 23.2.1-1ubuntu3.1~22.04.4 libglx-mesa0 23.2.1-1ubuntu3.1~22.04.4",
+ "pooltool": "1.0.1 numpy 2.2.6"
+}

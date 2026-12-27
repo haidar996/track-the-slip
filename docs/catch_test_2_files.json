@@ -1,0 +1,17 @@
+{
+ "made": "2026-12-26 14:03:12",
+ "planner_and_adapter": "bcba4b2d5e73e407",
+ "files": {
+  "experiments/catch_2/big.py": "499e21d78575abfc3b40b079f2bac002dee6db2544042329b59a9fdff3d07375",
+  "docs/catch_test_2_design.md": "28d771dd6f4fc8fc51fa75f5c20793d1cd84363076f84fba250c6e1ebd33ed96",
+  "outputs/d_shift_fit.json": "75727f0942b378549ee95c75d9a755f4e363efddcff6d5dfa58767eaa79692e1",
+  "outputs/raw_60hz_c_dev/launch_0000.npz": "4ac92ef2a2ce5e428a6e19b4370e899ffab0b5f7af5823932a15ca4d6e362e55",
+  "experiments/planner_2026-12-25/catch_run.py": "b620e7f4285d8e48fdec0b1d5004718021cba62d11412816a02a4f85fc0f5b28",
+  "experiments/step_9b_make_truth.py": "4c6dc39b13888115795ca358e840c87585a38f760ff66a593e9c9a37ed8f7ef9",
+  "experiments/step_9c_render_truth.py": "2b39886aa1b2fa9c92897d94feed3233fd79299ef6b00d66f86b9bd6f0ecca35",
+  "experiments/step_9f_make_d_records.py": "0179e2e8234dedb4511a1c6b70e1e59c7de683e87f3c7eb570e4f8862520afbe",
+  "experiments/step_14a_catch.py": "c94dcb8833ee7e96982c1a892c01f1785b08862662e53140e9eaee817c35ce19",
+  "experiments/step_14b_catch_table.py": "d7e6ae4a6746df0eaffb1e28443bcd29b314eef6e674a40fe29df73cf6d8e72a",
+  "experiments/step_15a_make_final.py": "2627f450c185f49920ba807b8cbebe40d61f466a4b42b6e38ded769a2022d28c"
+ }
+}

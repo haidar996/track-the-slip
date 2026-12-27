@@ -1,0 +1,230 @@
+{
+ "evaluated": "2026-12-26 13:09:35",
+ "balls": 43,
+ "means": {
+  "rolling": [
+   53.73432084138838,
+   138.66665658531437,
+   354.2970764458714
+  ],
+  "ours": [
+   50.731353307119136,
+   134.00546286497388,
+   357.67821966608034
+  ],
+  "rolling + hop": [
+   47.8354687344713,
+   143.66545680603394,
+   247.8896418314563
+  ],
+  "extended": [
+   41.125774763456604,
+   113.5918849854076,
+   258.33119078289496
+  ]
+ },
+ "tests": {
+  "1": {
+   "hits": 42,
+   "a": 113.59188498540756,
+   "b": 143.66545680603392,
+   "difference": -30.07357182062635,
+   "low": -48.57361903432861,
+   "high": -9.45557399808986,
+   "p": 0.0039977675214686315,
+   "hits_better": 25,
+   "matches": 13,
+   "matches_better": 8,
+   "by_match": {
+    "02_14-46_GROUP_PHASE_ZJUNlict-vs-RoboCin": [
+     1,
+     12.888265367247726
+    ],
+    "02_20-48_GROUP_PHASE_RoboDragons-vs-ER-Force": [
+     1,
+     -131.52562107108514
+    ],
+    "03_10-06_FRIENDLY_ER-Force-vs-Delft_Mercurians": [
+     4,
+     -8.335412495023679
+    ],
+    "03_12-55_FRIENDLY_ER-Force-vs-Delft_Mercurians": [
+     3,
+     -4.492740273332629
+    ],
+    "03_17-34_ELIMINATION_PHASE_The_Bots-vs-ITAndroids": [
+     4,
+     -17.101468499366113
+    ],
+    "04_08-30_ELIMINATION_PHASE_The_Bots-vs-SeeGoals": [
+     6,
+     -29.925479052729468
+    ],
+    "04_12-59_ELIMINATION_PHASE_Delft_Mercurians-vs-TRAPS": [
+     6,
+     -48.632210424261814
+    ],
+    "04_15-30_ELIMINATION_PHASE_RoboDragons-vs-KIKS": [
+     2,
+     3.3640990544456884
+    ],
+    "04_15-59_ELIMINATION_PHASE_Warthog_Robotics-vs-ITAndroids": [
+     3,
+     2.494825696105098
+    ],
+    "04_17-31_ELIMINATION_PHASE_TIGERs_Mannheim-vs-ER-Force": [
+     1,
+     8.15947994625764
+    ],
+    "05_00-27_FRIENDLY_Warthog_Robotics-vs-Delft_Mercurians": [
+     3,
+     -16.036180887478604
+    ],
+    "05_10-04_ELIMINATION_PHASE_RoboCin-vs-ER-Force": [
+     1,
+     21.9967419260646
+    ],
+    "05_11-33_ELIMINATION_PHASE_Warthog_Robotics-vs-TRAPS": [
+     7,
+     -79.16301907286535
+    ]
+   },
+   "holm": 0.0039977675214686315,
+   "confirmed": true
+  },
+  "2": {
+   "hits": 42,
+   "a": 113.59188498540756,
+   "b": 134.00546286497388,
+   "difference": -20.41357787956633,
+   "low": -30.935601976164918,
+   "high": -9.671992464492742,
+   "p": 0.00010269263157169917,
+   "hits_better": 34,
+   "matches": 13,
+   "matches_better": 11,
+   "by_match": {
+    "02_14-46_GROUP_PHASE_ZJUNlict-vs-RoboCin": [
+     1,
+     -20.38770100118822
+    ],
+    "02_20-48_GROUP_PHASE_RoboDragons-vs-ER-Force": [
+     1,
+     60.07002618156943
+    ],
+    "03_10-06_FRIENDLY_ER-Force-vs-Delft_Mercurians": [
+     4,
+     -0.888234555959766
+    ],
+    "03_12-55_FRIENDLY_ER-Force-vs-Delft_Mercurians": [
+     3,
+     -6.0904947302438615
+    ],
+    "03_17-34_ELIMINATION_PHASE_The_Bots-vs-ITAndroids": [
+     4,
+     0.873843649726675
+    ],
+    "04_08-30_ELIMINATION_PHASE_The_Bots-vs-SeeGoals": [
+     6,
+     -37.6323701279991
+    ],
+    "04_12-59_ELIMINATION_PHASE_Delft_Mercurians-vs-TRAPS": [
+     6,
+     -20.525050417406053
+    ],
+    "04_15-30_ELIMINATION_PHASE_RoboDragons-vs-KIKS": [
+     2,
+     -69.61300565475422
+    ],
+    "04_15-59_ELIMINATION_PHASE_Warthog_Robotics-vs-ITAndroids": [
+     3,
+     -28.353673936223952
+    ],
+    "04_17-31_ELIMINATION_PHASE_TIGERs_Mannheim-vs-ER-Force": [
+     1,
+     -9.143749208173077
+    ],
+    "05_00-27_FRIENDLY_Warthog_Robotics-vs-Delft_Mercurians": [
+     3,
+     -21.885839795209623
+    ],
+    "05_10-04_ELIMINATION_PHASE_RoboCin-vs-ER-Force": [
+     1,
+     -77.68999922970028
+    ],
+    "05_11-33_ELIMINATION_PHASE_Warthog_Robotics-vs-TRAPS": [
+     7,
+     -21.857246298912816
+    ]
+   },
+   "holm": 0.00020538526314339833,
+   "confirmed": true
+  }
+ },
+ "ours_rolling": {
+  "hits": 42,
+  "a": 134.00546286497388,
+  "b": 138.66665658531434,
+  "difference": -4.661193720340481,
+  "low": -9.496118070824247,
+  "high": 2.8105636138226346,
+  "p": 0.12130896157941606,
+  "hits_better": 23,
+  "matches": 13,
+  "matches_better": 7,
+  "by_match": {
+   "02_14-46_GROUP_PHASE_ZJUNlict-vs-RoboCin": [
+    1,
+    9.358736624594684
+   ],
+   "02_20-48_GROUP_PHASE_RoboDragons-vs-ER-Force": [
+    1,
+    -30.426034372233488
+   ],
+   "03_10-06_FRIENDLY_ER-Force-vs-Delft_Mercurians": [
+    4,
+    2.5567329814827
+   ],
+   "03_12-55_FRIENDLY_ER-Force-vs-Delft_Mercurians": [
+    3,
+    -14.582604922459623
+   ],
+   "03_17-34_ELIMINATION_PHASE_The_Bots-vs-ITAndroids": [
+    4,
+    -10.389033615035292
+   ],
+   "04_08-30_ELIMINATION_PHASE_The_Bots-vs-SeeGoals": [
+    6,
+    -6.543345050649788
+   ],
+   "04_12-59_ELIMINATION_PHASE_Delft_Mercurians-vs-TRAPS": [
+    6,
+    -10.9601768180458
+   ],
+   "04_15-30_ELIMINATION_PHASE_RoboDragons-vs-KIKS": [
+    2,
+    28.036354205206287
+   ],
+   "04_15-59_ELIMINATION_PHASE_Warthog_Robotics-vs-ITAndroids": [
+    3,
+    5.300148096284052
+   ],
+   "04_17-31_ELIMINATION_PHASE_TIGERs_Mannheim-vs-ER-Force": [
+    1,
+    16.52243042445852
+   ],
+   "05_00-27_FRIENDLY_Warthog_Robotics-vs-Delft_Mercurians": [
+    3,
+    -13.090365416334388
+   ],
+   "05_10-04_ELIMINATION_PHASE_RoboCin-vs-ER-Force": [
+    1,
+    35.67428655079178
+   ],
+   "05_11-33_ELIMINATION_PHASE_Warthog_Robotics-vs-TRAPS": [
+    7,
+    -11.357637631201499
+   ]
+  }
+ }
+}

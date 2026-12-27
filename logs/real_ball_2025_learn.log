@@ -1,0 +1,27 @@
+248 locked files checked, changed or missing: none
+3 learning matches, 40 useful hits, 3 free balls that slide or get faster, wall offset -9.6 mm
+2025: rolling start 0: 40 hits, learning error 98.4 mm, 6 s
+2025: rolling start 1: 40 hits, learning error 98.4 mm, 6 s
+2025: rolling start 2: 40 hits, learning error 98.4 mm, 6 s
+2025: ours start 0: 40 hits, learning error 70.6 mm, 11 s
+2025: ours start 1: 40 hits, learning error 69.5 mm, 11 s
+2025: ours start 2: 40 hits, learning error 70.5 mm, 11 s
+2025: rolling + hop start 0: 43 hits, learning error 99.9 mm, 9 s
+2025: rolling + hop start 1: 43 hits, learning error 99.9 mm, 9 s
+2025: rolling + hop start 2: 43 hits, learning error 99.9 mm, 9 s
+2025: extended start 0: 43 hits, learning error 63.6 mm, 32 s
+2025: extended start 1: 43 hits, learning error 63.6 mm, 32 s
+2025: extended start 2: 43 hits, learning error 63.6 mm, 31 s
+2026: rolling start 0: 90 hits, learning error 70.5 mm, 15 s
+2026: rolling start 1: 90 hits, learning error 70.5 mm, 15 s
+2026: rolling start 2: 90 hits, learning error 70.4 mm, 15 s
+2026: ours start 0: 90 hits, learning error 61.2 mm, 27 s
+2026: ours start 1: 90 hits, learning error 61.5 mm, 27 s
+2026: ours start 2: 90 hits, learning error 66.1 mm, 27 s
+2026: rolling + hop start 0: 113 hits, learning error 79.0 mm, 24 s
+2026: rolling + hop start 1: 113 hits, learning error 79.9 mm, 24 s
+2026: rolling + hop start 2: 113 hits, learning error 78.8 mm, 24 s
+2026: extended start 0: 113 hits, learning error 61.1 mm, 91 s
+2026: extended start 1: 113 hits, learning error 61.2 mm, 91 s
+2026: extended start 2: 113 hits, learning error 61.0 mm, 90 s
+exit 0

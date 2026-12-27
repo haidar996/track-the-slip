@@ -1,0 +1,5 @@
+real free hop+bank+freeze
+real free hop+bank+freeze+lam
+sim A all_real hop+bank+freeze+lam
+sim B all_real hop+bank+freeze+lam
+real free grip,kap

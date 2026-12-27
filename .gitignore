@@ -1,0 +1,6 @@
+__pycache__/
+*.so
+outputs/build/
+outputs/limits/build/
+outputs/real_ball/20*.npz
+outputs/**/fits/

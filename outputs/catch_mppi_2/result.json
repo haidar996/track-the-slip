@@ -1,0 +1,79 @@
+{
+ "evaluated": "2026-12-27 06:32:45",
+ "launches": 3500,
+ "count": 451,
+ "means": {
+  "slip+mu": {
+   "motion": 0.45306725794530667,
+   "lifted": 0.8869179600886918,
+   "time": 4.031337767922995
+  },
+  "roll+mu": {
+   "motion": 0.32889874353288984,
+   "lifted": 0.8514412416851441,
+   "time": 4.401936437546067
+  },
+  "imm+mu": {
+   "motion": 0.36733185513673317,
+   "lifted": 0.8536585365853658,
+   "time": 4.3632372505542
+  }
+ },
+ "primary": {
+  "a": "slip+mu",
+  "b": "roll+mu",
+  "measure": "motion",
+  "difference": 12.416851441241686,
+  "low": 9.090909090909092,
+  "high": 15.816703621581674,
+  "p": 7.283245625586719e-13,
+  "better": 173,
+  "worse": 70,
+  "interval_ok": true,
+  "confirmed": true
+ },
+ "secondary": [
+  {
+   "a": "slip+mu",
+   "b": "roll+mu",
+   "measure": "lifted",
+   "difference": 3.5476718403547673,
+   "low": 1.6999260901699924,
+   "high": 5.469327420546934,
+   "p": 0.00017434344096316294,
+   "better": 70,
+   "worse": 38,
+   "interval_ok": true,
+   "holm": 0.00017434344096316294,
+   "confirmed": true
+  },
+  {
+   "a": "slip+mu",
+   "b": "roll+mu",
+   "measure": "time",
+   "difference": -0.3705986696230713,
+   "low": -0.49128085735404214,
+   "high": -0.25396895787140233,
+   "p": 4.9999750001249995e-06,
+   "better": 294,
+   "worse": 139,
+   "interval_ok": true,
+   "holm": 9.999950000249999e-06,
+   "confirmed": true
+  },
+  {
+   "a": "slip+mu",
+   "b": "imm+mu",
+   "measure": "motion",
+   "difference": 8.573540280857356,
+   "low": 5.469327420546932,
+   "high": 11.825572801182556,
+   "p": 9.604233692013654e-08,
+   "better": 146,
+   "worse": 72,
+   "interval_ok": true,
+   "holm": 2.881270107604096e-07,
+   "confirmed": true
+  }
+ ]
+}
