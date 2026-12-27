@@ -1,0 +1,38 @@
+seed 2: validation error before 81.3 mm
+  epoch  1: learning 76.3, validation 77.1 mm (12 s) *
+  epoch  2: learning 73.3, validation 76.3 mm (11 s) *
+  epoch  3: learning 72.0, validation 75.3 mm (11 s) *
+  epoch  4: learning 71.8, validation 74.2 mm (12 s) *
+  epoch  5: learning 70.2, validation 74.1 mm (12 s) *
+  epoch  6: learning 70.6, validation 74.5 mm (12 s)
+  epoch  7: learning 70.3, validation 72.6 mm (11 s) *
+  epoch  8: learning 70.4, validation 71.7 mm (11 s) *
+  epoch  9: learning 70.6, validation 72.3 mm (12 s)
+  epoch 10: learning 70.2, validation 72.9 mm (14 s)
+  epoch 11: learning 69.3, validation 73.1 mm (12 s)
+  epoch 12: learning 69.4, validation 73.0 mm (12 s)
+  epoch 13: learning 69.9, validation 71.8 mm (13 s)
+  epoch 14: learning 68.6, validation 70.7 mm (13 s) *
+  epoch 15: learning 70.3, validation 71.5 mm (13 s)
+  epoch 16: learning 68.6, validation 72.0 mm (10 s)
+  epoch 17: learning 67.7, validation 72.0 mm (12 s)
+  epoch 18: learning 68.4, validation 70.2 mm (11 s) *
+  epoch 19: learning 68.3, validation 71.9 mm (12 s)
+  epoch 20: learning 68.3, validation 70.2 mm (11 s)
+  epoch 21: learning 68.1, validation 70.2 mm (11 s)
+  epoch 22: learning 68.7, validation 69.6 mm (11 s) *
+  epoch 23: learning 67.6, validation 69.6 mm (11 s)
+  epoch 24: learning 67.8, validation 71.9 mm (11 s)
+  epoch 25: learning 67.2, validation 70.3 mm (10 s)
+  epoch 26: learning 67.0, validation 69.2 mm (10 s) *
+  epoch 27: learning 67.7, validation 70.5 mm (10 s)
+  epoch 28: learning 66.8, validation 69.0 mm (10 s) *
+  epoch 29: learning 68.1, validation 70.4 mm (10 s)
+  epoch 30: learning 67.4, validation 69.7 mm (11 s)
+  epoch 31: learning 67.6, validation 69.1 mm (10 s)
+  epoch 32: learning 67.2, validation 71.5 mm (10 s)
+  epoch 33: learning 67.0, validation 70.4 mm (10 s)
+  epoch 34: learning 67.5, validation 69.5 mm (10 s)
+  epoch 35: learning 67.6, validation 70.4 mm (11 s)
+  epoch 36: learning 66.8, validation 69.0 mm (10 s)
+seed 2: best epoch 28, validation error 69.0 mm

@@ -1,0 +1,20 @@
+== year 2025 as the paper says now
+2025: 281 hits, paper filter 65.26 mm, stored 65.26 mm; difference per hit: median 0.000, largest 0.00 mm; the same hits without a number: True
+== year 2025 law=rolling
+2025: 281 hits, paper filter 94.05 mm, stored 94.05 mm; difference per hit: median 0.000, largest 0.00 mm; the same hits without a number: True
+== year 2025 start=plain
+2025: 281 hits, paper filter 65.01 mm, stored 65.26 mm; difference per hit: median 0.040, largest 109.78 mm; the same hits without a number: True
+== year 2026 as the paper says now
+2026: 242 hits, paper filter 74.66 mm, stored 74.66 mm; difference per hit: median 0.000, largest 0.02 mm; the same hits without a number: True
+== year 2026 law=rolling
+2026: 242 hits, paper filter 84.09 mm, stored 84.09 mm; difference per hit: median 0.000, largest 0.00 mm; the same hits without a number: True
+== year 2026 start=plain
+2026: 242 hits, paper filter 74.64 mm, stored 74.66 mm; difference per hit: median 0.126, largest 66.99 mm; the same hits without a number: True
+== year 2025 v0=0
+2025: 281 hits, paper filter 65.26 mm, stored 65.26 mm; difference per hit: median 0.000, largest 0.07 mm; the same hits without a number: True
+== year 2026 v0=0
+2026: 242 hits, paper filter 74.66 mm, stored 74.66 mm; difference per hit: median 0.000, largest 0.02 mm; the same hits without a number: True
+== year 2025 impact=exact
+2025: 281 hits, paper filter 65.80 mm, stored 65.26 mm; difference per hit: median 0.740, largest 69.23 mm; the same hits without a number: True
+== year 2026 impact=exact
+2026: 242 hits, paper filter 74.64 mm, stored 74.66 mm; difference per hit: median 0.339, largest 6.36 mm; the same hits without a number: True

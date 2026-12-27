@@ -1,14 +1,14 @@
 arrivals per match, files below 100 / 100 to 200 / above 200 MB: [ 9.4 33.9 45.8]
-all unused files since 2023       300 files  75.9 GB,  11292 arrivals, usable corner balls  19 (95 % range of the rate: 4 to 55; softer rules 31), power 94 % as in simulator C, 46 % with more scatter
-files of 100 to 200 MB             77 files  10.7 GB,   2612 arrivals, usable corner balls   4 (95 % range of the rate: 1 to 13; softer rules 7), power 46 % as in simulator C, 18 % with more scatter
-files of 100 to 300 MB            163 files  32.3 GB,   6548 arrivals, usable corner balls  11 (95 % range of the rate: 2 to 32; softer rules 18), power 79 % as in simulator C, 32 % with more scatter
+all unused files since 2023       274 files  68.0 GB,  10186 arrivals, usable corner balls  17 (95 % range of the rate: 4 to 50; softer rules 28), power 92 % as in simulator C, 43 % with more scatter
+files of 100 to 200 MB             73 files  10.1 GB,   2477 arrivals, usable corner balls   4 (95 % range of the rate: 1 to 12; softer rules 7), power 44 % as in simulator C, 18 % with more scatter
+files of 100 to 300 MB            150 files  29.3 GB,   6001 arrivals, usable corner balls  10 (95 % range of the rate: 2 to 29; softer rules 17), power 75 % as in simulator C, 30 % with more scatter
 2023 div-a                         25 files   8.6 GB,   1097 arrivals, usable corner balls   2 (95 % range of the rate: 0 to 5; softer rules 3), power 26 % as in simulator C, 12 % with more scatter
 2023 div-b                         27 files   5.3 GB,   1021 arrivals, usable corner balls   2 (95 % range of the rate: 0 to 5; softer rules 3), power 25 % as in simulator C, 12 % with more scatter
 2024 div-a                         35 files  12.0 GB,   1542 arrivals, usable corner balls   3 (95 % range of the rate: 1 to 8; softer rules 4), power 32 % as in simulator C, 14 % with more scatter
 2024 div-b                         44 files   6.6 GB,   1293 arrivals, usable corner balls   2 (95 % range of the rate: 0 to 6; softer rules 4), power 29 % as in simulator C, 13 % with more scatter
-2025 german-open                   24 files   7.5 GB,   1002 arrivals, usable corner balls   2 (95 % range of the rate: 0 to 5; softer rules 3), power 24 % as in simulator C, 12 % with more scatter
+2025 german-open                   12 files   3.6 GB,    501 arrivals, usable corner balls   1 (95 % range of the rate: 0 to 2; softer rules 1), power 17 % as in simulator C, 9 % with more scatter
 2025 japan-open                    22 files   1.9 GB,    379 arrivals, usable corner balls   1 (95 % range of the rate: 0 to 2; softer rules 1), power 14 % as in simulator C, 9 % with more scatter
 2025 robocup                       21 files   5.7 GB,    855 arrivals, usable corner balls   1 (95 % range of the rate: 0 to 4; softer rules 2), power 22 % as in simulator C, 11 % with more scatter
-2026 german-open                   42 files  10.8 GB,   1682 arrivals, usable corner balls   3 (95 % range of the rate: 1 to 8; softer rules 5), power 34 % as in simulator C, 15 % with more scatter
+2026 german-open                   38 files   9.7 GB,   1523 arrivals, usable corner balls   3 (95 % range of the rate: 1 to 7; softer rules 4), power 32 % as in simulator C, 14 % with more scatter
 2026 robocup                       39 files  11.7 GB,   1521 arrivals, usable corner balls   3 (95 % range of the rate: 1 to 7; softer rules 4), power 32 % as in simulator C, 14 % with more scatter
-2026 schubert-cup                  21 files   5.8 GB,    901 arrivals, usable corner balls   2 (95 % range of the rate: 0 to 4; softer rules 3), power 23 % as in simulator C, 11 % with more scatter
+2026 schubert-cup                  11 files   2.9 GB,    455 arrivals, usable corner balls   1 (95 % range of the rate: 0 to 2; softer rules 1), power 16 % as in simulator C, 9 % with more scatter

@@ -57,14 +57,15 @@ def rules(z, info, gap, v1, wa, wb, ea):
     return [k for k, v in ok.items() if not v]
 
 
-F = sorted(f for d in ("real_ball", "real_ball_test", "real_ball_2025") for f in glob.glob(str(R0 / f"outputs/{d}/20*.npz"))); n, rows = 0, []
-for f in F:
-    z, info, k, P = pairs(f); n += k; name = os.path.basename(f)
-    for gap, v1, v2, wa, wb, ea in P: rows.append((name[:4], name[8:30], gap, v1, v2, slip_left(name[:4], v1, v2, gap), rules(z, info, gap, v1, wa, wb, ea)))
-print(f"{len(F)} matches, {n} arrivals, {len(rows)} pairs of contacts with two perpendicular walls within {GAP} s")
-for r in sorted(rows, key=lambda r: r[2]): print(f"   {r[0]} {r[1]:22s} gap {r[2]:.2f} s, {r[3]:.2f} and {r[4]:.2f} m/s, slip left at wall 2: {100 * r[5]:3.0f} % | {'no track over both contacts' if r[6] is None else 'usable' if not r[6] else 'not: ' + ', '.join(r[6])}")
-use = [r for r in rows if r[6] == []]; hard = [r for r in use if r[5] > SLIDES]; most = [r for r in rows if r[5] > SLIDES and r[3] >= FAST]
-print(f"usable (all rules): {len(use)}; usable and still sliding at wall 2 = corner balls: {len(hard)}; sliding at wall 2 if every rule except the speed is dropped (upper bound): {len(most)}")
-g = 31.9; s = (51.4 - 16.0) / 3.92 * np.sqrt(23)
-for text, need in ((f"gain and spread as in simulator C ({g:.0f} mm, {s:.0f} mm)", ((1.645 + 0.842) * s / g) ** 2), ("gain 25 mm, spread 70 mm (real balls scatter more)", ((1.645 + 0.842) * 70 / 25) ** 2)):
-    print(f"   {text}: {np.ceil(need):.0f} corner balls for a power of 80 % = {need / (len(hard) / len(F)):.0f} matches at the strict rate, {need / (len(most) / len(F)):.0f} at the upper bound")
+if __name__ == "__main__":
+    F = sorted(f for d in ("real_ball", "real_ball_test", "real_ball_2025") for f in glob.glob(str(R0 / f"outputs/{d}/20*.npz"))); n, rows = 0, []
+    for f in F:
+        z, info, k, P = pairs(f); n += k; name = os.path.basename(f)
+        for gap, v1, v2, wa, wb, ea in P: rows.append((name[:4], name[8:30], gap, v1, v2, slip_left(name[:4], v1, v2, gap), rules(z, info, gap, v1, wa, wb, ea)))
+    print(f"{len(F)} matches, {n} arrivals, {len(rows)} pairs of contacts with two perpendicular walls within {GAP} s")
+    for r in sorted(rows, key=lambda r: r[2]): print(f"   {r[0]} {r[1]:22s} gap {r[2]:.2f} s, {r[3]:.2f} and {r[4]:.2f} m/s, slip left at wall 2: {100 * r[5]:3.0f} % | {'no track over both contacts' if r[6] is None else 'usable' if not r[6] else 'not: ' + ', '.join(r[6])}")
+    use = [r for r in rows if r[6] == []]; hard = [r for r in use if r[5] > SLIDES]; most = [r for r in rows if r[5] > SLIDES and r[3] >= FAST]
+    print(f"usable (all rules): {len(use)}; usable and still sliding at wall 2 = corner balls: {len(hard)}; sliding at wall 2 if every rule except the speed is dropped (upper bound): {len(most)}")
+    g = 31.9; s = (51.4 - 16.0) / 3.92 * np.sqrt(23)
+    for text, need in ((f"gain and spread as in simulator C ({g:.0f} mm, {s:.0f} mm)", ((1.645 + 0.842) * s / g) ** 2), ("gain 25 mm, spread 70 mm (real balls scatter more)", ((1.645 + 0.842) * 70 / 25) ** 2)):
+        print(f"   {text}: {np.ceil(need):.0f} corner balls for a power of 80 % = {need / (len(hard) / len(F)):.0f} matches at the strict rate, {need / (len(most) / len(F)):.0f} at the upper bound")

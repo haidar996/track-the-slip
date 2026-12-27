@@ -1,0 +1,9 @@
+C, realistic camera, 147 development launches, 0.5 s ahead: GRU of the paper 95.2 (seeds [ 95.5 101.   89.1]), GRU for this camera 84.8 (seeds [85.5 89.4 79.5]), rolling + mu 71.1, slip + mu 52.4 mm
+   GRU for this camera - rolling + mu: +13.7 mm [+4.7, +24.1], one-sided p = 9.8e-02, 77 of 147 launches
+   GRU for this camera - slip + mu: +32.4 mm [+23.5, +42.6], one-sided p = 4.8e-19, 129 of 147 launches
+   GRU of the paper - GRU for this camera: +10.4 mm [+8.3, +12.4], one-sided p = 5.5e-18, 125 of 147 launches
+   -> DECISION: the sentence must be changed
+B, realistic camera, 74 development launches, 0.5 s ahead: GRU of the paper 100.6 (seeds [ 99.6 106.8  95.6]), GRU for this camera 90.6 (seeds [91.7 95.8 84.2]), rolling + mu 60.6, slip + mu 44.6 mm
+   GRU for this camera - rolling + mu: +29.9 mm [+15.6, +46.3], one-sided p = 6.6e-05, 50 of 74 launches
+   GRU for this camera - slip + mu: +46.0 mm [+31.5, +62.7], one-sided p = 4.6e-13, 68 of 74 launches
+   GRU of the paper - GRU for this camera: +10.1 mm [+7.6, +12.6], one-sided p = 6.4e-10, 65 of 74 launches

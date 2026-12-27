@@ -1,0 +1,31 @@
+seed 0: validation error before 86.5 mm
+  epoch  1: learning 80.7, validation 81.5 mm (56 s) *
+  epoch  2: learning 79.0, validation 79.5 mm (67 s) *
+  epoch  3: learning 77.7, validation 86.3 mm (63 s)
+  epoch  4: learning 78.7, validation 80.1 mm (64 s)
+  epoch  5: learning 76.8, validation 81.8 mm (64 s)
+  epoch  6: learning 77.2, validation 78.2 mm (72 s) *
+  epoch  7: learning 75.9, validation 78.7 mm (69 s)
+  epoch  8: learning 75.0, validation 78.3 mm (70 s)
+  epoch  9: learning 75.0, validation 76.2 mm (20 s) *
+  epoch 10: learning 75.2, validation 76.8 mm (15 s)
+  epoch 11: learning 75.2, validation 76.0 mm (17 s) *
+  epoch 12: learning 73.6, validation 77.1 mm (14 s)
+  epoch 13: learning 76.8, validation 76.9 mm (17 s)
+  epoch 14: learning 73.6, validation 79.4 mm (19 s)
+  epoch 15: learning 73.5, validation 74.8 mm (15 s) *
+  epoch 16: learning 74.2, validation 75.3 mm (19 s)
+  epoch 17: learning 72.9, validation 76.1 mm (16 s)
+  epoch 18: learning 73.1, validation 74.4 mm (15 s) *
+  epoch 19: learning 73.7, validation 75.7 mm (16 s)
+  epoch 20: learning 73.2, validation 75.8 mm (16 s)
+  epoch 21: learning 73.2, validation 73.4 mm (14 s) *
+  epoch 22: learning 73.5, validation 73.9 mm (14 s)
+  epoch 23: learning 72.6, validation 73.7 mm (15 s)
+  epoch 24: learning 72.0, validation 74.1 mm (15 s)
+  epoch 25: learning 72.0, validation 73.7 mm (15 s)
+  epoch 26: learning 72.7, validation 75.4 mm (14 s)
+  epoch 27: learning 72.8, validation 74.9 mm (14 s)
+  epoch 28: learning 72.7, validation 74.3 mm (15 s)
+  epoch 29: learning 73.5, validation 75.1 mm (17 s)
+seed 0: best epoch 21, validation error 73.4 mm

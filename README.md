@@ -17,8 +17,7 @@ and predicts how the ball slides afterwards. It needs positions only.
 ## What the results do not show
 
 - **The real balls do not show that a filter needs the memory of the spin.** They all rolled before the wall. There a
-  simpler filter, which slides after a bounce with a learned constant slip, is as accurate (75.5 mm in 2026, 64.9 mm in
-  2025). In simulation the memory is needed (52.4 against 60.4 mm on 147 development launches), above all when a ball
+  filter that slides after a bounce with a learned constant slip is as accurate (75.5 mm in 2026, 64.9 mm in 2025). In simulation the memory is needed (52.4 against 60.4 mm on 147 development launches), above all when a ball
   meets a second wall before it rolls again.
 - **With several hundred real hits to learn from, a neural network is as good or better** (68.0 mm in 2026, 64.2 mm in
   2025). The smallest errors come from the same network on top of the slip filter (65.3 and 61.7 mm).
@@ -39,6 +38,8 @@ The paper reports these and the other limits.
 | `experiments/real_ball/`, `experiments/real_ball_2025/` | reading the logs, learning, tests and networks on real balls |
 | `experiments/limits_2026-12-25/` | extended filter and the test on sliding balls |
 | `experiments/review_2026-12-25/`, `_12-26/`, `_12-27/` | analyses after the tests: filters that forget the spin or use a constant slip, hops, uncertainty, worse camera, other kinds of filters |
+| `experiments/review_paper_2026-12-27/` | checks of the paper: both filters written again from its text alone (`from_the_paper.py`), hits that the selection leaves out, learned inertia, GRU for one camera |
+| `experiments/corner_balls/` | rules and program for reading further public matches, to test the spin memory on balls that meet two walls (not run yet) |
 | `experiments/planner_2026-12-25/`, `experiments/catch_2/` | the two catching tests |
 | `docs/` | rules, amendments, checksums and results of the tests; results on the development launches (`step4` to `step6`) |
 | `LOCKS.md` | when the rules were locked |
