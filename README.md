@@ -2,8 +2,8 @@
 
 Code, learned constants, locked rules and results of the paper
 
-> Haidar Saad and Alaa Hussein, *Track the slip: spin memory in a Kalman filter improves the forecast of rolling balls
-> after wall bounces*, Manara University, Lattakia, Syria. Manuscript, 2026.
+> Haidar Saad and Alaa Hussein, *Track the slip: forecasting rolling balls after wall bounces with a slip-aware Kalman
+> filter*, Manara University, Lattakia, Syria. Manuscript, 2026.
 
 A rolling ball has only one possible horizontal spin. The filter uses this fact, carries the spin through a wall bounce
 and predicts how the ball slides afterwards. It needs positions only.
@@ -14,8 +14,18 @@ and predicts how the ball slides afterwards. It needs positions only.
 | Real golf balls, RoboCup 2026, 242 wall hits | 84.1 mm | **74.7 mm** |
 | Real golf balls, RoboCup 2025, 281 wall hits | 94.0 mm | **65.3 mm** |
 
-The filter is worse than the rolling filter where balls never slide, and constants learned in simulation do not transfer
-to real balls. The paper reports these and the other limits.
+## What the results do not show
+
+- **The real balls do not show that a filter needs the memory of the spin.** They all rolled before the wall. There a
+  simpler filter, which slides after a bounce with a learned constant slip, is as accurate (75.5 mm in 2026, 64.9 mm in
+  2025). In simulation the memory is needed (52.4 against 60.4 mm on 147 development launches), above all when a ball
+  meets a second wall before it rolls again.
+- **With several hundred real hits to learn from, a neural network is as good or better** (68.0 mm in 2026, 64.2 mm in
+  2025). The smallest errors come from the same network on top of the slip filter (65.3 and 61.7 mm).
+- The filter does not help if balls slide before the first bounce, it is worse than the rolling filter where balls never
+  slide, and constants learned in simulation do not transfer to real balls.
+
+The paper reports these and the other limits.
 
 ## Where things are
 
@@ -26,10 +36,11 @@ to real balls. The paper reports these and the other limits.
 | `estimators/` | KalmanNet and older filters |
 | `arena_sim.py`, `sim_c.py`, `sensing/`, `scenes/`, `dataset.py` | simulators and camera |
 | `experiments/step_*.py` | learning, final test and analyses in simulation |
-| `experiments/real_ball/`, `experiments/real_ball_2025/` | reading the logs, learning and tests on real balls |
+| `experiments/real_ball/`, `experiments/real_ball_2025/` | reading the logs, learning, tests and networks on real balls |
 | `experiments/limits_2026-12-25/` | extended filter and the test on sliding balls |
+| `experiments/review_2026-12-25/`, `_12-26/`, `_12-27/` | analyses after the tests: filters that forget the spin or use a constant slip, hops, uncertainty, worse camera, other kinds of filters |
 | `experiments/planner_2026-12-25/`, `experiments/catch_2/` | the two catching tests |
-| `docs/` | rules, amendments, checksums and results of the tests |
+| `docs/` | rules, amendments, checksums and results of the tests; results on the development launches (`step4` to `step6`) |
 | `LOCKS.md` | when the rules were locked |
 | `outputs/`, `logs/` | learned constants, errors of every launch or hit, printed results |
 | `paper/` | programs that make the tables and figures and check the numbers in the text |
@@ -53,6 +64,9 @@ python3 example.py      # a ball rolls to a wall and back; the filter forecasts 
 - **The meshes of the robot arm** and the compiled libraries.
 - **The simulated launches.** The programs make them again.
 - **The manuscript.** `paper/check_numbers.py` needs it and therefore does not run from this repository alone.
+  `paper/make_tables.py` and four of the six figures do; the figures `idea` and `matches` also need the motion that was
+  fitted to every hit, which we count as a part of the logs.
+- **Internal notes.** Some programs and documents name notes of our working repository that are not copied here.
 
 Locked programs are unchanged, so that their checksums still hold. Some of them contain absolute paths of our computer.
 

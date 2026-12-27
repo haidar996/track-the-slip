@@ -1,0 +1,8 @@
+slip+mu, 147 launches, 20000 particles, noise honest, seed 1 (114 s): particle [ 48.7  81.4 139.5]; kalman [ 23.4  52.4 102.5]; kalman, as learned [ 23.4  52.4 102.5] mm at 0.2 / 0.5 / 1.0 s
+   particle - kalman, 0.2 s: +25.3 [+15.7, +36.8], median +3.7, particle filter better in 30 of 147
+   particle - kalman, 0.5 s: +29.0 [+19.1, +40.9], median +8.2, particle filter better in 33 of 147
+   particle - kalman, 1.0 s: +37.1 [+24.6, +51.0], median +13.3, particle filter better in 39 of 147
+slip+mu, 147 launches, 20000 particles, noise as learned, seed 1 (114 s): particle [ 36.1  83.6 165.3]; kalman [ 23.4  52.4 102.5]; kalman, as learned [ 23.4  52.4 102.5] mm at 0.2 / 0.5 / 1.0 s
+   particle - kalman, 0.2 s: +12.7 [+10.5, +15.0], median +10.7, particle filter better in 21 of 147
+   particle - kalman, 0.5 s: +31.2 [+25.6, +36.8], median +25.4, particle filter better in 19 of 147
+   particle - kalman, 1.0 s: +62.8 [+51.1, +74.6], median +56.9, particle filter better in 27 of 147

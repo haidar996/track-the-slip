@@ -1,0 +1,10 @@
+[n25 B all_real] roll+mu s0: goal on training launches 0.0684, validation 85.0 -> 62.0 mm, at bound [], 15 s
+[n25 B all_real] slip+mu s0: goal on training launches 0.0513, validation 57.9 -> 45.6 mm, at bound [], 25 s
+[n25 B all_real] roll+mu s1: goal on training launches 0.0524, validation 85.0 -> 61.6 mm, at bound ['beta'], 13 s
+[n25 B all_real] slip+mu s1: goal on training launches 0.0397, validation 57.9 -> 47.5 mm, at bound ['beta'], 18 s
+[n25 B all_real] roll+mu s2: goal on training launches 0.0534, validation 85.0 -> 64.4 mm, at bound [], 12 s
+[n25 B all_real] slip+mu s2: goal on training launches 0.0382, validation 57.9 -> 48.0 mm, at bound ['sig_w'], 27 s
+[n25 B all_real] roll+mu s3: goal on training launches 0.0566, validation 85.0 -> 62.7 mm, at bound [], 14 s
+[n25 B all_real] slip+mu s3: goal on training launches 0.0396, validation 57.9 -> 47.2 mm, at bound [], 24 s
+[n25 B all_real] roll+mu s4: goal on training launches 0.0568, validation 85.0 -> 63.6 mm, at bound [], 14 s
+[n25 B all_real] slip+mu s4: goal on training launches 0.0405, validation 57.9 -> 45.2 mm, at bound [], 26 s

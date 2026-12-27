@@ -1,0 +1,7 @@
+launch 300, 3 s, inertia 2/5 by hand against C: largest difference 5.1e-03 mm, spin 2.8e-03 rad/s
+launch 355, 3 s, inertia 2/5 by hand against C: largest difference 3.6e-01 mm, spin 5.3e+00 rad/s
+solid ball, rolling resistance of launch 300 (0.32 m/s^2): rolls after 0.13 s at 0.687 of its speed (law without resistance: 0.714)
+solid ball, almost no rolling resistance: rolls after 0.12 s at 0.720 of its speed (law without resistance: 0.714)
+hollow ball, rolling resistance of launch 300 (0.32 m/s^2): rolls after 0.18 s at 0.557 of its speed (law without resistance: 0.600)
+hollow ball, almost no rolling resistance: rolls after 0.16 s at 0.607 of its speed (law without resistance: 0.600)
+filter core with 1 / 0.4 against the normal core: largest difference 0.0e+00 mm

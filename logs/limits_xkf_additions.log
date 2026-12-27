@@ -1,0 +1,103 @@
+Forecast 0.5 s ahead (mm), all learned on the same 113 hits: with the addition against without it
+hop against none
+      90 normal hits                     69.4 ->   60.5     -8.9 [ -12.4,   -2.2]  better in  67 of  90 hits, 7 of 8 matches, p 1.3e-07
+         slower than 1.5 m/s             44.5 ->   41.6     -2.9 [  -7.0,   +1.0]  better in  35 of  54 hits, 5 of 8 matches, p 1.3e-02
+         faster than 1.5 m/s            106.6 ->   88.7    -17.9 [ -21.0,   -7.1]  better in  32 of  36 hits, 6 of 6 matches, p 5.8e-07
+      19 free balls that still slide    147.4 ->  177.5    +30.0 [ -10.1,  +50.5]  better in  10 of  19 hits, 3 of 5 matches, p 3.8e-01
+      all 113 free or normal hits        82.4 ->   79.5     -2.8 [  -7.7,   -0.3]  better in  81 of 113 hits, 6 of 8 matches, p 4.5e-07
+bank against none
+      90 normal hits                     69.4 ->   66.0     -3.4 [  -7.9,   -0.9]  better in  52 of  90 hits, 6 of 8 matches, p 5.0e-03
+         slower than 1.5 m/s             44.5 ->   41.5     -3.1 [  -7.4,   +0.2]  better in  30 of  54 hits, 5 of 8 matches, p 3.2e-02
+         faster than 1.5 m/s            106.6 ->  102.8     -3.8 [ -12.5,   -1.5]  better in  22 of  36 hits, 5 of 6 matches, p 6.7e-02
+      19 free balls that still slide    147.4 ->  142.9     -4.6 [ -26.3,  +52.3]  better in  12 of  19 hits, 2 of 5 matches, p 9.8e-02
+      all 113 free or normal hits        82.4 ->   79.0     -3.4 [  -8.4,   +5.3]  better in  66 of 113 hits, 5 of 8 matches, p 2.1e-03
+roll+hop against roll
+      90 normal hits                     76.2 ->   72.5     -3.7 [  -6.8,   +0.2]  better in  60 of  90 hits, 5 of 8 matches, p 2.0e-04
+         slower than 1.5 m/s             51.3 ->   50.8     -0.5 [  -0.8,   -0.2]  better in  34 of  54 hits, 6 of 8 matches, p 7.5e-02
+         faster than 1.5 m/s            113.4 ->  105.0     -8.5 [ -11.7,   +2.6]  better in  26 of  36 hits, 3 of 6 matches, p 1.9e-04
+      19 free balls that still slide    136.6 ->  126.7     -9.9 [ -15.5,   +4.3]  better in  12 of  19 hits, 3 of 5 matches, p 4.8e-02
+      all 113 free or normal hits        86.9 ->   81.9     -5.0 [  -8.8,   +0.5]  better in  76 of 113 hits, 6 of 8 matches, p 7.2e-06
+hop+bank against bank
+      90 normal hits                     66.0 ->   56.6     -9.4 [ -16.5,   -1.0]  better in  70 of  90 hits, 8 of 8 matches, p 1.2e-08
+         slower than 1.5 m/s             41.5 ->   40.5     -0.9 [  -2.6,   +0.1]  better in  39 of  54 hits, 6 of 8 matches, p 3.6e-04
+         faster than 1.5 m/s            102.8 ->   80.8    -22.0 [ -28.8,   -1.1]  better in  31 of  36 hits, 5 of 6 matches, p 4.5e-07
+      19 free balls that still slide    142.9 ->  126.4    -16.4 [ -48.5,   +9.8]  better in  14 of  19 hits, 4 of 5 matches, p 8.4e-02
+      all 113 free or normal hits        79.0 ->   67.9    -11.1 [ -17.1,   -0.7]  better in  88 of 113 hits, 7 of 8 matches, p 2.0e-09
+hop+bank against hop
+      90 normal hits                     60.5 ->   56.6     -3.8 [  -6.1,   -0.7]  better in  55 of  90 hits, 8 of 8 matches, p 6.2e-03
+         slower than 1.5 m/s             41.6 ->   40.5     -1.1 [  -2.6,   -0.3]  better in  32 of  54 hits, 8 of 8 matches, p 5.0e-02
+         faster than 1.5 m/s             88.7 ->   80.8     -7.9 [  -9.9,   -0.8]  better in  23 of  36 hits, 6 of 6 matches, p 2.6e-02
+      19 free balls that still slide    177.5 ->  126.4    -51.0 [ -79.2,   +6.5]  better in  13 of  19 hits, 3 of 5 matches, p 1.8e-02
+      all 113 free or normal hits        79.5 ->   67.9    -11.7 [ -19.7,   -1.0]  better in  70 of 113 hits, 7 of 8 matches, p 5.1e-04
+hop+bank+lam against hop+bank
+      90 normal hits                     56.6 ->   56.1     -0.5 [  -1.1,   +0.9]  better in  45 of  90 hits, 4 of 8 matches, p 8.8e-02
+         slower than 1.5 m/s             40.5 ->   40.7     +0.2 [  -0.8,   +1.7]  better in  22 of  54 hits, 3 of 8 matches, p 4.8e-01
+         faster than 1.5 m/s             80.8 ->   79.2     -1.5 [  -3.2,   +0.8]  better in  23 of  36 hits, 4 of 6 matches, p 6.9e-02
+      19 free balls that still slide    126.4 ->  125.8     -0.6 [ -13.4,   +6.1]  better in  11 of  19 hits, 2 of 5 matches, p 2.8e-01
+      all 113 free or normal hits        67.9 ->   67.3     -0.6 [  -2.3,   +0.4]  better in  59 of 113 hits, 4 of 8 matches, p 4.2e-02
+hop+bank+freeze against hop+bank
+      90 normal hits                     56.6 ->   56.3     -0.3 [  -1.4,   +1.2]  better in  38 of  90 hits, 4 of 8 matches, p 7.1e-01
+         slower than 1.5 m/s             40.5 ->   41.6     +1.1 [  +0.2,   +2.1]  better in  15 of  54 hits, 3 of 8 matches, p 1.0e+00
+         faster than 1.5 m/s             80.8 ->   78.5     -2.3 [  -2.8,   -0.3]  better in  23 of  36 hits, 5 of 6 matches, p 2.6e-02
+      19 free balls that still slide    126.4 ->  101.9    -24.5 [ -33.9,   -8.0]  better in  17 of  19 hits, 5 of 5 matches, p 2.1e-04
+      all 113 free or normal hits        67.9 ->   63.5     -4.3 [  -6.8,   +0.4]  better in  57 of 113 hits, 5 of 8 matches, p 9.7e-02
+hop+bank+freeze against hop
+      90 normal hits                     60.5 ->   56.3     -4.1 [  -7.4,   +0.1]  better in  51 of  90 hits, 6 of 8 matches, p 6.9e-02
+         slower than 1.5 m/s             41.6 ->   41.6     -0.1 [  -2.1,   +1.6]  better in  27 of  54 hits, 5 of 8 matches, p 6.2e-01
+         faster than 1.5 m/s             88.7 ->   78.5    -10.2 [ -12.6,   -1.4]  better in  24 of  36 hits, 6 of 6 matches, p 9.6e-03
+      19 free balls that still slide    177.5 ->  101.9    -75.6 [-103.9,  -16.7]  better in  16 of  19 hits, 5 of 5 matches, p 2.1e-04
+      all 113 free or normal hits        79.5 ->   63.5    -16.0 [ -25.7,   -1.4]  better in  69 of 113 hits, 8 of 8 matches, p 1.1e-03
+hop+bank+freeze+lam against hop+bank+freeze
+      90 normal hits                     56.3 ->   55.4     -1.0 [  -2.3,   -0.2]  better in  48 of  90 hits, 6 of 8 matches, p 4.1e-02
+         slower than 1.5 m/s             41.6 ->   40.7     -0.9 [  -2.0,   +0.2]  better in  26 of  54 hits, 4 of 8 matches, p 9.8e-02
+         faster than 1.5 m/s             78.5 ->   77.3     -1.1 [  -3.6,   +0.1]  better in  22 of  36 hits, 4 of 6 matches, p 1.4e-01
+      19 free balls that still slide    101.9 ->  110.7     +8.8 [  +0.8,  +13.0]  better in   5 of  19 hits, 0 of 5 matches, p 1.0e+00
+      all 113 free or normal hits        63.5 ->   64.3     +0.8 [  -1.9,   +2.3]  better in  56 of 113 hits, 4 of 8 matches, p 4.3e-01
+
+Forecast 0.5 s ahead (mm), extended filter = hop+bank+freeze+lam, learned on 113 hits
+90 normal hits                   extended   55.4
+      against our filter, same hits                69.4    -14.0 [ -19.9,   -5.4]  better in  68 of  90 hits, 8 of 8 matches, p 1.5e-09
+      against our filter, 90 hits (paper)          63.1     -7.8 [ -11.8,   -1.6]  better in  56 of  90 hits, 6 of 8 matches, p 4.4e-05
+      against rolling filter + hop, same hits      72.5    -17.1 [ -23.9,   -8.3]  better in  73 of  90 hits, 8 of 8 matches, p 2.9e-11
+      against rolling filter, same hits            76.2    -20.8 [ -30.6,   -8.6]  better in  73 of  90 hits, 8 of 8 matches, p 7.4e-12
+      against rolling filter, 90 hits (paper)      75.3    -20.0 [ -30.2,   -6.9]  better in  76 of  90 hits, 8 of 8 matches, p 4.8e-13
+   slower than 1.5 m/s           extended   40.7
+      against our filter, same hits                44.5     -3.8 [  -7.6,   -0.1]  better in  36 of  54 hits, 6 of 8 matches, p 1.7e-03
+      against our filter, 90 hits (paper)          41.4     -0.7 [  -2.8,   +0.8]  better in  24 of  54 hits, 3 of 8 matches, p 4.8e-01
+      against rolling filter + hop, same hits      50.8    -10.2 [ -13.1,   -7.1]  better in  41 of  54 hits, 8 of 8 matches, p 3.4e-06
+      against rolling filter, same hits            51.3    -10.6 [ -13.7,   -7.6]  better in  41 of  54 hits, 8 of 8 matches, p 2.4e-06
+      against rolling filter, 90 hits (paper)      48.3     -7.6 [ -11.3,   -3.3]  better in  43 of  54 hits, 8 of 8 matches, p 8.3e-07
+   faster than 1.5 m/s           extended   77.3
+      against our filter, same hits               106.6    -29.3 [ -34.1,  -14.0]  better in  32 of  36 hits, 6 of 6 matches, p 1.8e-08
+      against our filter, 90 hits (paper)          95.7    -18.3 [ -20.9,   -6.5]  better in  32 of  36 hits, 6 of 6 matches, p 3.6e-07
+      against rolling filter + hop, same hits     105.0    -27.6 [ -32.8,   -8.2]  better in  32 of  36 hits, 5 of 6 matches, p 5.4e-08
+      against rolling filter, same hits           113.4    -36.1 [ -44.1,   -8.6]  better in  32 of  36 hits, 5 of 6 matches, p 1.6e-08
+      against rolling filter, 90 hits (paper)     115.9    -38.5 [ -45.0,  -16.5]  better in  33 of  36 hits, 6 of 6 matches, p 1.0e-09
+19 free balls that still slide   extended  110.7
+      against our filter, same hits               147.4    -36.7 [ -41.7,  -14.5]  better in  17 of  19 hits, 4 of 5 matches, p 2.1e-04
+      against our filter, 90 hits (paper)         136.0    -25.3 [ -45.7,  -17.0]  better in  15 of  19 hits, 4 of 5 matches, p 1.4e-02
+      against rolling filter + hop, same hits     126.7    -16.0 [ -23.8,   -5.7]  better in  11 of  19 hits, 4 of 5 matches, p 1.1e-01
+      against rolling filter, same hits           136.6    -25.9 [ -33.3,   -9.5]  better in  13 of  19 hits, 5 of 5 matches, p 1.6e-02
+      against rolling filter, 90 hits (paper)     148.6    -37.9 [ -52.9,  -33.4]  better in  16 of  19 hits, 5 of 5 matches, p 2.0e-03
+all 113 free or normal hits      extended   64.3
+      against our filter, same hits                82.4    -18.0 [ -24.1,   -8.4]  better in  89 of 113 hits, 8 of 8 matches, p 1.9e-12
+      against our filter, 90 hits (paper)          75.0    -10.6 [ -13.3,   -4.7]  better in  74 of 113 hits, 7 of 8 matches, p 1.0e-06
+      against rolling filter + hop, same hits      81.9    -17.5 [ -23.1,   -9.4]  better in  88 of 113 hits, 8 of 8 matches, p 3.4e-11
+      against rolling filter, same hits            86.9    -22.6 [ -31.8,   -9.7]  better in  90 of 113 hits, 8 of 8 matches, p 3.1e-13
+      against rolling filter, 90 hits (paper)      88.2    -23.9 [ -32.0,  -11.1]  better in  96 of 113 hits, 8 of 8 matches, p 3.7e-15
+
+Forecast 0.2 s ahead (mm), extended filter = hop+bank+freeze+lam, learned on 113 hits
+90 normal hits                   extended   20.5
+      against our filter, same hits                26.8     -6.3 [  -9.8,   -2.1]  better in  72 of  90 hits, 8 of 8 matches, p 4.3e-10
+      against our filter, 90 hits (paper)          24.7     -4.2 [  -6.9,   -0.8]  better in  66 of  90 hits, 8 of 8 matches, p 6.9e-08
+      against rolling filter + hop, same hits      25.0     -4.5 [  -6.3,   -1.9]  better in  61 of  90 hits, 8 of 8 matches, p 2.3e-07
+      against rolling filter, same hits            26.7     -6.2 [  -9.4,   -2.2]  better in  64 of  90 hits, 8 of 8 matches, p 1.2e-08
+      against rolling filter, 90 hits (paper)      27.3     -6.8 [  -9.6,   -3.1]  better in  71 of  90 hits, 7 of 8 matches, p 2.8e-11
+
+Forecast 1.0 s ahead (mm), extended filter = hop+bank+freeze+lam, learned on 113 hits
+90 normal hits                   extended  115.3
+      against our filter, same hits               125.2    -10.0 [ -12.7,   -5.4]  better in  69 of  88 hits, 7 of 8 matches, p 3.9e-07
+      against our filter, 90 hits (paper)         124.2     -8.9 [ -14.4,   -0.8]  better in  53 of  88 hits, 5 of 8 matches, p 6.1e-03
+      against rolling filter + hop, same hits     129.5    -14.3 [ -21.8,   -3.6]  better in  59 of  88 hits, 6 of 8 matches, p 8.5e-03
+      against rolling filter, same hits           129.3    -14.0 [ -22.2,   -3.5]  better in  57 of  88 hits, 6 of 8 matches, p 1.3e-02
+      against rolling filter, 90 hits (paper)     126.6    -11.3 [ -16.4,   -2.8]  better in  59 of  88 hits, 6 of 8 matches, p 1.6e-02

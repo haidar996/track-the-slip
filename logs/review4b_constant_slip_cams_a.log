@@ -1,0 +1,6 @@
+constant ideal start 0: learning error 34.86 mm, at a limit [] (67 s); c_t 0.906, rho_n 1.239, rho_t 0.042
+constant noise start 0: learning error 37.52 mm, at a limit [] (74 s); c_t 0.918, rho_n 1.245, rho_t 0.096
+constant all_plane start 0: learning error 41.75 mm, at a limit [] (77 s); c_t 0.895, rho_n 1.243, rho_t -0.011
+constant dropout_silent_noisy start 0: learning error 70.40 mm, at a limit [] (73 s); c_t 0.885, rho_n 1.254, rho_t 0.003
+constant ideal start 1: learning error 34.83 mm, at a limit [] (114 s); c_t 0.900, rho_n 1.195, rho_t 0.006
+constant noise start 1: learning error 37.24 mm, at a limit [] (88 s); c_t 0.919, rho_n 1.246, rho_t 0.085

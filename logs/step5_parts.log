@@ -1,0 +1,20 @@
+
+Learned on B, tested on C, ideal: 0.5 s error in mm, mean over frames; difference slip - roll [95 % interval over launches]; share of the total gain
+  all frames                             100.0 % of frames   roll+mu   41.5   slip+mu   28.2    -13.4 [-16.8, -9.9]   gain  100 %
+  rolling now, no bounce ahead            68.0 % of frames   roll+mu   21.9   slip+mu   14.0     -7.9 [-11.6, -4.4]   gain   12 %
+  sliding now, no bounce ahead            12.0 % of frames   roll+mu   97.2   slip+mu   58.7    -38.5 [-48.8, -27.7]   gain   53 %
+  rolling now, bounce ahead               15.1 % of frames   roll+mu   61.6   slip+mu   47.0    -14.6 [-19.5, -9.6]   gain   16 %
+  sliding now, bounce ahead                4.9 % of frames   roll+mu  116.3   slip+mu   92.3    -24.0 [-35.9, -12.9]   gain   19 %
+    since last bounce or launch < 0.3 s   20.0 % of frames   roll+mu   89.3   slip+mu   56.2    -33.1 [-40.6, -25.5]   gain   77 %
+    0.3 - 1 s                             41.3 % of frames   roll+mu   42.3   slip+mu   34.2     -8.1 [-13.5, -2.9]   gain   15 %
+    > 1 s                                 38.7 % of frames   roll+mu   16.0   slip+mu    7.2     -8.8 [-10.4, -7.0]   gain    8 %
+
+Learned on B, tested on C, all_real: 0.5 s error in mm, mean over frames; difference slip - roll [95 % interval over launches]; share of the total gain
+  all frames                             100.0 % of frames   roll+mu   56.6   slip+mu   40.1    -16.5 [-20.2, -12.4]   gain  100 %
+  rolling now, no bounce ahead            69.0 % of frames   roll+mu   34.9   slip+mu   25.1     -9.8 [-13.4, -5.5]   gain   17 %
+  sliding now, no bounce ahead            11.4 % of frames   roll+mu  135.9   slip+mu   88.4    -47.5 [-59.1, -35.2]   gain   54 %
+  rolling now, bounce ahead               15.3 % of frames   roll+mu   71.8   slip+mu   52.9    -18.9 [-25.6, -11.3]   gain   10 %
+  sliding now, bounce ahead                4.2 % of frames   roll+mu  142.4   slip+mu  107.6    -34.8 [-48.5, -20.2]   gain   20 %
+    since last bounce or launch < 0.3 s   19.8 % of frames   roll+mu  110.4   slip+mu   78.1    -32.3 [-39.1, -25.0]   gain   57 %
+    0.3 - 1 s                             41.4 % of frames   roll+mu   61.4   slip+mu   45.7    -15.8 [-20.8, -10.5]   gain   37 %
+    > 1 s                                 38.8 % of frames   roll+mu   24.1   slip+mu   14.7     -9.3 [-12.6, -5.5]   gain    6 %

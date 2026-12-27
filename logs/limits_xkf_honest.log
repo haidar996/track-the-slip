@@ -1,0 +1,21 @@
+match left out                                    sliding   chosen without it     sliding balls of this match: as learned -> chosen (rolling + hop)
+_Warthog_Robotics-vs-UBC_Thunderbots                 1     frozen                147.6 ->  147.5  (165.8)
+ASE_KIKS-vs-RoboCin                                  3     tb 0.3                180.7 ->  180.6  (137.2)
+ASE_TIGERs_Mannheim-vs-RoboDragons                   0     frozen          
+ION_PHASE_The_Bots-vs-TurtleRabbit                   0     frozen          
+ION_PHASE_Warthog_Robotics-vs-RoboJackets            0     frozen          
+ION_PHASE_Delft_Mercurians-vs-ITAndroids            11     frozen                122.6 ->   93.5  (128.5)
+ION_PHASE_The_Bots-vs-TRAPS                          1     frozen                 32.3 ->   32.3  (65.2)
+_The_Bots-vs-Delft_Mercurians                        3     frozen                110.4 ->  109.6  (116.8)
+19 sliding balls, chosen without the match, 109.4 mm, against as learned 126.4: -17.0 [-26.0, -0.0], better in 7 of 19
+19 sliding balls, chosen without the match, 109.4 mm, against rolling + hop 126.7: -17.3 [-34.2, +27.0], better in 13 of 19
+90 normal hits, chosen without the match, 56.6 mm, against as learned 56.6: -0.0 [-0.1, +0.0], better in 6 of 90
+90 normal hits, chosen without the match, 56.6 mm, against rolling + hop 72.5: -15.9 [-22.2, -7.8], better in 74 of 90
+
+Frozen belief, numbers of hop+bank as learned: sliding balls match by match (mm): as learned -> frozen (rolling + hop), balls better than the rolling filter
+_Warthog_Robotics-vs-UBC_Thunderbots              1    147.6 ->  147.5  (165.8)   1 of 1
+ASE_KIKS-vs-RoboCin                               3    180.7 ->  140.0  (137.2)   2 of 3
+ION_PHASE_Delft_Mercurians-vs-ITAndroids         11    122.6 ->   93.5  (128.5)   9 of 11
+ION_PHASE_The_Bots-vs-TRAPS                       1     32.3 ->   32.3  (65.2)   1 of 1
+_The_Bots-vs-Delft_Mercurians                     3    110.4 ->  109.6  (116.8)   1 of 3
+without the match with 11 balls: 8 balls, as learned 131.6, frozen 116.1, rolling + hop 124.1

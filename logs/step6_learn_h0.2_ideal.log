@@ -1,0 +1,6 @@
+[h0.2 B ideal] roll+mu s0: goal on training launches 0.0145, validation 18.3 -> 16.4 mm, at bound ['beta'], 38 s
+[h0.2 B ideal] slip+mu s0: goal on training launches 0.0105, validation 12.4 -> 11.1 mm, at bound [], 70 s
+[h0.2 B ideal] roll+mu s1: goal on training launches 0.0146, validation 21.1 -> 16.6 mm, at bound ['beta'], 40 s
+[h0.2 B ideal] slip+mu s1: goal on training launches 0.0105, validation 13.3 -> 11.1 mm, at bound [], 72 s
+[h0.2 B ideal] roll+mu s2: goal on training launches 0.0146, validation 17.3 -> 16.6 mm, at bound ['beta'], 41 s
+[h0.2 B ideal] slip+mu s2: goal on training launches 0.0105, validation 14.2 -> 11.1 mm, at bound [], 72 s

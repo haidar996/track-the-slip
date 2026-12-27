@@ -1,0 +1,5 @@
+real free start 1: learning error 59.05 mm, r = 0.732, at a limit ['s0'], skipped 0 (63 s)
+real free start 0: learning error 58.86 mm, r = 0.762, at a limit ['s0'], skipped 0 (67 s)
+real free start 2: learning error 59.09 mm, r = 0.711, at a limit [], skipped 0 (71 s)
+real balls, learned share of the spin: start 0: r = 0.762 (58.86 mm), start 1: r = 0.732 (59.05 mm), start 2: r = 0.711 (59.09 mm)
+best start equals the stored numbers of run.py, largest difference: 0.0

@@ -1,0 +1,10 @@
+roll+mu ideal done, 53 s
+roll+mu all_real done, 56 s
+roll+mu noise done, 53 s
+roll+mu all_plane done, 54 s
+roll+mu dropout_silent_noisy done, 52 s
+imm+mu ideal done, 48 s
+imm+mu all_real done, 48 s
+imm+mu noise done, 31 s
+imm+mu all_plane done, 53 s
+imm+mu dropout_silent_noisy done, 56 s

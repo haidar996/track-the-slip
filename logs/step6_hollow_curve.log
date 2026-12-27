@@ -1,0 +1,10 @@
+assumed inertia / (m r^2)                      0.30   0.35   0.40   0.45   0.50   0.55   0.60   0.67   0.75   rolling filter
+rolling starts at this share of the speed   0.77   0.74   0.71   0.69   0.67   0.65   0.62   0.60   0.57
+solid ball, ideal, 0.5 s error (mm)            49.5   44.9   41.8   40.1   39.6   40.8   43.6   47.9   53.9   53.7
+   minus rolling filter, upper end of 95 % int.   -0.3   -4.7   -8.0   -9.6  -10.4   -9.5   -6.8   -2.6   +3.6
+solid ball, all_real, 0.5 s error (mm)         64.6   59.3   56.0   54.8   55.5   58.1   61.7   68.0   76.0   72.8
+   minus rolling filter, upper end of 95 % int.   -3.3   -8.6  -12.0  -13.6  -12.8  -10.3   -6.8   -0.2   +8.2
+hollow ball, ideal, 0.5 s error (mm)           69.3   66.3   62.8   59.4   55.5   52.3   49.6   46.9   46.4   67.6
+   minus rolling filter, upper end of 95 % int.   +6.4   +3.5   +0.1   -3.0   -6.7   -9.8  -12.4  -15.2  -15.8
+hollow ball, all_real, 0.5 s error (mm)        96.9   92.0   86.1   80.4   75.0   70.6   67.3   65.0   64.8   93.9
+   minus rolling filter, upper end of 95 % int.   +8.1   +3.2   -2.7   -8.1  -12.9  -17.0  -20.0  -22.1  -22.2

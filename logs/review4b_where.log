@@ -1,0 +1,10 @@
+240 bounces of the 147 launches; the ball still slides at 24 % of them.  Check: mean of the errors per launch (RMS) ours 52.4, constant 60.4 mm
+   no bounce                      370 forecasts (10 %), 50 launches: ours  23.3, constant  24.2 mm, difference -0.9 [-1.5, -0.2]
+   the ball rolled at the wall   2765 forecasts (71 %), 105 launches: ours  32.1, constant  35.7 mm, difference -3.6 [-4.6, -2.6]
+   the ball slid at the wall      757 forecasts (19 %), 45 launches: ours  68.6, constant  89.7 mm, difference -21.1 [-33.4, -11.0]
+   slid at the first bounce only    306 forecasts (8 %), 25 launches: ours  85.3, constant  90.5 mm, difference -5.3 [-10.9, -0.7]
+   slid at a later bounce           451 forecasts (12 %), 23 launches: ours  57.3, constant  89.2 mm, difference -31.9 [-51.4, -16.0]
+
+real	0m14.217s
+user	0m12.952s
+sys	0m0.471s

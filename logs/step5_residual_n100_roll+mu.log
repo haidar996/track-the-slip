@@ -1,0 +1,10 @@
+[B all_real roll+mu] filter: val h0.5 61.2 mm; readings 27 s
+  seed 0: val h0.5 61.2 -> 52.5 mm (h0.2 27.6 -> 23.1, h1.0 122.5 -> 110.6), best epoch 117 of 220, 62 s
+[B all_real roll+mu] filter: val h0.5 61.3 mm; readings 22 s
+  seed 1: val h0.5 61.3 -> 51.3 mm (h0.2 27.6 -> 22.7, h1.0 120.9 -> 107.3), best epoch 94 of 220, 57 s
+[B all_real roll+mu] filter: val h0.5 62.6 mm; readings 23 s
+  seed 2: val h0.5 62.6 -> 54.0 mm (h0.2 27.6 -> 23.6, h1.0 125.6 -> 113.0), best epoch 62 of 220, 57 s
+[B all_real roll+mu] filter: val h0.5 62.4 mm; readings 24 s
+  seed 3: val h0.5 62.4 -> 53.2 mm (h0.2 28.2 -> 23.1, h1.0 123.3 -> 116.1), best epoch 129 of 220, 62 s
+[B all_real roll+mu] filter: val h0.5 62.1 mm; readings 20 s
+  seed 4: val h0.5 62.1 -> 54.0 mm (h0.2 27.8 -> 23.5, h1.0 122.9 -> 117.1), best epoch 102 of 220, 65 s

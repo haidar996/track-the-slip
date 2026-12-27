@@ -1,0 +1,8 @@
+2025 205 hits done
+2026 183 hits done
+2026 slip+mu+E start 0: learning error 66.04 mm, at a limit [] (59 s)
+2025 slip+mu+E start 0: learning error 70.46 mm, at a limit ['beta', 's0'] (30 s)
+2026 slip+mu+E start 1: learning error 61.44 mm, at a limit ['s0'] (59 s)
+2025 slip+mu+E start 1: learning error 69.57 mm, at a limit ['beta'] (21 s)
+2026 slip+mu+E start 2: learning error 66.05 mm, at a limit [] (46 s)
+2025 slip+mu+E start 2: learning error 70.17 mm, at a limit ['beta', 's0'] (19 s)

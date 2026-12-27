@@ -1,0 +1,4 @@
+slip+mu round 0: error training 37.1, validation 40.5 mm; ball in motion, per launch: 7.5 of 8.2 repeated pictures dropped, 24.9 of 165.5 good ones (297 s)
+slip+mu round 1: error training 36.9, validation 40.4 mm; ball in motion, per launch: 7.5 of 8.2 repeated pictures dropped, 25.0 of 165.5 good ones (261 s)
+slip+mu round 2: error training 37.0, validation 36.9 mm; ball in motion, per launch: 7.5 of 8.2 repeated pictures dropped, 22.7 of 165.5 good ones (43 s)
+slip+mu: round 2 is used

@@ -1,0 +1,36 @@
+                            begin  speed | path fits (mm) before / after | rolls  mu_s   a0     e   mu_w | forecast error of the filter 'none' (mm) in the 5 groups
+IENDLY_Warthog_Robotics-vs  -0.42   3.00 |     49.8     25.9              |  0.85  0.12  0.07  0.41  0.30 |     -    198    202     85     57
+OUP_PHASE_KIKS-vs-RoboCin   -0.59   2.66 |     81.6    125.2              |  0.94  1.50  1.13  0.99  0.30 |     -    246    316    335    100   PUSHED before the wall
+OUP_PHASE_KIKS-vs-RoboCin   -0.47   3.54 |     71.6     53.9              | -0.50  0.19  1.20  0.58  0.30 |     -    340    422    168      -
+OUP_PHASE_KIKS-vs-RoboCin   -0.76   2.81 |     11.5     15.4              |  0.62  0.06  2.11  0.49  0.30 |    46     94    102     37     49
+OUP_PHASE_KIKS-vs-RoboCin   -0.38   5.93 |      3.0      3.6              | -0.29  0.32  0.47  0.88  0.45 |     -    198    100     55     91
+OUP_PHASE_KIKS-vs-RoboCin   -0.72   3.15 |     30.1     26.9              | -0.50  0.20  0.54  0.51  0.30 |    81    187    107    122    107   PUSHED before the wall
+OUP_PHASE_TIGERs_Mannheim-  -0.89   2.07 |    217.7    259.6              |  1.50  0.03  0.05  0.50  0.30 |   723    634   1044    513      -   PUSHED before the wall   touched after the wall
+IMINATION_PHASE_Delft_Merc  -0.85   5.52 |      4.1     64.5              | -0.50  0.26  0.76  0.63  0.30 |   169    103    452    333    163
+IMINATION_PHASE_Delft_Merc  -0.27   5.02 |     10.6     11.8              | -0.34  0.18  0.14  0.41  0.30 |     -    131    177    106     53
+IMINATION_PHASE_Delft_Merc  -0.29   5.18 |     12.3      8.6              | -0.20  0.19  0.23  0.45  0.30 |     -    201     24     56     28
+IMINATION_PHASE_Delft_Merc  -0.42   4.94 |     24.0     19.3              | -0.43  0.29  0.42  0.42  0.30 |     -    184    138     54     19
+IMINATION_PHASE_Delft_Merc  -0.79   5.58 |      3.1      2.2              | -0.21  0.29  0.33  0.74  0.61 |   228     80    118     24     40
+IMINATION_PHASE_Delft_Merc  -0.64   5.43 |      4.1      2.6              | -0.31  0.28  0.35  0.84  0.53 |     -    132     87     72     41
+IMINATION_PHASE_Delft_Merc  -0.26   5.52 |      6.2      9.2              | -0.37  0.29  0.50  0.44  0.30 |     -    299    100    159     47
+IMINATION_PHASE_Delft_Merc  -1.00   5.03 |     10.7     20.5              |  0.10  0.62  0.98  0.74  0.30 |   124     62    142     50     44   touched after the wall
+IMINATION_PHASE_Delft_Merc  -0.46   5.37 |      3.5      4.8              | -0.13  0.26  1.15  0.74  0.44 |     -    118      -      -      -
+IMINATION_PHASE_Delft_Merc  -0.46   5.45 |      1.9      7.9              | -0.33  0.27  0.43  0.73  0.34 |     -    113    201    239     35
+IMINATION_PHASE_Delft_Merc  -0.70   5.41 |      3.0      3.3              | -0.38  0.31  0.29  0.80  0.41 |   229    114     56     24     35
+IMINATION_PHASE_Delft_Merc  -0.50   5.64 |     11.7    187.9              | -0.50  0.26  3.00  0.99  0.87 |     -    175    544    860    956   touched after the wall
+IMINATION_PHASE_Delft_Merc  -0.57   3.79 |      4.6      9.0              | -0.07  0.26  0.36  0.50  0.30 |     -    110     68     58     30
+IMINATION_PHASE_The_Bots-v  -0.42   3.18 |      9.1     19.4              | -0.03  0.20  0.06  0.56  0.31 |     -     98      -      -      -
+IENDLY_The_Bots-vs-Delft_M  -1.00   2.54 |     43.8     31.7              |  0.97  1.50  1.02  0.99  0.30 |    22    148    184     53     60
+IENDLY_The_Bots-vs-Delft_M  -0.42   5.37 |      6.5      7.4              | -0.37  0.30  0.43  0.65  0.32 |     -    298    383    266     86
+IENDLY_The_Bots-vs-Delft_M  -0.45   2.06 |     14.0      6.2              |  0.45  0.11  0.29  0.49  0.30 |     -     60     67     44     15
+IENDLY_Warthog_Robotics-vs  -0.37   1.19 |      4.1      3.8              |  0.38  0.14  0.23  0.55  0.30 | 
+OUP_PHASE_KIKS-vs-RoboCin   -0.68   1.58 |     27.2     27.1              |  0.92  1.50  0.79  0.99  0.30 | 
+OUP_PHASE_TIGERs_Mannheim-  -1.00   2.49 |     32.3     24.6              |  1.22  1.50  0.84  0.79  0.30 | 
+IMINATION_PHASE_Delft_Merc  -0.44   3.97 |     20.2     20.2              |  0.22  0.13  0.66  0.56  0.30 | 
+IMINATION_PHASE_Delft_Merc  -1.00   4.26 |      6.8     15.8              |  0.22  0.34  0.74  0.67  0.30 | 
+IMINATION_PHASE_Delft_Merc  -0.86   5.47 |     14.4     29.7              | -0.50  0.29  0.34  0.51  0.30 | 
+IMINATION_PHASE_Delft_Merc  -1.00   1.68 |     11.2     15.4              |  0.98  0.25  0.34  0.60  0.30 | 
+IMINATION_PHASE_The_Bots-v  -1.00   2.43 |     17.0     20.0              |  1.50  0.35  0.71  0.80  0.30 | 
+IMINATION_PHASE_The_Bots-v  -1.00   1.36 |      5.9      6.9              |  0.81  0.11  0.28  0.60  0.30 | 
+IENDLY_The_Bots-vs-Delft_M  -1.00   2.06 |      7.9     11.7              |  0.56  0.07  0.05  0.40  0.30 | 
+exit 0

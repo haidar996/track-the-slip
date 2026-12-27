@@ -1,0 +1,63 @@
+learned numbers of the three starts and of the hop (8 folds):
+  cn       0.041    0.013    0.038    0.034    0.045    0.023    0.044    0.026
+  b0       1.641    2.074    1.736    1.967    1.755    2.144    1.801    1.870
+  b1       1.175    1.463    1.089    1.347    1.074    1.073    1.250    1.133
+  s0       0.557    0.373    0.457    0.331    0.543    0.256    0.450    0.757
+  mu_s     0.303    0.299    0.292    0.303    0.295    0.251    0.296    0.296
+  mu_w     0.986    1.000    1.000    1.000    0.996    0.903    0.993    0.990
+  sigma    0.019    0.033    0.017    0.020    0.016    0.017    0.017    0.022
+  q_w      6.566    9.902    5.013    6.442    5.686    1.036    5.773    9.243
+  sig_w    0.170    0.248    0.163    0.207    0.122    0.424    0.156    0.278
+  hop      1.464    1.454    1.460    1.451    1.453    1.290    1.452    1.468
+  ef       0.564    0.651    0.566    0.568    0.572    0.725    0.569    0.551
+
+                                              19 sliding   90 normal
+roll                                               136.6        76.2
+roll+hop                                           126.7        72.5
+none                                               147.4        69.4
+hop                                                177.5        60.5
+bank                                               142.9        66.0
+hop+bank                                           126.4        56.6
+our filter + hop, one start set by hand, s0 as learned
+   share of sliding 0                              165.2        61.6
+   share of sliding 0.25                           194.3        60.5
+   share of sliding 0.5                            175.9        62.3
+   share of sliding 0.75                           189.7        70.8
+   share of sliding 1                              199.6        82.1
+   share of sliding 1.25                           195.9       100.3
+   share of sliding 1.5                            184.1       113.7
+   share of sliding 1.75                           197.9       127.2
+   best in hindsight, shares 0 to 1                125.0        57.2
+   best in hindsight, all shares                    96.3        56.8
+our filter + hop, one start set by hand, s0 0.15
+   share of sliding 0                              165.1        61.6
+   share of sliding 0.25                           163.0        60.5
+   share of sliding 0.5                            161.4        61.0
+   share of sliding 0.75                           138.0        66.7
+   share of sliding 1                              116.8        76.1
+   share of sliding 1.25                           125.1        91.6
+   share of sliding 1.5                            140.5       104.5
+   share of sliding 1.75                           166.6       117.3
+   best in hindsight, shares 0 to 1                101.1        56.7
+   best in hindsight, all shares                    82.2        55.6
+
+every sliding ball: speed at the start, braking, begin | roll+hop, hop, hop+bank | shares 0 0.25 0.5 0.75 1 1.25 1.5 1.75
+OUP_PHASE_KIKS-vs-RoboC   3.8  -2.6 -0.47 |   227   271   257 |   272   272   271   264   255   238   247   246   best 1.25
+IMINATION_PHASE_Delft_M   5.1  -1.8 -0.27 |   155   412   236 |   291   399   413   406   376   328    96   106   best 1.5
+IMINATION_PHASE_Delft_M   5.3  -4.8 -0.29 |    81   551   235 |   247   602   550   517   519    86   359   245   best 1.25
+IMINATION_PHASE_Delft_M   5.5  -2.8 -0.26 |   162   563   229 |   305   548   563   547   474   211   218   186   best 1.75
+OUP_PHASE_KIKS-vs-RoboC   5.8  -3.1 -0.38 |    92   157   207 |   242   233   135   120   263   292   302   303   best 0.75
+IENDLY_The_Bots-vs-Delf   5.2  -2.5 -0.42 |   164   211   186 |   235   217   220   229   218   197   190   185   best 1.75
+IENDLY_Warthog_Robotics   3.1  -1.2 -0.42 |   166   147   148 |   144   144   149   150   238   192   215   212   best 0
+IMINATION_PHASE_Delft_M   4.8  -1.4 -0.42 |   130   104   139 |   198   198    93   625   604   587    72   239   best 1.5
+IMINATION_PHASE_Delft_M   5.4  -2.1 -0.85 |   233   126   127 |   151   133   124   118   116   504   491   475   best 1
+IMINATION_PHASE_Delft_M   5.3  -2.6 -0.46 |    87   156   110 |   167   163   155    67    75    95   121   158   best 0.75
+IENDLY_The_Bots-vs-Delf   2.3  -1.4 -1.00 |    96    97   101 |    98    97    97   101   112   127   142   153   best 0.5
+OUP_PHASE_KIKS-vs-RoboC   2.7  -1.1 -0.76 |    93    78    78 |    77    77    77    94   106   143   172   209   best 0.25
+IMINATION_PHASE_Delft_M   5.5  -2.1 -0.79 |   175    90    61 |   126    99    88    63    62   104   154   192   best 1
+IMINATION_PHASE_Delft_M   5.3  -2.7 -0.70 |   152    91    59 |   123   113    88    61    48    99   137   183   best 1
+IMINATION_PHASE_Delft_M   3.7  -2.6 -0.57 |    74    58    58 |    72    67    57    48    43    78    70    82   best 1
+IMINATION_PHASE_Delft_M   5.3  -2.6 -0.64 |   104    69    56 |    98    82    69    65   114   142   144   176   best 0.75
+IENDLY_The_Bots-vs-Delf   2.2  -2.5 -0.45 |    91    48    44 |    51    47    45    46    56    96    94   105   best 0.5
+IMINATION_PHASE_Delft_M   5.3  -2.1 -0.46 |    60    90    38 |   144   123    93    45    72   122   147   148   best 0.75
+IMINATION_PHASE_The_Bot   3.2  -1.6 -0.42 |    65    53    32 |    99    79    55    38    42    83   127   156   best 0.75

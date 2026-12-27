@@ -1,0 +1,20 @@
+
+Set C, mean error in mm on the development-test launches, start with the lowest training error; h0.5 (h0.2 / h1.0)
+  filter                       ideal                   noise                all_real               all_plane    dropout_silent_noisy
+  roll           53.4 (16.7 / 116.5)     58.2 (20.0 / 122.8)     70.4 (31.4 / 134.6)     62.7 (24.7 / 126.4)     78.2 (36.6 / 141.8)
+  roll+E         53.4 (16.7 / 116.4)     58.1 (19.9 / 122.7)     70.4 (31.3 / 134.8)     62.7 (24.7 / 126.4)     77.6 (35.6 / 141.9)
+  roll+mu        51.6 (16.1 / 113.1)     55.7 (19.4 / 116.2)     67.7 (30.6 / 128.2)     60.1 (24.1 / 119.7)     77.6 (36.6 / 139.5)
+  roll+mu+E      51.6 (16.1 / 113.4)     55.6 (19.3 / 116.3)     67.6 (30.6 / 128.3)     60.1 (24.1 / 119.8)     77.5 (35.9 / 141.3)
+  slip            42.1 (12.9 / 98.0)     45.9 (15.6 / 103.2)     58.6 (25.1 / 118.6)     51.6 (20.3 / 109.5)     69.8 (32.2 / 131.7)
+  slip+E          42.1 (12.9 / 97.9)     45.9 (15.7 / 103.1)     58.3 (25.1 / 118.2)     51.5 (20.2 / 109.5)     69.5 (32.5 / 131.3)
+  slip+mu         37.0 (12.4 / 82.3)      39.2 (14.0 / 84.7)     51.6 (22.9 / 101.8)      45.1 (18.8 / 92.5)     71.4 (34.6 / 131.6)
+  slip+mu+E       36.7 (12.3 / 81.1)      39.2 (14.0 / 84.5)     51.5 (22.9 / 101.6)      45.0 (18.7 / 92.4)     69.4 (33.8 / 125.7)
+  spread between starts (max - min, training h0.5): median 0.12, largest 1.65 mm
+  spread between starts (max - min, validation h0.5): median 0.16, largest 2.59 mm
+  ideal                 slip+mu+E - roll+mu: -15.0 mm [-18.8, -11.0] | mean effect of the law -13.1 [-16.5, -9.6], friction -3.5 [-4.9, -2.1], restitution -0.1 [-0.2, +0.1]
+  noise                 slip+mu+E - roll+mu: -16.5 mm [-19.9, -13.1] | mean effect of the law -14.4 [-17.6, -11.1], friction -4.6 [-6.0, -3.2], restitution -0.1 [-0.2, +0.1]
+  all_real              slip+mu+E - roll+mu: -16.2 mm [-21.0, -10.8] | mean effect of the law -14.0 [-18.3, -9.3], friction -4.8 [-6.8, -2.8], restitution -0.1 [-0.3, +0.1]
+  all_plane             slip+mu+E - roll+mu: -15.2 mm [-18.9, -11.4] | mean effect of the law -13.1 [-16.6, -9.6], friction -4.5 [-6.2, -2.9], restitution -0.1 [-0.2, +0.1]
+  dropout_silent_noisy  slip+mu+E - roll+mu: -8.3 mm [-13.7, -2.1] | mean effect of the law -7.7 [-12.2, -2.7], friction +0.2 [-2.4, +3.6], restitution -0.8 [-2.2, +0.3]
+
+CHECKPOINT on C: PASSED

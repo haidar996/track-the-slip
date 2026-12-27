@@ -18,3 +18,23 @@ original commits. The dates are those of our own computer, not of a public regis
 Checksum lists: `docs/protocol_v2_files.txt` (final test in simulation), `docs/real_ball_test_files.txt` (RoboCup 2026),
 `docs/real_ball_2025_files.txt` (RoboCup 2025), `docs/catch_mppi_lock.json` and `docs/catch_test_2_files.json` (catching).
 Some files in these lists are not in this repository: see "What is not here" in `README.md`.
+
+## Analyses after the tests
+
+These analyses are not tests. Their data were known, because the tests had been evaluated before. Their rules or programs
+were committed before the first run whose result we report. The paper calls them analyses.
+
+| Commit | Date | Message |
+|---|---|---|
+| `b0c6620fae7cf2fad765d5f2b77e861e2d3ebfe0` | 2026-12-25 17:18:25 +0300 | Rules and programs of two extra checks, before their first run: spin memory off/on/learned for all 5 cameras, honest uncertainty |
+| `5e132ce8fdbd5d07c1e04058b79e7f1a9b5cd8d4` | 2026-12-27 13:05:31 +0300 | Rules and program: fair network with much data on real balls (corrects net25 large) |
+| `fc78b59cd4e9332a4d9b95b0778a27ec82ed621e` | 2026-12-27 13:20:18 +0300 | Rules and program: the same network on the slip filter, real balls (before the first run) |
+| `24ccfd7d949913d789f0c4d89263500e26ae3c48` | 2026-12-27 13:31:52 +0300 | Rules and program: extended filter on the 242 hits of the first event, an analysis after the test (before the first run); what the network corrects |
+| `7b8ac9a0930f8292bd57e5971380a68ad4b07bb5` | 2026-12-27 13:51:36 +0300 | Rules and program: is the spin needed as a state, or would a learned constant slip after a bounce do the same? (before the first run) |
+| `476f9a746eca270b773f9b345a8cb8bebe3d4089` | 2026-12-27 13:53:50 +0300 | Rules and program: the hop after the wall as independent evidence for the spin of the real balls (before the first run in this form) |
+| `394fcbf1fc01e1bc5486e77c9d443c2815dfdb69` | 2026-12-27 13:57:27 +0300 | Rules and program: real balls seen by a robot-like camera (before the first run); restitution variant on the learning hits |
+| `368a463ed123df240caad31946742fad153d5a43` | 2026-12-27 14:03:08 +0300 | Rules and program: does the memory of the spin help on real balls that still slide before the wall? (before the first run) |
+| `c63a2cd2ba4f7286ca2a62b9893883ae8e05bc03` | 2026-12-27 14:05:58 +0300 | Rules and program: particle filter with the same physics against our Kalman filter (before the run on all launches) |
+| `15320c8436fb96c1c5247402355e9a70d00d1fd6` | 2026-12-27 14:08:19 +0300 | Constant-slip filter for all five cameras and simulators B, C, D (program, before the runs) |
+| `66211b6bfd6df290e555e77912748288a036a8e2` | 2026-12-27 14:11:34 +0300 | Programs: learned constant slip with 10 real hits, transfer between events, and where the memory helps in simulator C (before the runs) |
+| `6a02b1fd9f93817200f8ee103e8075c9b6035671` | 2026-12-27 14:14:46 +0300 | Rules and program: sigma-point filter with the same law against our extended Kalman filter (before the first run) |

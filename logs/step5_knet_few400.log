@@ -1,0 +1,15 @@
+n 25, subset 0: validation 74.5 mm, epoch 0 of 440, 1.1 min
+n 25, subset 1: validation 74.1 mm, epoch 19 of 459, 1.6 min
+n 25, subset 2: validation 74.5 mm, epoch 0 of 440, 1.6 min
+n 25, subset 3: validation 74.4 mm, epoch 13 of 453, 1.7 min
+n 25, subset 4: validation 74.5 mm, epoch 1 of 441, 1.5 min
+n 50, subset 0: validation 72.2 mm, epoch 119 of 339, 1.4 min
+n 50, subset 1: validation 71.7 mm, epoch 87 of 307, 1.2 min
+n 50, subset 2: validation 72.1 mm, epoch 136 of 356, 1.2 min
+n 50, subset 3: validation 70.4 mm, epoch 94 of 314, 1.2 min
+n 50, subset 4: validation 69.3 mm, epoch 125 of 345, 1.3 min
+n 100, subset 0: validation 69.8 mm, epoch 243 of 353, 1.7 min
+n 100, subset 1: validation 67.8 mm, epoch 99 of 209, 1.1 min
+n 100, subset 2: validation 67.2 mm, epoch 144 of 254, 1.2 min
+n 100, subset 3: validation 66.1 mm, epoch 146 of 256, 1.2 min
+n 100, subset 4: validation 67.8 mm, epoch 109 of 219, 1.1 min

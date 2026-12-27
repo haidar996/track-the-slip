@@ -1,0 +1,21 @@
+ideal: learning errors [34.9, 34.8, 35.3]; best: c_t 0.90, rho_n 1.20, rho_t 0.01
+   B: rolling 47.7, forgets 41.0, constant 35.2, ours 31.1 mm; ours - constant -4.2 [-6.3, -2.4], better in 95 of 147, p = 7.8e-07
+   C: rolling 53.1, forgets 45.9, constant 44.4, ours 39.6 mm; ours - constant -4.8 [-7.0, -2.9], better in 103 of 147, p = 1.3e-08
+   D: rolling 39.4, forgets 35.5, constant 33.6, ours 32.3 mm; ours - constant -1.2 [-3.1, +0.3], better in 55 of 123, p = 7.4e-01
+noise: learning errors [37.5, 37.2, 37.4]; best: c_t 0.92, rho_n 1.25, rho_t 0.09
+   B: rolling 50.0, forgets 43.2, constant 39.1, ours 34.7 mm; ours - constant -4.4 [-6.4, -2.7], better in 101 of 147, p = 1.7e-08
+   C: rolling 58.1, forgets 49.2, constant 48.3, ours 41.6 mm; ours - constant -6.6 [-9.4, -4.3], better in 111 of 147, p = 2.0e-14
+   D: rolling 44.4, forgets 39.2, constant 36.8, ours 35.6 mm; ours - constant -1.3 [-3.3, +0.3], better in 57 of 123, p = 7.8e-01
+all_real: learning errors [49.6, 49.6, 49.7]; best: c_t 0.92, rho_n 1.26, rho_t 0.11
+   B: rolling 60.6, forgets 54.1, constant 50.1, ours 44.7 mm; ours - constant -5.5 [-8.1, -3.3], better in 97 of 147, p = 7.5e-10
+   C: rolling 71.1, forgets 61.0, constant 60.4, ours 52.4 mm; ours - constant -8.0 [-11.5, -5.0], better in 108 of 147, p = 1.3e-13
+   D: rolling 56.4, forgets 51.0, constant 48.9, ours 46.4 mm; ours - constant -2.5 [-5.2, -0.5], better in 57 of 123, p = 3.4e-01
+all_plane: learning errors [41.7, 42.0, 41.8]; best: c_t 0.90, rho_n 1.24, rho_t -0.01
+   B: rolling 54.1, forgets 46.4, constant 42.6, ours 37.9 mm; ours - constant -4.7 [-6.9, -2.7], better in 93 of 147, p = 7.4e-07
+   C: rolling 63.8, forgets 55.4, constant 55.9, ours 50.2 mm; ours - constant -5.7 [-8.3, -3.5], better in 107 of 147, p = 6.7e-11
+   D: rolling 48.1, forgets 41.9, constant 40.3, ours 38.8 mm; ours - constant -1.6 [-3.7, +0.1], better in 52 of 123, p = 9.4e-01
+dropout_silent_noisy: learning errors [70.4, 70.7, 71.2]; best: c_t 0.89, rho_n 1.25, rho_t 0.00
+   B: rolling 76.9, forgets 74.0, constant 71.2, ours 67.6 mm; ours - constant -3.6 [-5.7, -1.7], better in 88 of 147, p = 7.7e-04
+   C: rolling 85.2, forgets 79.7, constant 79.3, ours 73.0 mm; ours - constant -6.3 [-9.0, -3.9], better in 103 of 147, p = 1.3e-08
+   D: rolling 72.5, forgets 73.3, constant 72.0, ours 70.4 mm; ours - constant -1.6 [-3.6, +0.3], better in 54 of 123, p = 6.4e-01
+ours better in 15 of 15 combinations, rule (p < 0.05 and interval below zero) met in 10

@@ -1,0 +1,15 @@
+   pooled seed 0: 388 hits, 23 for the epoch; validation 61.5 -> 45.9 mm, epoch 36 of 68
+   other seed 0: 242 hits, 79 for the epoch; validation 107.4 -> 63.6 mm, epoch 44 of 110
+   tuned seed 0: 67 hits, 23 for the epoch; validation 62.8 -> 50.1 mm, epoch 40 of 294
+   pooled seed 1: 388 hits, 23 for the epoch; validation 57.3 -> 40.2 mm, epoch 43 of 68
+   other seed 1: 240 hits, 81 for the epoch; validation 96.1 -> 63.0 mm, epoch 42 of 110
+   tuned seed 1: 67 hits, 23 for the epoch; validation 49.9 -> 39.6 mm, epoch 69 of 294
+   pooled seed 2: 389 hits, 22 for the epoch; validation 58.9 -> 41.7 mm, epoch 35 of 68
+   other seed 2: 241 hits, 80 for the epoch; validation 78.8 -> 43.4 mm, epoch 37 of 110
+   tuned seed 2: 68 hits, 22 for the epoch; validation 52.9 -> 41.1 mm, epoch 107 of 294
+
+2026: 242 test hits; rolling [ 33.8  84.1 150.7], slip filter [ 30.9  74.7 139.6] mm at 0.2 / 0.5 / 1.0 s
+   network, pooled [ 26.7  68.  132.7], seeds at 0.5 s [67.3, 68.9, 67.6]; slip filter minus network at 0.5 s +6.7 [+2.7, +10.6], better in 1 of 17 matches; at 1.0 s +6.9 [+0.7, +14.3]
+   network, tuned  [ 27.4  69.5 136.1], seeds at 0.5 s [69.8, 70.0, 68.8]; slip filter minus network at 0.5 s +5.1 [-0.4, +10.0], better in 1 of 17 matches; at 1.0 s +3.4 [-3.8, +12.1]
+   network, other  [ 33.2  84.5 152.3], seeds at 0.5 s [83.3, 84.8, 85.5]; slip filter minus network at 0.5 s -9.9 [-15.3, -4.9], better in 15 of 17 matches; at 1.0 s -12.7 [-19.3, -5.9]
+314 s

@@ -1,0 +1,208 @@
+Rehearsal of the real-ball test WITH the IMM (amendment 1), OLD matches only, 2026-12-25, before the new lock.  Program: experiments/real_ball/real_test_rehearsal.py
+
+=== known
+our filters (14 tables): largest difference to the stored result (mm): 0.0   not finite at the same places: True
+opponent in test 5 by the rule (IMM variant with the smaller error on the old matches): imm
+interval as in real_learn.py: True
+90 hits in 8 matches.  Mean error (mm)            0.2 s   0.5 s   1.0 s   | 0.5 s ahead:  hit comes later   over the hit   after the hit
+   roll                               27.4    75.4   126.6   |    46.4           66.3           85.7
+   roll+mu                            27.3    75.3   126.6   |    45.2           66.9           86.0
+   slip                               24.4    62.3   124.7   |    41.7           65.1           60.5
+   slip+mu                            24.7    63.1   124.2   |    45.4           63.9           60.2
+   imm                                26.6    72.5   127.7   |    43.1           66.0           81.0
+   imm+mu                             26.6    73.3   128.2   |    42.4           66.6           81.7
+   roll+mu (simulator B)              32.3    89.5   164.4   |    94.6           82.5           83.9
+   slip+mu (simulator B)              35.8    90.8   161.5   |    72.3           84.8           93.9
+   imm+mu (simulator B)               37.6    97.8   174.8   |    90.0           90.7           98.4
+   straight on                       127.8   476.2  1473.2   |    98.6          721.4          178.3
+
+PRIMARY TEST, 0.5 s ahead, slip+mu against roll+mu: CONFIRMED
+     75.3 ->   63.1 mm,  -12.2 [-18.5, -4.5] (-16 %), p = 8.9e-10, better in 72 of 90 hits and 8 of 8 matches
+   by match: 1 hits -3.1  9 hits -7.5  10 hits -7.1  3 hits -17.4  4 hits -8.6  36 hits -21.7  16 hits -3.3  11 hits -3.3
+
+SECONDARY TESTS (Holm)
+   1  0.2 s ahead: slip+mu against roll+mu: confirmed (corrected p = 8.8e-04)
+        27.3 ->   24.7 mm,   -2.6 [-3.2, -2.0] (-10 %), p = 8.8e-04, better in 54 of 90 hits and 7 of 8 matches
+   2  0.5 s ahead, without adaptive friction: slip against roll: confirmed (corrected p = 4.5e-09)
+        75.4 ->   62.3 mm,  -13.1 [-20.6, -4.2] (-17 %), p = 1.5e-09, better in 68 of 90 hits and 8 of 8 matches
+   3  0.5 s ahead, forecasts made after the hit: slip+mu against roll+mu: confirmed (corrected p = 4.0e-09)
+        86.0 ->   60.2 mm,  -25.8 [-38.6, -10.3] (-30 %), p = 1.0e-09, better in 68 of 88 hits and 8 of 8 matches
+   4  motion law on unseen pictures: slides then rolls against rolls at once: confirmed (corrected p = 5.3e-16)
+         3.1 ->    1.7 mm,   -1.4 [-1.7, -1.1] (-46 %), p = 1.1e-16, better in 88 of 90 hits and 8 of 8 matches
+   5  0.5 s ahead: slip+mu against the IMM (imm): confirmed (corrected p = 1.5e-06)
+        72.5 ->   63.1 mm,   -9.4 [-14.5, -3.2] (-13 %), p = 7.4e-07, better in 69 of 90 hits and 8 of 8 matches
+      motion law, median error: 2.61 -> 1.47 mm
+
+ALSO REPORTED (no test, only for information)
+   0.2 s ahead: slip+mu against roll+mu:   27.3 ->   24.7 mm,   -2.6 [-3.2, -2.0] (-10 %), p = 8.8e-04, better in 54 of 90 hits and 7 of 8 matches
+   0.5 s ahead: slip+mu against roll+mu:   75.3 ->   63.1 mm,  -12.2 [-18.5, -4.5] (-16 %), p = 8.9e-10, better in 72 of 90 hits and 8 of 8 matches
+   1.0 s ahead: slip+mu against roll+mu:  126.6 ->  124.2 mm,   -2.4 [-6.7, +0.9] (-2 %), p = 3.1e-01, better in 51 of 88 hits and 5 of 8 matches
+   0.2 s ahead: slip against roll:   27.4 ->   24.4 mm,   -3.0 [-3.7, -1.7] (-11 %), p = 2.6e-04, better in 53 of 90 hits and 7 of 8 matches
+   0.5 s ahead: slip against roll:   75.4 ->   62.3 mm,  -13.1 [-20.6, -4.2] (-17 %), p = 1.5e-09, better in 68 of 90 hits and 8 of 8 matches
+   1.0 s ahead: slip against roll:  126.6 ->  124.7 mm,   -1.9 [-6.3, +4.7] (-2 %), p = 3.6e-01, better in 53 of 88 hits and 4 of 8 matches
+   0.2 s ahead: roll+mu against roll:   27.4 ->   27.3 mm,   -0.1 [-0.1, +0.0] (-0 %), p = 4.7e-01, better in 47 of 90 hits and 4 of 8 matches
+   0.5 s ahead: roll+mu against roll:   75.4 ->   75.3 mm,   -0.1 [-0.3, +0.3] (-0 %), p = 9.8e-01, better in 41 of 90 hits and 3 of 8 matches
+   1.0 s ahead: roll+mu against roll:  126.6 ->  126.6 mm,   -0.1 [-1.1, +2.1] (-0 %), p = 3.1e-01, better in 45 of 88 hits and 3 of 8 matches
+   0.2 s ahead: slip+mu against slip:   24.4 ->   24.7 mm,   +0.3 [-0.4, +0.7] (+1 %), p = 1.0e+00, better in 32 of 90 hits and 4 of 8 matches
+   0.5 s ahead: slip+mu against slip:   62.3 ->   63.1 mm,   +0.8 [-0.5, +1.8] (+1 %), p = 4.6e-01, better in 47 of 90 hits and 5 of 8 matches
+   1.0 s ahead: slip+mu against slip:  124.7 ->  124.2 mm,   -0.6 [-5.5, +1.9] (-0 %), p = 6.1e-01, better in 35 of 88 hits and 5 of 8 matches
+   0.2 s ahead: slip+mu against imm+mu:   26.6 ->   24.7 mm,   -1.9 [-2.4, -1.5] (-7 %), p = 5.0e-03, better in 54 of 90 hits and 7 of 8 matches
+   0.5 s ahead: slip+mu against imm+mu:   73.3 ->   63.1 mm,  -10.2 [-16.0, -3.2] (-14 %), p = 1.4e-07, better in 66 of 90 hits and 8 of 8 matches
+   1.0 s ahead: slip+mu against imm+mu:  128.2 ->  124.2 mm,   -4.1 [-7.9, +1.4] (-3 %), p = 2.6e-01, better in 52 of 88 hits and 5 of 8 matches
+   0.2 s ahead: slip+mu against imm:   26.6 ->   24.7 mm,   -1.8 [-2.7, -1.3] (-7 %), p = 2.8e-03, better in 55 of 90 hits and 7 of 8 matches
+   0.5 s ahead: slip+mu against imm:   72.5 ->   63.1 mm,   -9.4 [-14.5, -3.2] (-13 %), p = 7.4e-07, better in 69 of 90 hits and 8 of 8 matches
+   1.0 s ahead: slip+mu against imm:  127.7 ->  124.2 mm,   -3.5 [-6.8, +1.3] (-3 %), p = 2.8e-01, better in 52 of 88 hits and 5 of 8 matches
+   0.2 s ahead: imm+mu against roll+mu:   27.3 ->   26.6 mm,   -0.7 [-1.1, -0.2] (-3 %), p = 8.0e-03, better in 56 of 90 hits and 7 of 8 matches
+   0.5 s ahead: imm+mu against roll+mu:   75.3 ->   73.3 mm,   -2.0 [-2.8, -1.2] (-3 %), p = 1.3e-04, better in 62 of 90 hits and 8 of 8 matches
+   1.0 s ahead: imm+mu against roll+mu:  126.6 ->  128.2 mm,   +1.7 [-0.9, +3.5] (+1 %), p = 8.5e-01, better in 44 of 88 hits and 6 of 8 matches
+   0.2 s ahead: imm+mu against imm:   26.6 ->   26.6 mm,   +0.0 [-0.3, +0.2] (+0 %), p = 5.5e-01, better in 45 of 90 hits and 3 of 8 matches
+   0.5 s ahead: imm+mu against imm:   72.5 ->   73.3 mm,   +0.8 [-0.6, +1.6] (+1 %), p = 9.5e-01, better in 37 of 90 hits and 3 of 8 matches
+   1.0 s ahead: imm+mu against imm:  127.7 ->  128.2 mm,   +0.5 [-0.7, +2.8] (+0 %), p = 8.3e-01, better in 41 of 88 hits and 3 of 8 matches
+   0.2 s ahead: slip+mu (simulator B) against roll+mu (simulator B):   32.3 ->   35.8 mm,   +3.5 [-2.4, +7.8] (+11 %), p = 8.8e-01, better in 48 of 90 hits and 4 of 8 matches
+   0.5 s ahead: slip+mu (simulator B) against roll+mu (simulator B):   89.5 ->   90.8 mm,   +1.3 [-8.5, +8.0] (+1 %), p = 2.9e-01, better in 53 of 90 hits and 4 of 8 matches
+   1.0 s ahead: slip+mu (simulator B) against roll+mu (simulator B):  164.4 ->  161.5 mm,   -2.9 [-9.1, +5.2] (-2 %), p = 1.4e-01, better in 47 of 88 hits and 4 of 8 matches
+   0.5 s ahead, hit comes later: slip+mu against roll+mu:   45.2 ->   45.4 mm,   +0.2 [-6.5, +5.5] (+0 %), p = 7.4e-02, better in 48 of 72 hits and 6 of 7 matches
+   0.5 s ahead, over the hit: slip+mu against roll+mu:   66.9 ->   63.9 mm,   -3.1 [-6.0, +0.9] (-5 %), p = 2.6e-01, better in 49 of 90 hits and 5 of 8 matches
+   0.5 s ahead, after the hit: slip+mu against roll+mu:   86.0 ->   60.2 mm,  -25.8 [-38.6, -10.3] (-30 %), p = 1.0e-09, better in 68 of 88 hits and 8 of 8 matches
+   0.5 s ahead, hit comes later: slip+mu against imm:   43.1 ->   45.4 mm,   +2.3 [-2.3, +5.7] (+5 %), p = 7.9e-01, better in 34 of 72 hits and 5 of 7 matches
+   0.5 s ahead, over the hit: slip+mu against imm:   66.0 ->   63.9 mm,   -2.1 [-4.7, +1.2] (-3 %), p = 5.4e-01, better in 44 of 90 hits and 4 of 8 matches
+   0.5 s ahead, after the hit: slip+mu against imm:   81.0 ->   60.2 mm,  -20.8 [-30.2, -8.9] (-26 %), p = 1.1e-07, better in 67 of 88 hits and 8 of 8 matches
+   0.5 s ahead, 0.6 to 1.0 m/s: slip+mu against roll+mu:   37.5 ->   32.1 mm,   -5.4 [-9.0, -2.3] (-14 %), p = 2.3e-03, better in 22 of 30 hits and 7 of 7 matches
+   0.5 s ahead, 1.0 to 1.7 m/s: slip+mu against roll+mu:   64.0 ->   55.9 mm,   -8.1 [-12.1, -4.1] (-13 %), p = 5.8e-04, better in 23 of 29 hits and 7 of 7 matches
+   0.5 s ahead, 1.7 to 9.0 m/s: slip+mu against roll+mu:  122.5 ->   99.9 mm,  -22.6 [-26.7, -5.8] (-18 %), p = 4.2e-07, better in 27 of 31 hits and 5 of 6 matches
+   0.5 s ahead, without the match with the most hits: slip+mu against roll+mu:   59.0 ->   53.1 mm,   -5.9 [-9.2, -4.0] (-10 %), p = 3.3e-04, better in 40 of 54 hits and 7 of 7 matches
+   0.5 s ahead, without the match with the most hits: slip+mu against imm:   57.4 ->   53.1 mm,   -4.3 [-7.1, -2.7] (-7 %), p = 3.2e-03, better in 38 of 54 hits and 7 of 7 matches
+
+numbers to lock: error on all 90 hits (mm) and learning error stored with them: {'roll': (70.434402, 70.434402), 'roll+mu': (70.357858, 70.357858), 'slip': (61.370993, 61.370993), 'slip+mu': (61.356507, 61.356507), 'imm': (69.124818, 69.124818), 'imm+mu': (68.899413, 68.899413)}
+largest difference to the online filters with the numbers to lock: 2.0e-11 mm
+
+=== path
+END: time limit; 0 matches, 0 useful hits, 0.0 min
+first start, time limit 0 minutes -> time limit
+02_09-17_DAMAGED_File-vs-File                                  12 x 9 m, 2 cam,   2.4 min, ball moving  0.5 min,   1 arrivals at a wall,   1 came back   NOT COMPLETE   (2 s)
+   number 11: damaged once, 0 useful hits.  Together 0 matches, 0 useful hits, 0.0 min
+02_09-17_DAMAGED_File-vs-File                                  12 x 9 m, 2 cam,   2.4 min, ball moving  0.5 min,   1 arrivals at a wall,   1 came back   NOT COMPLETE   (2 s)
+   number 11: damaged, 0 useful hits.  Together 1 matches, 0 useful hits, 0.1 min
+02_09-16_GROUP_PHASE_TIGERs_Mannheim-vs-Ri-one                 12 x 9 m, 2 cam,  24.6 min, ball moving  3.6 min,   6 arrivals at a wall,   6 came back   (13 s)
+   number 10: done, 3 useful hits.  Together 2 matches, 3 useful hits, 0.3 min
+END: reading is finished; 2 matches, 3 useful hits, 0.3 min
+second start -> ''
+places where the download went on (MB): [('09-16_', 0), ('09-16_', 70), ('09-16_', 140), ('09-17_', 0), ('09-17_', 0)]
+state: {'2026-07-02_09-17_DAMAGED_File-vs-File': ('damaged', 2, 0, 0), '2026-07-02_09-16_GROUP_PHASE_TIGERs_Mannheim-vs-Ri-one': ('done', 1, 6, 3)}   raw files left: []   largest memory of one process: 0.10 GB
+server that cannot go on in the middle -> ''  same file: True
+error page instead of a log -> ['no connection']
+
+The filters have never seen this match (it was used only to develop the reading and the motion law):
+evaluated 2026-12-25 12:35:34; 2 matches read, damaged: [11]; 6 balls arrived at a wall; hits left out because they are there twice: 0; errors that are not numbers: 0; hits without a scored forecast 0.2 / 0.5 / 1.0 s ahead: [0, 0, 0]
+speed towards the wall (m/s), smallest / 25 % / median / 75 % / largest: [0.79 0.82 0.84 2.   3.15] 
+
+3 hits in 1 matches.  Mean error (mm)            0.2 s   0.5 s   1.0 s   | 0.5 s ahead:  hit comes later   over the hit   after the hit
+   roll                               26.8    68.1   142.0   |    47.8           64.3           74.8
+   roll+mu                            26.8    67.5   140.4   |    47.5           64.2           73.9
+   slip                               24.5    55.7   118.0   |    37.2           61.3           54.4
+   slip+mu                            24.6    55.8   117.4   |    38.7           60.8           54.8
+   imm                                27.2    68.7   145.3   |    45.1           65.0           76.7
+   imm+mu                             26.8    67.2   141.3   |    44.9           64.2           74.6
+   roll+mu (simulator B)              31.7    84.3   177.1   |    54.8           81.6           81.9
+   slip+mu (simulator B)              43.1   106.2   186.2   |    53.6           94.1          116.2
+   imm+mu (simulator B)               38.8    97.7   199.4   |    53.7           96.9           97.2
+   straight on                       128.2   489.0  1647.0   |    98.4          724.4          225.8
+
+PRIMARY TEST, 0.5 s ahead, slip+mu against roll+mu: NOT CONFIRMED
+     67.5 ->   55.8 mm,  -11.7 [-11.7, -11.7] (-17 %), p = 1.2e-01, better in 3 of 3 hits and 1 of 1 matches
+   by match: 3 hits -11.7
+
+SECONDARY TESTS (Holm)
+   1  0.2 s ahead: slip+mu against roll+mu: NOT confirmed (corrected p = 6.2e-01)
+        26.8 ->   24.6 mm,   -2.2 [-2.2, -2.2] (-8 %), p = 2.5e-01, better in 2 of 3 hits and 1 of 1 matches
+   2  0.5 s ahead, without adaptive friction: slip against roll: NOT confirmed (corrected p = 6.2e-01)
+        68.1 ->   55.7 mm,  -12.4 [-12.4, -12.4] (-18 %), p = 1.2e-01, better in 3 of 3 hits and 1 of 1 matches
+   3  0.5 s ahead, forecasts made after the hit: slip+mu against roll+mu: NOT confirmed (corrected p = 6.2e-01)
+        73.9 ->   54.8 mm,  -19.1 [-19.1, -19.1] (-26 %), p = 1.2e-01, better in 3 of 3 hits and 1 of 1 matches
+   4  motion law on unseen pictures: slides then rolls against rolls at once: NOT confirmed (corrected p = 6.2e-01)
+         3.0 ->    1.7 mm,   -1.3 [-1.3, -1.3] (-44 %), p = 1.2e-01, better in 3 of 3 hits and 1 of 1 matches
+   5  0.5 s ahead: slip+mu against the IMM (imm): NOT confirmed (corrected p = 6.2e-01)
+        68.7 ->   55.8 mm,  -12.9 [-12.9, -12.9] (-19 %), p = 1.2e-01, better in 3 of 3 hits and 1 of 1 matches
+      motion law, median error: 1.57 -> 0.99 mm
+
+ALSO REPORTED (no test, only for information)
+   0.2 s ahead: slip+mu against roll+mu:   26.8 ->   24.6 mm,   -2.2 [-2.2, -2.2] (-8 %), p = 2.5e-01, better in 2 of 3 hits and 1 of 1 matches
+   0.5 s ahead: slip+mu against roll+mu:   67.5 ->   55.8 mm,  -11.7 [-11.7, -11.7] (-17 %), p = 1.2e-01, better in 3 of 3 hits and 1 of 1 matches
+   1.0 s ahead: slip+mu against roll+mu:  140.4 ->  117.4 mm,  -22.9 [-22.9, -22.9] (-16 %), p = 2.5e-01, better in 2 of 3 hits and 1 of 1 matches
+   0.2 s ahead: slip against roll:   26.8 ->   24.5 mm,   -2.3 [-2.3, -2.3] (-8 %), p = 2.5e-01, better in 2 of 3 hits and 1 of 1 matches
+   0.5 s ahead: slip against roll:   68.1 ->   55.7 mm,  -12.4 [-12.4, -12.4] (-18 %), p = 1.2e-01, better in 3 of 3 hits and 1 of 1 matches
+   1.0 s ahead: slip against roll:  142.0 ->  118.0 mm,  -24.0 [-24.0, -24.0] (-17 %), p = 2.5e-01, better in 2 of 3 hits and 1 of 1 matches
+   0.2 s ahead: roll+mu against roll:   26.8 ->   26.8 mm,   -0.0 [-0.0, -0.0] (-0 %), p = 6.2e-01, better in 1 of 3 hits and 1 of 1 matches
+   0.5 s ahead: roll+mu against roll:   68.1 ->   67.5 mm,   -0.6 [-0.6, -0.6] (-1 %), p = 6.2e-01, better in 1 of 3 hits and 1 of 1 matches
+   1.0 s ahead: roll+mu against roll:  142.0 ->  140.4 mm,   -1.7 [-1.7, -1.7] (-1 %), p = 1.2e-01, better in 3 of 3 hits and 1 of 1 matches
+   0.2 s ahead: slip+mu against slip:   24.5 ->   24.6 mm,   +0.0 [+0.0, +0.0] (+0 %), p = 7.5e-01, better in 1 of 3 hits and 0 of 1 matches
+   0.5 s ahead: slip+mu against slip:   55.7 ->   55.8 mm,   +0.1 [+0.1, +0.1] (+0 %), p = 8.8e-01, better in 1 of 3 hits and 0 of 1 matches
+   1.0 s ahead: slip+mu against slip:  118.0 ->  117.4 mm,   -0.6 [-0.6, -0.6] (-0 %), p = 2.5e-01, better in 2 of 3 hits and 1 of 1 matches
+   0.2 s ahead: slip+mu against imm+mu:   26.8 ->   24.6 mm,   -2.3 [-2.3, -2.3] (-8 %), p = 2.5e-01, better in 2 of 3 hits and 1 of 1 matches
+   0.5 s ahead: slip+mu against imm+mu:   67.2 ->   55.8 mm,  -11.5 [-11.5, -11.5] (-17 %), p = 1.2e-01, better in 3 of 3 hits and 1 of 1 matches
+   1.0 s ahead: slip+mu against imm+mu:  141.3 ->  117.4 mm,  -23.8 [-23.8, -23.8] (-17 %), p = 1.2e-01, better in 3 of 3 hits and 1 of 1 matches
+   0.2 s ahead: slip+mu against imm:   27.2 ->   24.6 mm,   -2.6 [-2.6, -2.6] (-10 %), p = 1.2e-01, better in 3 of 3 hits and 1 of 1 matches
+   0.5 s ahead: slip+mu against imm:   68.7 ->   55.8 mm,  -12.9 [-12.9, -12.9] (-19 %), p = 1.2e-01, better in 3 of 3 hits and 1 of 1 matches
+   1.0 s ahead: slip+mu against imm:  145.3 ->  117.4 mm,  -27.9 [-27.9, -27.9] (-19 %), p = 1.2e-01, better in 3 of 3 hits and 1 of 1 matches
+   0.2 s ahead: imm+mu against roll+mu:   26.8 ->   26.8 mm,   +0.0 [+0.0, +0.0] (+0 %), p = 6.2e-01, better in 1 of 3 hits and 0 of 1 matches
+   0.5 s ahead: imm+mu against roll+mu:   67.5 ->   67.2 mm,   -0.2 [-0.2, -0.2] (-0 %), p = 6.2e-01, better in 1 of 3 hits and 1 of 1 matches
+   1.0 s ahead: imm+mu against roll+mu:  140.4 ->  141.3 mm,   +0.9 [+0.9, +0.9] (+1 %), p = 6.2e-01, better in 2 of 3 hits and 0 of 1 matches
+   0.2 s ahead: imm+mu against imm:   27.2 ->   26.8 mm,   -0.4 [-0.4, -0.4] (-1 %), p = 1.2e-01, better in 3 of 3 hits and 1 of 1 matches
+   0.5 s ahead: imm+mu against imm:   68.7 ->   67.2 mm,   -1.4 [-1.4, -1.4] (-2 %), p = 1.2e-01, better in 3 of 3 hits and 1 of 1 matches
+   1.0 s ahead: imm+mu against imm:  145.3 ->  141.3 mm,   -4.0 [-4.0, -4.0] (-3 %), p = 1.2e-01, better in 3 of 3 hits and 1 of 1 matches
+   0.2 s ahead: slip+mu (simulator B) against roll+mu (simulator B):   31.7 ->   43.1 mm,  +11.3 [+11.3, +11.3] (+36 %), p = 1.0e+00, better in 0 of 3 hits and 0 of 1 matches
+   0.5 s ahead: slip+mu (simulator B) against roll+mu (simulator B):   84.3 ->  106.2 mm,  +21.9 [+21.9, +21.9] (+26 %), p = 8.8e-01, better in 1 of 3 hits and 0 of 1 matches
+   1.0 s ahead: slip+mu (simulator B) against roll+mu (simulator B):  177.1 ->  186.2 mm,   +9.1 [+9.1, +9.1] (+5 %), p = 8.8e-01, better in 1 of 3 hits and 0 of 1 matches
+   0.5 s ahead, hit comes later: slip+mu against roll+mu:   47.5 ->   38.7 mm,   -8.8 [-8.8, -8.8] (-19 %), p = 2.5e-01, better in 2 of 2 hits and 1 of 1 matches
+   0.5 s ahead, over the hit: slip+mu against roll+mu:   64.2 ->   60.8 mm,   -3.4 [-3.4, -3.4] (-5 %), p = 3.8e-01, better in 2 of 3 hits and 1 of 1 matches
+   0.5 s ahead, after the hit: slip+mu against roll+mu:   73.9 ->   54.8 mm,  -19.1 [-19.1, -19.1] (-26 %), p = 1.2e-01, better in 3 of 3 hits and 1 of 1 matches
+   0.5 s ahead, hit comes later: slip+mu against imm:   45.1 ->   38.7 mm,   -6.4 [-6.4, -6.4] (-14 %), p = 5.0e-01, better in 1 of 2 hits and 1 of 1 matches
+   0.5 s ahead, over the hit: slip+mu against imm:   65.0 ->   60.8 mm,   -4.2 [-4.2, -4.2] (-6 %), p = 3.8e-01, better in 2 of 3 hits and 1 of 1 matches
+   0.5 s ahead, after the hit: slip+mu against imm:   76.7 ->   54.8 mm,  -21.9 [-21.9, -21.9] (-29 %), p = 1.2e-01, better in 3 of 3 hits and 1 of 1 matches
+
+check: largest difference to the online filter: 2.6e-12 mm
+second evaluation -> the test was already evaluated, and this is done only once
+evaluation before reading is finished -> reading is not finished
+
+=== rules and decision
+49 matches in the order after the 9 learning matches; the first 20: 3.75 GB; none of them is there already: True
+   10 useful hits per match -> 20 matches are read, 200 hits
+   3 useful hits per match -> 34 matches are read, 102 hits
+   0 useful hits per match -> 49 matches are read, 0 hits
+   a file that failed once is asked for again: True   a match that is being read is not asked for twice: True
+primary and 5 secondary tests confirmed: known result [True, True, True, True, True, True]
+   the names of the filters and laws exchanged      [False, False, False, False, False, False]
+   the slip filter only noisier, not better          [False, False, False, False, False, False]
+duplicates: all learning hits given as new ones -> 0 stay; the same list twice -> 90 stay
+lock: changed or missing now: ['experiments/real_ball/real_test.py']
+   with a wrong checksum and another package version: ['# python 3.10.12, numpy 0.1.26.4, scipy 1.10.1 -> # python 3.10.12, numpy 1.26.4, scipy 1.10.1', 'experiments/real_ball/real_test.py', 'slipkf.py']
+(the changed file is real_test.py itself: the new lock comes after this rehearsal)
+
+=== power of secondary test 5, 600 samples
+against the IMM (level 0.01)
+90 old hits: -9.4 mm; without the match with 36 hits: -4.3 mm
+   20 new matches (about 200 hits), true difference as large as in the old matches: confirmed in 100.0 %
+   20 new matches (about 194 hits), true difference 2/3 as large: confirmed in 82.2 %
+   20 new matches (about 198 hits), true difference half as large: confirmed in 33.2 %
+   20 new matches (about 196 hits), true difference 1/3 as large: confirmed in 16.7 %
+   20 new matches (about 197 hits), true difference no difference (false alarm): confirmed in 1.8 %
+   20 new matches (about 134 hits) like the old ones without the big one: confirmed in 100.0 %
+   10 new matches (about 95 hits), as large as in the old matches: confirmed in 99.2 %
+   no difference, sign of every match by chance (false alarm): confirmed in 5.3 %
+
+=== statistics a second time with simple code of its own
+primary  program -12.205 [-18.52, -4.50] p 8.86e-10   second way -12.205 [-18.51, -4.50] p 8.86e-10
+1        program -2.604 [-3.18, -2.00] p 8.79e-04   second way -2.604 [-3.18, -2.00] p 8.79e-04
+2        program -13.107 [-20.64, -4.22] p 1.49e-09   second way -13.107 [-20.65, -4.20] p 1.49e-09
+3        program -25.802 [-38.60, -10.29] p 1.01e-09   second way -25.802 [-38.63, -10.26] p 1.01e-09
+4        program -1.443 [-1.73, -1.07] p 1.07e-16   second way -1.443 [-1.73, -1.07] p 1.07e-16
+5        program -9.366 [-14.47, -3.17] p 7.38e-07   second way -9.366 [-14.45, -3.08] p 7.38e-07
+Holm, second way: ['8.79e-04', '4.46e-09', '4.05e-09', '5.33e-16', '1.48e-06']  program: ['8.79e-04', '4.46e-09', '4.05e-09', '5.33e-16', '1.48e-06']
+
+=== learning error on all 90 old hits with 200 and with 400 steps
+imm      start 0: 200 steps 69.1 mm, 400 steps 68.6 mm
+imm      start 1: 200 steps 72.2 mm, 400 steps 71.7 mm
+imm      start 2: 200 steps 69.2 mm, 400 steps 68.6 mm
+imm+mu   start 2: 200 steps 68.9 mm, 400 steps 68.4 mm
+roll+mu  start 2: 200 steps 70.4 mm, 400 steps 70.3 mm
+slip+mu  start 0: 200 steps 61.4 mm, 400 steps 61.1 mm

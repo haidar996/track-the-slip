@@ -1,0 +1,13 @@
+[F_all ideal] roll      start 0: VAL h0.5   63.9 ->   45.7 mm (h0.2  14.0, h1.0  108.3), training error 45.9, skipped 0, at bound ['beta'], 164 s
+[F_all ideal] roll+mu   start 0: VAL h0.5   60.8 ->   42.8 mm (h0.2  13.4, h1.0   99.7), training error 43.5, skipped 0, at bound ['beta'], 127 s
+[F_all ideal] slip      start 0: VAL h0.5   41.8 ->   36.8 mm (h0.2  10.3, h1.0   95.4), training error 36.9, skipped 0, at bound [], 350 s
+[F_all ideal] slip+mu   start 0: VAL h0.5   38.3 ->   29.4 mm (h0.2   9.1, h1.0   72.2), training error 30.2, skipped 0, at bound [], 361 s
+[F_all ideal] roll      start 1: VAL h0.5   75.7 ->   45.7 mm (h0.2  14.0, h1.0  108.3), training error 45.9, skipped 0, at bound [], 219 s
+[F_all ideal] roll+mu   start 1: VAL h0.5   71.3 ->   42.9 mm (h0.2  13.4, h1.0   99.8), training error 43.5, skipped 0, at bound ['beta'], 181 s
+[F_all ideal] slip      start 1: VAL h0.5   44.6 ->   36.7 mm (h0.2  10.3, h1.0   95.3), training error 37.0, skipped 0, at bound [], 250 s
+[F_all ideal] slip+mu   start 1: VAL h0.5   40.8 ->   30.0 mm (h0.2   9.6, h1.0   72.7), training error 30.7, skipped 0, at bound [], 214 s
+[F_all ideal] roll      start 2: VAL h0.5   57.4 ->   45.6 mm (h0.2  14.0, h1.0  108.2), training error 45.8, skipped 0, at bound ['beta'], 98 s
+[F_all ideal] roll+mu   start 2: VAL h0.5   55.6 ->   42.8 mm (h0.2  13.4, h1.0   99.6), training error 43.5, skipped 0, at bound ['beta'], 206 s
+[F_all ideal] slip      start 2: VAL h0.5   46.0 ->   36.7 mm (h0.2  10.4, h1.0   95.2), training error 37.1, skipped 0, at bound [], 563 s
+[F_all ideal] slip+mu   start 2: VAL h0.5   44.3 ->   30.3 mm (h0.2   9.6, h1.0   73.3), training error 30.6, skipped 0, at bound [], 699 s
+stopped after 58.8 min, 0 learning runs left

@@ -1,0 +1,98 @@
+
+all_real: 500 launches; in 127 of them perfect knowledge lifts a moving ball (ball speed 0.2 / 0.6 / 1.2 m/s = 5 / 50 / 95 %)
+  method                  lifted in motion  < 0.5  0.5-1  > 1 m/s   lifted at all   no attempt   median error at the moment of closing: along / across (mm)
+  constant velocity                    7 %      7      7      8             10 %         26 %          35.9 / 11.3
+  roll+mu                             17 %     18     19     12             32 %         27 %          29.7 / 4.0
+  imm+mu                              18 %     14     21     21             39 %         27 %          27.4 / 2.7
+  KalmanNet                           21 %     18     26     14             35 %         24 %          26.5 / 4.8
+  res(roll+mu)                        25 %     19     32     24             37 %         26 %          18.8 / 1.4
+  slip+mu                             33 %     35     37     18             49 %         26 %          17.4 / 0.8
+  res(slip+mu)                        36 %     34     42     26             49 %         23 %          16.7 / 0.7
+  artificial estimator                38 %     38     40     32             50 %         20 %          26.0 / 2.0
+  difference to roll+mu in the share lifted in motion (percentage points) [95 % interval]
+    constant velocity      -10.2 [-15.7, -5.0]   better in 11, worse in 33 launches, p = 0.00031
+    imm+mu                  +0.8 [-3.9, +5.8]   better in 25, worse in 24 launches, p = 0.83
+    KalmanNet               +3.4 [-2.4, +9.2]   better in 29, worse in 21 launches, p = 0.29
+    res(roll+mu)            +8.1 [+3.9, +12.6]   better in 32, worse in 9 launches, p = 0.00046
+    slip+mu                +15.7 [+9.4, +22.6]   better in 39, worse in 14 launches, p = 1.1e-05
+    res(slip+mu)           +18.4 [+11.8, +25.2]   better in 50, worse in 13 launches, p = 2.6e-07
+    artificial estimator   +20.5 [+12.1, +29.1]   better in 45, worse in 16 launches, p = 1e-05
+
+all_real: what happens in the 127 launches of the test (%), and the median number of pictures lost behind the arm
+  method                 in motion: lifted, missed    at rest: lifted, missed    no attempt    lost pictures
+  constant velocity                     7      19                  3      44            26             31
+  roll+mu                              17      25                 15      16            27             52
+  imm+mu                               18      23                 21      11            27             51
+  KalmanNet                            21      25                 14      16            24             47
+  res(roll+mu)                         25      17                 11      20            26             47
+  slip+mu                              33      17                 15       8            26             34
+  res(slip+mu)                         36      16                 14      12            23             38
+  artificial estimator                 38      17                 12      13            20             30
+  slip+mu against every other method (percentage points) [95 % interval]
+    - constant velocity      +26.0 [+19.2, +33.1]
+    - roll+mu                +15.7 [+9.4, +22.6]
+    - imm+mu                 +15.0 [+9.2, +21.0]
+    - KalmanNet              +12.3 [+5.2, +19.7]
+    - res(roll+mu)            +7.6 [+1.3, +14.2]
+    - res(slip+mu)            -2.6 [-5.8, +0.5]
+    - artificial estimator    -4.7 [-13.9, +4.2]
+  own errors of the method times a factor (0 = perfect knowledge, 1 = the method): lifted in motion (%)
+    factor                      0   0.25    0.5   0.75      1    1.5      2
+    roll+mu                   100     67     48     30     17      7      -   3 draws of the noise
+    slip+mu                   100     76     59     43     33     21      -   3 draws of the noise
+    synthetic                 100     76     59      -     38     20     16   1 draws of the noise
+  chosen settings    127 launches, 1 draw : roll+mu 14 %, slip+mu 33 %, difference +18.9 [+10.2, +27.6], better in 31, worse in 7 launches, p = 0.00012
+  chosen settings    127 launches, 3 draws: roll+mu 17 %, slip+mu 33 %, difference +15.7 [+9.4, +22.6], better in 39, worse in 14 launches, p = 1.1e-05
+  start              105 launches, 1 draw : roll+mu 19 %, slip+mu 30 %, difference +11.4 [+1.0, +21.9], better in 22, worse in 10 launches, p = 0.05
+  start              105 launches, 3 draws: roll+mu 18 %, slip+mu 34 %, difference +16.2 [+8.6, +23.8], better in 40, worse in 12 launches, p = 0.0001
+  careful             88 launches, 1 draw : roll+mu 11 %, slip+mu 24 %, difference +12.5 [+4.5, +21.6], better in 14, worse in 3 launches, p = 0.013
+  careful             88 launches, 3 draws: roll+mu 14 %, slip+mu 22 %, difference +8.3 [+1.5, +15.2], better in 19, worse in 7 launches, p = 0.025
+
+ideal: 500 launches; in 132 of them perfect knowledge lifts a moving ball (ball speed 0.2 / 0.6 / 1.3 m/s = 5 / 50 / 95 %)
+  method                  lifted in motion  < 0.5  0.5-1  > 1 m/s   lifted at all   no attempt   median error at the moment of closing: along / across (mm)
+  constant velocity                   13 %     12     19      4             36 %         32 %          34.1 / 6.7
+  roll+mu                             27 %     19     35     27             40 %         30 %          15.8 / 0.5
+  roll+mu+E                           26 %     19     37     15             44 %         27 %          21.5 / 1.8
+  imm+mu                              31 %     23     41     27             49 %         27 %          20.8 / 1.0
+  KalmanNet                           27 %     26     36     13             41 %         23 %          23.2 / 2.1
+  res(roll+mu)                        30 %     21     40     31             36 %         31 %          23.6 / 1.8
+  slip+mu                             39 %     38     43     35             55 %         25 %          15.0 / 0.3
+  res(slip+mu)                        32 %     29     40     21             37 %         29 %          26.1 / 2.5
+  artificial estimator                36 %     33     43     31             52 %         16 %          28.9 / 3.4
+  difference to roll+mu in the share lifted in motion (percentage points) [95 % interval]
+    constant velocity      -14.4 [-23.5, -5.3]   better in 11, worse in 30 launches, p = 0.0043
+    roll+mu+E               -1.5 [-9.1, +6.1]   better in 12, worse in 14 launches, p = 0.85
+    imm+mu                  +3.8 [-3.8, +11.4]   better in 15, worse in 10 launches, p = 0.42
+    KalmanNet               -0.0 [-8.1, +8.1]   better in 29, worse in 23 launches, p = 1
+    res(roll+mu)            +3.0 [-4.0, +10.1]   better in 35, worse in 25 launches, p = 0.45
+    slip+mu                +12.1 [+2.3, +22.0]   better in 31, worse in 15 launches, p = 0.026
+    res(slip+mu)            +4.5 [-3.5, +12.6]   better in 37, worse in 24 launches, p = 0.31
+    artificial estimator    +9.1 [-0.8, +18.9]   better in 28, worse in 16 launches, p = 0.096
+
+ideal: what happens in the 132 launches of the test (%), and the median number of pictures lost behind the arm
+  method                 in motion: lifted, missed    at rest: lifted, missed    no attempt    lost pictures
+  constant velocity                    13      17                 23      15            32             44
+  roll+mu                              27      18                 13      11            30             46
+  roll+mu+E                            26      23                 18       7            27             43
+  imm+mu                               31      16                 18       8            27             45
+  KalmanNet                            27      23                 14      13            23             46
+  res(roll+mu)                         30      13                  5      20            31             35
+  slip+mu                              39      11                 16       8            25             39
+  res(slip+mu)                         32      17                  5      17            29             32
+  artificial estimator                 36      23                 16       9            16             29
+  slip+mu against every other method (percentage points) [95 % interval]
+    - constant velocity      +26.5 [+18.2, +34.8]
+    - roll+mu                +12.1 [+2.3, +22.0]
+    - roll+mu+E              +13.6 [+3.8, +23.5]
+    - imm+mu                  +8.3 [-1.5, +18.2]
+    - KalmanNet              +12.1 [+2.3, +21.7]
+    - res(roll+mu)            +9.1 [+0.5, +17.7]
+    - res(slip+mu)            +7.6 [+1.3, +13.6]
+    - artificial estimator    +3.0 [-6.8, +12.9]
+  own errors of the method times a factor (0 = perfect knowledge, 1 = the method): lifted in motion (%)
+    factor                      0   0.25    0.5   0.75      1    1.5      2
+    roll+mu                   100      -      -      -     27      -      -   0 draws of the noise
+    slip+mu                   100      -      -      -     39      -      -   0 draws of the noise
+    synthetic                 100      -      -      -     36      -      -   0 draws of the noise
+  chosen settings    132 launches, 1 draw : roll+mu 27 %, slip+mu 39 %, difference +12.1 [+2.3, +22.0], better in 31, worse in 15 launches, p = 0.026
+  chosen settings    132 launches, 3 draws: roll+mu 27 %, slip+mu 39 %, difference +12.1 [+2.3, +22.0], better in 31, worse in 15 launches, p = 0.026

@@ -1,0 +1,13 @@
+[F_only_memory all_real] roll      start 0: VAL h0.5  127.7 ->   96.8 mm (h0.2  39.5, h1.0  183.3), training error 100.1, skipped 0, at bound ['beta'], 103 s
+[F_only_memory all_real] roll+mu   start 0: VAL h0.5  125.2 ->   96.5 mm (h0.2  39.3, h1.0  182.9), training error 99.9, skipped 0, at bound ['beta'], 156 s
+[F_only_memory all_real] slip      start 0: VAL h0.5   87.4 ->   63.3 mm (h0.2  26.5, h1.0  128.0), training error 62.0, skipped 0, at bound ['s_m'], 293 s
+[F_only_memory all_real] slip+mu   start 0: VAL h0.5   85.7 ->   56.6 mm (h0.2  24.4, h1.0  109.3), training error 56.0, skipped 0, at bound [], 329 s
+[F_only_memory all_real] roll      start 1: VAL h0.5  139.2 ->   96.9 mm (h0.2  39.5, h1.0  183.4), training error 100.1, skipped 0, at bound ['beta'], 214 s
+[F_only_memory all_real] roll+mu   start 1: VAL h0.5  135.0 ->   96.6 mm (h0.2  39.3, h1.0  183.1), training error 100.0, skipped 0, at bound ['beta'], 175 s
+[F_only_memory all_real] slip      start 1: VAL h0.5   90.5 ->   63.3 mm (h0.2  26.5, h1.0  128.1), training error 61.9, skipped 0, at bound [], 242 s
+[F_only_memory all_real] slip+mu   start 1: VAL h0.5   87.9 ->   56.6 mm (h0.2  24.4, h1.0  109.6), training error 56.0, skipped 0, at bound [], 196 s
+[F_only_memory all_real] roll      start 2: VAL h0.5  127.5 ->   96.5 mm (h0.2  39.4, h1.0  182.5), training error 99.9, skipped 0, at bound ['beta'], 104 s
+[F_only_memory all_real] roll+mu   start 2: VAL h0.5  126.0 ->   96.2 mm (h0.2  39.2, h1.0  182.2), training error 99.7, skipped 0, at bound ['beta'], 128 s
+[F_only_memory all_real] slip      start 2: VAL h0.5   95.8 ->   63.2 mm (h0.2  26.5, h1.0  127.9), training error 62.0, skipped 0, at bound [], 498 s
+[F_only_memory all_real] slip+mu   start 2: VAL h0.5   94.9 ->   56.5 mm (h0.2  24.4, h1.0  109.2), training error 56.0, skipped 0, at bound [], 460 s
+stopped after 49.2 min, 0 learning runs left

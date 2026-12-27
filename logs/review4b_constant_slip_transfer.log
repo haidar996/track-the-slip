@@ -1,0 +1,3 @@
+10 hits for learning, 0.5 s ahead (mm; three draws): constant 69.8 (67/67/75); slip+mu 68.7 (67/67/73); roll+mu 78.3 (80/75/80);  ours - constant -1.1 [-2.2, +0.7], better in 44 of 90 hits
+test hits of 2025 with the constants of 2026: ours [ 30.3  79.7 157.9], constant [ 32.1  86.7 175.4]; ours - constant, 0.5 s: -7.0 [-9.1, -4.7], better in 18 of 20 matches
+test hits of 2026 with the constants of 2025: ours [ 36.9  92.2 188.3], constant [ 36.8  90.6 180.7]; ours - constant, 0.5 s: +1.6 [-0.3, +4.4], better in 10 of 17 matches

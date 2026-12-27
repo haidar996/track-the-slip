@@ -1,0 +1,21 @@
+hop+bank  e_wall  90 normal  learned   62.8 | best for all (+0.000)   62.8 | from the other hits of the same match   64.4  (+1.6 [+0.2, +2.5]) | best for each hit   53.5
+hop+bank  e_wall  19 sliding learned  103.1 | best for all (+0.000)  103.1 | from the other hits of the same match  105.1  (+2.0 [-1.2, +3.1]) | best for each hit   84.7
+roll+hop  e_wall  90 normal  learned   68.4 | best for all (+0.000)   68.4 | from the other hits of the same match   68.5  (+0.2 [+0.0, +0.5]) | best for each hit   60.5
+roll+hop  e_wall  19 sliding learned  134.8 | best for all (+0.000)  134.8 | from the other hits of the same match  135.2  (+0.4 [+0.0, +1.8]) | best for each hit  116.2
+hop+bank  hop     90 normal  learned   62.8 | best for all (x0.75)   62.7 | from the other hits of the same match   63.0  (+0.2 [-1.7, +1.0]) | best for each hit   58.0
+hop+bank  hop     19 sliding learned  103.1 | best for all (x0.75)  102.4 | from the other hits of the same match  104.0  (+0.9 [-3.9, +2.0]) | best for each hit   93.4
+hop+bank  mu_w    90 normal  learned   62.8 | best for all (x0.75)   62.8 | from the other hits of the same match   62.8  (+0.0 [+0.0, +0.0]) | best for each hit   62.5
+hop+bank  mu_w    19 sliding learned  103.1 | best for all (x0.75)  106.0 | from the other hits of the same match  107.4  (+4.4 [+0.0, +19.1]) | best for each hit  101.7
+hop+bank  mu_s    90 normal  learned   62.8 | best for all (x1.0)   62.8 | from the other hits of the same match   62.9  (+0.1 [-0.7, +0.5]) | best for each hit   57.4
+hop+bank  mu_s    19 sliding learned  103.1 | best for all (x1.0)  103.1 | from the other hits of the same match  107.5  (+4.4 [-6.0, +21.1]) | best for each hit   95.2
+
+best change of the restitution for each normal hit: mean -0.021, spread (std) 0.072;  share of the spread that lies between the matches 0.08
+   01_11-45_FRIENDLY_Warthog_Robotics-vs-UBC_ n  1  mean -0.075  std 0.000
+   02_21-42_GROUP_PHASE_KIKS-vs-RoboCin       n  9  mean -0.022  std 0.078
+   03_11-34_GROUP_PHASE_TIGERs_Mannheim-vs-Ro n 10  mean -0.060  std 0.106
+   03_14-14_ELIMINATION_PHASE_The_Bots-vs-Tur n  3  mean +0.017  std 0.062
+   04_09-56_ELIMINATION_PHASE_Warthog_Robotic n  4  mean -0.031  std 0.045
+   04_10-29_ELIMINATION_PHASE_Delft_Mercurian n 36  mean -0.005  std 0.055
+   04_17-30_ELIMINATION_PHASE_The_Bots-vs-TRA n 16  mean -0.034  std 0.079
+   05_02-21_FRIENDLY_The_Bots-vs-Delft_Mercur n 11  mean -0.023  std 0.056
+correlation of the best change with the speed towards the wall: 0.11

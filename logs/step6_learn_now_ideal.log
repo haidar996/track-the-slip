@@ -1,0 +1,6 @@
+[now B ideal] roll+mu s0: goal on training launches 0.0014, validation 1.8 -> 2.2 mm, at bound ['c_t'], 35 s
+[now B ideal] slip+mu s0: goal on training launches 0.0014, validation 1.7 -> 1.5 mm, at bound ['sig_w'], 62 s
+[now B ideal] roll+mu s1: goal on training launches 0.0014, validation 2.0 -> 2.2 mm, at bound ['c_t'], 36 s
+[now B ideal] slip+mu s1: goal on training launches 0.0014, validation 1.8 -> 1.5 mm, at bound ['sig_w'], 63 s
+[now B ideal] roll+mu s2: goal on training launches 0.0014, validation 1.7 -> 2.2 mm, at bound ['c_t'], 36 s
+[now B ideal] slip+mu s2: goal on training launches 0.0014, validation 1.7 -> 1.5 mm, at bound ['sig_w'], 64 s

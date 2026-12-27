@@ -1,0 +1,11 @@
+all_real, 10 launches; time per picture in microseconds (60 pictures per second leave 16 667)
+  method            update    forecast 0.5 s    both, 95 %
+  cv                                  98                 6           144
+  roll+mu                             18                12            47
+  imm+mu                              18                18            57
+  slip+mu                             18                12            54
+  slip+mu+E                           18                12            39
+  knet                              2655                36          3835
+  gru                                247                59           395
+  res(roll+mu)                       320                54           514
+  res(slip+mu)                       321                54           514

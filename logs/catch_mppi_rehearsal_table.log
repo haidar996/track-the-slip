@@ -1,0 +1,12 @@
+102 launches; 84 balls lifted with perfect knowledge, 54 of them while still rolling (ball speed 0.16 / 0.32 / 0.59 m/s = 5 / 50 / 95 %): these launches count
+method                   lifted in motion           draws  lifted at all  never closed  time to the grasp  hand - ball at the first closing  ball hidden before it  errors
+perfect knowledge                 100.0 %             100        100.0 %         0.0 %             2.74 s         1.9 mm (90 %   4.7)               0.10 s       0
+artificial error 0.82              56.2 %    63 / 52 / 54         87.0 %        11.7 %             4.13 s         3.1 mm (90 %   8.7)               0.11 s       0
+artificial error 1.11              40.7 %    46 / 44 / 31         82.1 %        16.0 %             4.53 s         3.9 mm (90 %   8.9)               0.11 s       0
+runs in which the arm touches itself: 0, the floor: 0
+artificial error 0.82 against artificial error 1.11, lifted in motion (points) - THE TEST: +15.43 [+6.79, +24.07], better in 25, worse in 6 launches, exact one-sided p = 0.0008385
+artificial error 0.82 against artificial error 1.11, lifted at all (points): +4.94 [+0.00, +9.88], better in 11, worse in 4 launches, exact one-sided p = 0.04813
+artificial error 0.82 against artificial error 1.11, time to the grasp (s, never = 9): -0.40 [-0.74, -0.08], faster in 35, slower in 16 launches
+   launches on which the settings were chosen: 30 count, 50 % against 38 %
+   launches never used before: 24 count, 64 % against 44 %
+chance that the test on new launches confirms the lead: 27 launches 66 %, 54 launches 92 %, 108 launches 100 %, 216 launches 100 %

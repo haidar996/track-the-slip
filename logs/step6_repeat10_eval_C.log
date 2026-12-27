@@ -1,0 +1,5 @@
+B -> C ideal: roll+mu 55.4, imm+mu 54.8, slip+mu 43.0, roll+mu (test) 55.4, imm+mu (test) 54.8, slip+mu (test) 43.0
+B -> C noise: roll+mu 59.1, imm+mu 57.8, slip+mu 43.1, roll+mu (test) 59.1, imm+mu (test) 58.1, slip+mu (test) 43.4
+B -> C all_real: roll+mu 72.8, imm+mu 73.3, slip+mu 56.4, roll+mu (test) 76.8, imm+mu (test) 77.0, slip+mu (test) 60.1
+B -> C all_plane: roll+mu 64.3, imm+mu 63.2, slip+mu 51.4, roll+mu (test) 64.3, imm+mu (test) 63.2, slip+mu (test) 51.4
+B -> C dropout_silent_noisy: roll+mu 84.2, imm+mu 81.0, slip+mu 71.5, roll+mu (test) 62.6, imm+mu (test) 64.7, slip+mu (test) 48.8, res(roll+mu) (test) 50.9, res(slip+mu) (test) 49.4

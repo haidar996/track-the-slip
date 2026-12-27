@@ -1,0 +1,13 @@
+[F_only_slip all_real] roll      start 0: VAL h0.5   64.6 ->   56.4 mm (h0.2  22.7, h1.0  131.7), training error 57.7, skipped 0, at bound [], 215 s
+[F_only_slip all_real] roll+mu   start 0: VAL h0.5   62.0 ->   44.5 mm (h0.2  18.8, h1.0   99.5), training error 45.2, skipped 0, at bound [], 291 s
+[F_only_slip all_real] slip      start 0: VAL h0.5   97.4 ->   59.2 mm (h0.2  23.8, h1.0  138.8), training error 60.4, skipped 0, at bound [], 409 s
+[F_only_slip all_real] slip+mu   start 0: VAL h0.5   95.3 ->   55.0 mm (h0.2  22.2, h1.0  129.1), training error 56.9, skipped 0, at bound [], 390 s
+[F_only_slip all_real] roll      start 1: VAL h0.5   62.9 ->   56.4 mm (h0.2  22.7, h1.0  131.8), training error 57.7, skipped 0, at bound [], 190 s
+[F_only_slip all_real] roll+mu   start 1: VAL h0.5   59.4 ->   44.5 mm (h0.2  18.8, h1.0   99.6), training error 45.2, skipped 0, at bound [], 169 s
+[F_only_slip all_real] slip      start 1: VAL h0.5   95.2 ->   58.6 mm (h0.2  23.6, h1.0  136.3), training error 60.5, skipped 0, at bound [], 254 s
+[F_only_slip all_real] slip+mu   start 1: VAL h0.5   92.8 ->   55.3 mm (h0.2  22.3, h1.0  131.9), training error 56.4, skipped 0, at bound [], 630 s
+[F_only_slip all_real] roll      start 2: VAL h0.5   81.2 ->   56.3 mm (h0.2  22.7, h1.0  131.6), training error 57.7, skipped 0, at bound [], 708 s
+[F_only_slip all_real] roll+mu   start 2: VAL h0.5   80.2 ->   44.5 mm (h0.2  18.8, h1.0   99.4), training error 45.2, skipped 0, at bound [], 106 s
+[F_only_slip all_real] slip      start 2: VAL h0.5  109.8 ->   58.9 mm (h0.2  23.8, h1.0  139.2), training error 60.8, skipped 0, at bound [], 167 s
+[F_only_slip all_real] slip+mu   start 2: VAL h0.5  108.8 ->   56.5 mm (h0.2  22.9, h1.0  134.9), training error 57.8, skipped 0, at bound [], 109 s
+stopped after 61.7 min, 0 learning runs left

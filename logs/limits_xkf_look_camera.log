@@ -1,0 +1,11 @@
+distance of the hit from the camera / camera height: median 0.71 (0.51 to 1.05); largest height of the first hop: median 1.0 cm, fastest 8.1 cm; shift at the top: median 6 mm, largest 70 mm
+as the camera sees it    slip+mu  90 normal   63.1   normal, slower than 1.5 m/s   41.4   normal, faster   95.7   still slide, free  136.0
+as the camera sees it    roll+mu  90 normal   75.3   normal, slower than 1.5 m/s   48.3   normal, faster  115.9   still slide, free  148.6
+shift removed            slip+mu  90 normal   59.5   normal, slower than 1.5 m/s   41.3   normal, faster   86.9   still slide, free  134.1
+shift removed            roll+mu  90 normal   73.4   normal, slower than 1.5 m/s   48.0   normal, faster  111.4   still slide, free  149.6
+removed only for filter  slip+mu  90 normal   59.6   normal, slower than 1.5 m/s   41.3   normal, faster   87.2   still slide, free  134.7
+removed only for filter  roll+mu  90 normal   73.3   normal, slower than 1.5 m/s   48.0   normal, faster  111.3   still slide, free  150.0
+removed only for truth   slip+mu  90 normal   63.0   normal, slower than 1.5 m/s   41.4   normal, faster   95.4   still slide, free  135.5
+removed only for truth   roll+mu  90 normal   75.4   normal, slower than 1.5 m/s   48.3   normal, faster  116.0   still slide, free  148.2
+shift added (control)    slip+mu  90 normal   68.8   normal, slower than 1.5 m/s   41.7   normal, faster  109.4   still slide, free  154.6
+shift added (control)    roll+mu  90 normal   83.1   normal, slower than 1.5 m/s   48.5   normal, faster  135.1   still slide, free  161.0

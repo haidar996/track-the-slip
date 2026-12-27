@@ -1,0 +1,10 @@
+72 of 72 parts. Error 0.5 s ahead (mm), left-out matches, mean of 3 draws (each draw); 90 useful hits, 23 sliding balls
+useful hits    n  10: hop+bank+freeze   62.4 (59/62/66)   slip+mu   68.7 (67/67/73)   difference   -6.3 [-10.4, +0.3], better in 55 of 90
+useful hits    n  10: hop+bank+freeze   62.4 (59/62/66)   roll+hop   75.9 (77/72/78)   difference  -13.5 [-19.6, -4.9], better in 71 of 90
+useful hits    n  20: hop+bank+freeze   59.4 (59/59/60)   slip+mu   67.7 (67/66/70)   difference   -8.4 [-13.0, -1.2], better in 58 of 90
+useful hits    n  20: hop+bank+freeze   59.4 (59/59/60)   roll+hop   73.6 (74/72/74)   difference  -14.2 [-19.5, -6.7], better in 72 of 90
+useful hits    n  40: hop+bank+freeze   58.0 (58/58/59)   slip+mu   64.0 (66/63/63)   difference   -6.0 [-9.8, -0.0], better in 57 of 90
+useful hits    n  40: hop+bank+freeze   58.0 (58/58/59)   roll+hop   73.7 (75/74/72)   difference  -15.7 [-22.8, -6.4], better in 71 of 90
+sliding balls  n  10: hop+bank+freeze  129.5 (105/168/116)   roll+hop  141.3 (134/128/162)   difference  -11.9 [-24.2, -3.7], better in 16 of 23
+sliding balls  n  20: hop+bank+freeze  132.2 (111/119/167)   roll+hop  121.7 (122/123/120)   difference  +10.6 [-26.1, +21.0], better in 15 of 23
+sliding balls  n  40: hop+bank+freeze  108.2 (105/101/119)   roll+hop  120.8 (120/124/118)   difference  -12.6 [-21.0, -9.6], better in 17 of 23

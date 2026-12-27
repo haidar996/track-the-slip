@@ -1,0 +1,12 @@
+
+slip+mu
+   C: B only 92.7 (91 to 95), wrong by 2.4 | 5 local 92.5 (83 to 99), wrong by 4.0 | B + 5 93.1 (91 to 96), wrong by 2.1 | 10 local 93.8 (88 to 98), wrong by 2.6 | B + 10 93.3 (91 to 96), wrong by 1.9 | 25 local 94.5 (91 to 98), wrong by 1.7 | B + 25 93.7 (91 to 96), wrong by 1.6
+   D: B only 93.0 (91 to 95), wrong by 2.0 | 5 local 92.3 (83 to 99), wrong by 4.2 | B + 5 93.3 (91 to 96), wrong by 1.9 | 10 local 93.5 (87 to 98), wrong by 2.8 | B + 10 93.5 (91 to 96), wrong by 1.7 | 25 local 94.4 (90 to 98), wrong by 1.9 | B + 25 93.9 (91 to 96), wrong by 1.6
+
+roll+mu
+   C: B only 94.1 (93 to 95), wrong by 1.0 | 5 local 93.1 (85 to 99), wrong by 3.4 | B + 5 94.2 (93 to 96), wrong by 1.0 | 10 local 94.2 (89 to 98), wrong by 2.1 | B + 10 94.3 (93 to 96), wrong by 1.0 | 25 local 94.6 (91 to 97), wrong by 1.4 | B + 25 94.5 (93 to 96), wrong by 1.0
+   D: B only 96.2 (95 to 97), wrong by 1.2 | 5 local 93.1 (85 to 98), wrong by 3.3 | B + 5 96.1 (95 to 97), wrong by 1.1 | 10 local 94.1 (89 to 98), wrong by 2.2 | B + 10 95.9 (95 to 97), wrong by 1.0 | 25 local 94.6 (92 to 97), wrong by 1.4 | B + 25 95.7 (94 to 97), wrong by 1.0
+
+imm+mu
+   C: B only 94.0 (93 to 95), wrong by 1.0 | 5 local 92.9 (85 to 98), wrong by 3.4 | B + 5 94.1 (93 to 96), wrong by 1.0 | 10 local 94.0 (89 to 98), wrong by 2.2 | B + 10 94.3 (93 to 96), wrong by 1.0 | 25 local 94.6 (91 to 97), wrong by 1.4 | B + 25 94.4 (93 to 96), wrong by 0.9
+   D: B only 96.7 (95 to 97), wrong by 1.7 | 5 local 92.7 (84 to 98), wrong by 3.6 | B + 5 96.5 (95 to 98), wrong by 1.5 | 10 local 93.8 (88 to 98), wrong by 2.4 | B + 10 96.3 (95 to 98), wrong by 1.4 | 25 local 94.5 (91 to 97), wrong by 1.6 | B + 25 95.9 (94 to 97), wrong by 1.2

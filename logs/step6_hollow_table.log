@@ -1,0 +1,8 @@
+
+ideal, learned on B (solid balls), 0.5 s error in mm (difference to the slip filter, 95 % interval)
+  solid  ball, 74 launches: roll+mu 53.7 (+12.0 [+8.0, +15.8]); imm+mu 52.1 (+10.3 [+6.7, +13.9]); knet 56.1 (+14.3 [+10.5, +18.2]); res(roll+mu) 44.2 (+2.4 [-0.9, +5.6]); slip+mu 41.8; res(slip+mu) 41.4 (-0.4 [-1.3, +0.6])
+  hollow ball, 74 launches: roll+mu 67.6 (+4.8 [-0.1, +9.6]); imm+mu 63.3 (+0.5 [-4.6, +5.3]); knet 71.4 (+8.6 [+3.2, +14.1]); res(roll+mu) 58.0 (-4.8 [-9.2, -0.6]); slip+mu 62.8; res(slip+mu) 62.2 (-0.5 [-1.5, +0.5]); slip+mu, knows it 46.9 (-15.9 [-20.1, -12.0])
+
+all_real, learned on B (solid balls), 0.5 s error in mm (difference to the slip filter, 95 % interval)
+  solid  ball, 74 launches: roll+mu 72.8 (+16.8 [+12.0, +21.3]); imm+mu 73.1 (+17.1 [+11.6, +22.5]); knet 76.6 (+20.6 [+15.5, +26.3]); res(roll+mu) 59.7 (+3.7 [-0.3, +7.5]); slip+mu 56.0; res(slip+mu) 56.4 (+0.3 [-0.5, +1.2])
+  hollow ball, 74 launches: roll+mu 93.9 (+7.8 [+2.7, +12.8]); imm+mu 93.0 (+6.9 [+2.1, +11.6]); knet 97.1 (+11.0 [+5.8, +16.4]); res(roll+mu) 80.9 (-5.1 [-10.1, -0.5]); slip+mu 86.1; res(slip+mu) 85.7 (-0.4 [-1.6, +0.8]); slip+mu, knows it 65.0 (-21.0 [-26.1, -16.0])

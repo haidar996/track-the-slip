@@ -1,0 +1,14 @@
+30 left-out old hits, 24 of them still brake hard (they slide).  roll+mu 192.6 mm on these;  normal 90 hits: roll+mu 75.3
+start: mean and uncertainty of the slip share | error on sliding balls | on the normal 90 hits
+   learned         185.6  against rolling   -7.0 [-12.1, -4.0] |   63.1
+   0.00 +- 0.10    217.8  against rolling  +25.2 [-4.0, +34.2] |   63.4
+   0.00 +- 0.50    217.7  against rolling  +25.2 [-4.0, +34.2] |   63.4
+   0.25 +- 0.50    211.7  against rolling  +19.2 [-7.4, +26.0] |   63.3
+   0.50 +- 0.25    197.0  against rolling   +4.4 [-16.1, +10.6] |   65.4
+   0.50 +- 0.50    194.3  against rolling   +1.8 [-16.2, +12.3] |   65.1
+   0.75 +- 0.25    173.2  against rolling  -19.4 [-32.4, -13.3] |   73.9
+   0.75 +- 0.50    176.7  against rolling  -15.9 [-31.8, -10.5] |   73.7
+   1.00 +- 0.10    156.1  against rolling  -36.4 [-44.4, -19.1] |   86.7
+   1.00 +- 0.25    158.1  against rolling  -34.5 [-42.2, -17.8] |   86.6
+   1.00 +- 0.50    163.3  against rolling  -29.3 [-37.7, -11.9] |   86.5
+   1.00 +- 1.00    171.7  against rolling  -20.8 [-31.4, -0.3] |   86.2

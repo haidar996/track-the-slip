@@ -1,0 +1,24 @@
+
+90 normal hits
+forecast made (s after the wall)        roll  roll+hop      none       hop  hop+bank    hop+bank against none [95 %]
+more than 0.5 before     n  72          45.7      45.7      48.7      39.5      31.0     -17.8 [ -26.8,  -12.2]
+-0.5 to 0                n  90          68.2      68.4      65.9      65.2      62.8      -3.1 [  -6.1,   -1.0]
+0 to 0.1                 n  88         109.3     104.8     119.3      82.8      84.5     -34.8 [ -64.6,   +2.6]
+0.1 to 0.2               n  83         109.8      95.5      55.7      46.1      51.4      -4.3 [ -10.8,   +7.1]
+0.2 to 0.5               n  76          47.7      47.0      37.4      36.7      31.2      -6.1 [  -9.3,   -1.1]
+
+faster than 1.5 m/s
+forecast made (s after the wall)        roll  roll+hop      none       hop  hop+bank    hop+bank against none [95 %]
+more than 0.5 before     n  29          67.4      67.3      75.4      63.9      46.5     -28.9 [ -53.7,  -22.4]
+-0.5 to 0                n  36          95.1      95.2      90.0      93.5      87.1      -3.0 [  -4.5,   -1.0]
+0 to 0.1                 n  36         127.6     120.8     210.5     113.2     122.1     -88.4 [-112.2,  -12.9]
+0.1 to 0.2               n  34         211.8     176.8      95.1      72.6      81.9     -13.1 [ -23.6,  +23.3]
+0.2 to 0.5               n  33          75.8      73.4      57.6      58.5      48.5      -9.1 [ -13.2,   +2.8]
+
+slower than 1.5 m/s
+forecast made (s after the wall)        roll  roll+hop      none       hop  hop+bank    hop+bank against none [95 %]
+more than 0.5 before     n  43          31.1      31.2      30.8      23.1      20.5     -10.3 [ -19.4,   -3.4]
+-0.5 to 0                n  54          50.3      50.5      49.9      46.3      46.7      -3.2 [  -6.8,   +0.1]
+0 to 0.1                 n  52          96.6      93.7      56.2      61.8      58.5      +2.3 [  -3.7,   +7.2]
+0.1 to 0.2               n  49          39.1      39.1      28.4      27.7      30.2      +1.8 [  -2.8,   +7.3]
+0.2 to 0.5               n  43          26.2      26.7      21.8      20.0      18.0      -3.8 [  -8.2,   -1.0]

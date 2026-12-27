@@ -1,0 +1,11 @@
+Restitution of walls and arm base: learned constant -> true value of every launch (scaled to the same mean) / adapted by the filter (+E); 0.5 s error in mm, change with 95 % interval
+  A ideal     roll+mu: 33.0; true value -15.2 [-20.3, -10.7]; adapted -10.1 [-15.0, -5.9]; spread of the true values 17 %
+  A all_real  roll+mu: 52.4; true value -11.6 [-17.0, -6.3]; adapted -11.0 [-18.0, -5.6]; spread of the true values 17 %
+  B ideal     slip+mu: 31.5; true value -6.9 [-10.2, -4.0]; adapted -2.2 [-4.5, -0.3]; spread of the true values 16 %
+  B all_real  slip+mu: 44.6; true value -8.0 [-11.9, -4.7]; adapted -1.5 [-3.0, +0.1]; spread of the true values 16 %
+  B ideal     roll+mu: 46.2; true value -4.4 [-6.2, -2.8]; adapted -0.2 [-1.4, +1.1]; spread of the true values 16 %
+  B all_real  roll+mu: 60.6; true value -6.2 [-8.8, -3.9]; adapted +0.3 [-0.8, +1.6]; spread of the true values 16 %
+  C ideal     slip+mu: 37.0; true value -3.1 [-5.4, -1.0]; adapted -0.3 [-0.7, -0.0]; spread of the true values 14 %
+  C all_real  slip+mu: 51.6; true value -2.7 [-5.7, -0.1]; adapted -0.1 [-0.8, +0.4]; spread of the true values 14 %
+  C ideal     roll+mu: 51.6; true value -1.5 [-3.1, -0.0]; adapted +0.0 [-0.2, +0.3]; spread of the true values 14 %
+  C all_real  roll+mu: 67.7; true value -1.9 [-4.1, +0.1]; adapted -0.0 [-0.1, +0.1]; spread of the true values 14 %

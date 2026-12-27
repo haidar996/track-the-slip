@@ -1,0 +1,4 @@
+[B dropout_silent_noisy slip+mu] filter: val h0.5 39.3 mm; readings 185 s
+  seed 0: val h0.5 39.3 -> 38.3 mm (h0.2 15.0 -> 14.6, h1.0 86.6 -> 84.5), best epoch 69 of 80, 67 s
+  seed 1: val h0.5 39.3 -> 38.1 mm (h0.2 15.0 -> 14.5, h1.0 86.6 -> 84.4), best epoch 74 of 80, 68 s
+  seed 2: val h0.5 39.3 -> 38.3 mm (h0.2 15.0 -> 14.5, h1.0 86.6 -> 84.7), best epoch 62 of 80, 70 s

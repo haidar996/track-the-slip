@@ -1,0 +1,7 @@
+Error 0.5 s ahead (mm) on hits of matches that were not used for learning; mean over 3 draws (each draw alone)
+hits for learning     rolling filter              slip filter                 slip - rolling [95 %]        better hits   learned friction and restitution of the slip filter
+0 (simulator B)        89.5                       90.8                       +1.3 [-8.5, +8.0]   53 of 90   (90 errors)
+10                     78.3  (80/75/80)           68.7  (67/67/73)           -9.6 [-12.3, -7.6]   76 of 90   (270 errors)
+20                     76.1  (76/74/78)           67.7  (67/66/70)           -8.4 [-11.1, -4.7]   67 of 90   (270 errors)
+40                     76.1  (76/76/77)           64.0  (66/63/63)          -12.1 [-17.8, -5.0]   66 of 90   (270 errors)
+about 79               75.3                       63.1                      -12.2 [-18.5, -4.5]   72 of 90   (90 errors)

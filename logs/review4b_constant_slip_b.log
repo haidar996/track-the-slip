@@ -1,0 +1,9 @@
+assumed sim start 0: learning error 51.88 mm, 16 numbers, at a limit [], skipped 0 (55 s); mu_w 0.199, mu_s 0.222, e_wall 0.750, s_m 0.568, s0 0.643
+assumed 2026 start 0: learning error 62.18 mm, 16 numbers, at a limit ['s0'], skipped 0 (32 s); mu_w 0.872, mu_s 0.181, e_wall 0.635, s_m 0.178, s0 2.000
+assumed 2025 start 0: learning error 70.58 mm, 15 numbers, at a limit ['beta', 's0'], skipped 0 (13 s); mu_w 0.110, mu_s 0.324, e_wall 0.700, s_m 0.409, s0 2.000
+assumed sim start 1: learning error 51.65 mm, 16 numbers, at a limit [], skipped 0 (61 s); mu_w 0.203, mu_s 0.233, e_wall 0.757, s_m 0.518, s0 0.919
+assumed 2026 start 1: learning error 62.06 mm, 16 numbers, at a limit ['s0'], skipped 0 (29 s); mu_w 0.874, mu_s 0.186, e_wall 0.638, s_m 0.256, s0 2.000
+assumed 2025 start 1: learning error 70.05 mm, 15 numbers, at a limit ['beta'], skipped 0 (13 s); mu_w 0.108, mu_s 0.322, e_wall 0.706, s_m 0.426, s0 1.981
+assumed sim start 2: learning error 51.52 mm, 16 numbers, at a limit [], skipped 0 (56 s); mu_w 0.206, mu_s 0.250, e_wall 0.764, s_m 0.517, s0 0.858
+assumed 2026 start 2: learning error 67.04 mm, 16 numbers, at a limit [], skipped 0 (32 s); mu_w 0.659, mu_s 0.202, e_wall 0.625, s_m 0.271, s0 1.103
+assumed 2025 start 2: learning error 70.58 mm, 15 numbers, at a limit ['beta', 's0'], skipped 0 (13 s); mu_w 0.110, mu_s 0.324, e_wall 0.700, s_m 0.409, s0 2.000

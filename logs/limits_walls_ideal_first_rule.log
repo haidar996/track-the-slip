@@ -1,0 +1,28 @@
+camera ideal; error 0.5 s ahead (mm) on 75 launches of C
+                     walls                     rolling    slip      slip - rolling [95 %]     walls found (largest error against 25 launches)
+camera as believed   not known                  55.4     43.0      -12.5 [-16.7, -8.2]     
+camera as believed   from 5 launches            56.8     43.3      -13.5 [-17.3, -9.7]     7 turns, 1.7 mm
+camera as believed   from 10 launches           57.4     43.3      -14.1 [-17.9, -10.2]     13 turns, 2.4 mm
+camera as believed   from 25 launches           55.4     42.5      -12.9 [-16.9, -8.7]     31 turns, 0.0 mm; walls [ 1221 -1220  1221 -1222] mm
+camera as believed   from 50 launches           56.2     42.3      -13.9 [-17.9, -9.9]     56 turns, 1.5 mm
+height +1 %          not known                  70.3     54.8      -15.5 [-19.6, -11.2]     
+height +1 %          from 5 launches            58.6     44.2      -14.4 [-18.1, -10.6]     7 turns, 11.7 mm
+height +1 %          from 10 launches           57.4     43.3      -14.1 [-17.9, -10.2]     13 turns, 2.4 mm
+height +1 %          from 25 launches           55.4     42.5      -12.9 [-16.9, -8.7]     31 turns, 0.0 mm; walls [ 1209 -1208  1209 -1210] mm
+height +1 %          from 50 launches           56.2     42.3      -13.9 [-17.9, -9.9]     56 turns, 1.5 mm
+height +2 %          not known                  84.2     77.8       -6.4 [-11.1, -1.8]     
+height +2 %          from 5 launches            63.5     51.9      -11.6 [-16.3, -6.5]     7 turns, 23.6 mm
+height +2 %          from 10 launches           57.4     43.3      -14.1 [-17.9, -10.2]     13 turns, 2.4 mm
+height +2 %          from 25 launches           55.4     42.5      -12.9 [-16.9, -8.7]     31 turns, 0.0 mm; walls [ 1197 -1196  1197 -1198] mm
+height +2 %          from 50 launches           56.2     42.3      -13.9 [-17.9, -9.9]     56 turns, 1.5 mm
+tilt 0.25 deg        not known                  66.1     60.3       -5.8 [-9.4, -2.2]     
+tilt 0.25 deg        from 5 launches            58.1     45.6      -12.6 [-16.5, -8.7]     7 turns, 15.1 mm
+tilt 0.25 deg        from 10 launches           57.2     43.1      -14.1 [-18.0, -10.2]     13 turns, 2.7 mm
+tilt 0.25 deg        from 25 launches           56.4     42.8      -13.7 [-17.5, -9.8]     31 turns, 0.0 mm; walls [ 1206 -1235  1218 -1225] mm
+tilt 0.25 deg        from 50 launches           56.5     42.7      -13.8 [-17.7, -9.9]     56 turns, 1.8 mm
+tilt 0.5 deg         not known                  81.5     83.3       +1.7 [-1.8, +5.2]     
+tilt 0.5 deg         from 5 launches            61.3     50.9      -10.4 [-14.2, -6.6]     7 turns, 29.8 mm
+tilt 0.5 deg         from 10 launches           57.3     43.9      -13.4 [-17.1, -9.5]     13 turns, 2.7 mm
+tilt 0.5 deg         from 25 launches           56.9     43.5      -13.5 [-17.3, -9.6]     31 turns, 0.0 mm; walls [ 1191 -1250  1214 -1227] mm
+tilt 0.5 deg         from 50 launches           56.9     43.4      -13.5 [-17.3, -9.7]     56 turns, 1.6 mm
+48 s

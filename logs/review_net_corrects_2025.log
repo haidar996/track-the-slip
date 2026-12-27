@@ -1,0 +1,15 @@
+   pooled seed 0: 365 hits, 7 for the epoch; validation 29.8 -> 22.2 mm, epoch 55 of 74
+   pooled seed 1: 356 hits, 16 for the epoch; validation 83.0 -> 65.3 mm, epoch 31 of 74
+2025: 281 hits; per hit over all scored forecasts: filter 65.3, with network 59.9 mm
+   forecast from t    hits  filter network | ball relative to forecast x, y (median [quartiles]) | change by the network x, y (median)
+   ends before hit     236    44.6    38.5 | +12 [+4, +19]          +4 [-5, +11]           | +4 +4
+   crosses the hit     275    58.5    60.2 | -5 [-33, +20]          +3 [-8, +13]           | +6 +3
+   0 to 0.1 s after    267    96.4    81.8 | -30 [-90, +20]         +2 [-18, +23]          | -8 +0
+   0.1 to 0.3 s after  262    60.0    51.9 | +8 [-13, +30]          +1 [-9, +8]            | +1 -0
+   0.3 s and later     249    38.0    34.5 | +4 [-6, +16]           +4 [-1, +12]           | +1 +1
+   crosses the hit, by speed               : rank correlation with place error x -0.21, y +0.06; thirds (up to 1.40, 2.18, 4.67): x +3 -10 -17, y +0 +8 +3 | network x +1 +6 +13, y +2 +8 +0
+   crosses the hit, by angle to the normal : rank correlation with place error x -0.01, y +0.00; thirds (up to 14.51, 31.64, 79.20): x -2 -10 -2, y +3 +3 +3 | network x +13 +5 +2, y +1 +1 +5
+   crosses the hit: how much of the place error does the network find?  correlation of its change with the place error: x 0.19, y 0.25
+   after the hit, by speed               : rank correlation with place error x +0.20, y -0.15; thirds (up to 1.41, 2.27, 4.67): x -2 -3 +22, y +3 +4 -2 | network x -5 +0 +10, y +1 +2 -9
+   after the hit, by angle to the normal : rank correlation with place error x -0.03, y +0.16; thirds (up to 14.60, 31.81, 79.20): x +1 -2 -1, y +1 +1 +5 | network x +0 -1 -1, y +1 +0 +0
+   after the hit: how much of the place error does the network find?  correlation of its change with the place error: x 0.02, y 0.18

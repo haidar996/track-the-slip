@@ -1,0 +1,16 @@
+
+RoboCup 2025: 205 test hits with 1 m/s or more, 20 matches.  Medians [middle half]
+   hop speed / v, measured 0.208 [0.138, 0.265];  right side of (*), from the speeds 0.196 [0.135, 0.284];  predicted by the friction number that our filter learned (mu_w = 0.11) 0.181 [0.158, 0.190]
+   rank correlation of the two sides of (*): +0.68 [+0.58, +0.74]; inside the matches +0.51 (205 hits)
+   medians of the 20 matches with 4 hits or more: +0.87
+   the fit repeated here against the saved one, largest difference of the hop share 0.000 (median 0.0000)
+   SYNTHETIC hits with exchanged hops: hop put in against hop found +0.79, median error 0.010;  two sides of (*): +0.03 [-0.05, +0.14]; inside the matches +0.06 (205 hits)
+   second measurement (only the motion along the wall), 76 hits: hop / v 0.275 [0.212, 0.344];  against the first measurement +0.44;  against the right side of (*): +0.42 [+0.26, +0.63]; inside the matches +0.47 (53 hits)
+
+RoboCup 2026: 183 test hits with 1 m/s or more, 17 matches.  Medians [middle half]
+   hop speed / v, measured 0.324 [0.302, 0.345];  right side of (*), from the speeds 0.329 [0.303, 0.360];  predicted by the friction number that our filter learned (mu_w = 0.87) 0.286 [0.286, 0.286]
+   rank correlation of the two sides of (*): +0.01 [-0.08, +0.11]; inside the matches +0.03 (176 hits)
+   medians of the 14 matches with 4 hits or more: -0.37
+   the fit repeated here against the saved one, largest difference of the hop share 0.000 (median 0.0000)
+   SYNTHETIC hits with exchanged hops: hop put in against hop found +0.90, median error 0.006;  two sides of (*): +0.14 [-0.01, +0.26]; inside the matches +0.14 (176 hits)
+   second measurement (only the motion along the wall), 67 hits: hop / v 0.321 [0.282, 0.341];  against the first measurement +0.54;  against the right side of (*): -0.09 [-0.41, +0.25]; inside the matches +0.03 (54 hits)

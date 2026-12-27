@@ -2,11 +2,12 @@
 """Figures of the paper.  They only read stored results; no filter runs here.
   idea      Fig. 1: what happens at a wall, and the measured speed of the 242 real balls of the locked test
   tests     Fig. 2: slip filter minus rolling filter and minus IMM, all tests (outputs/step8/final_*.json, outputs/real_ball_test/result.json, outputs/real_ball_2025/result.json)
-  memory    Fig. 3: forget / keep / learn the spin (experiments/review_2026-12-25/spinmem, logs/real_ball_2025_memory.log)
-  matches   Fig. 4: real balls, match by match (outputs/real_ball_test/result.npz, outputs/real_ball_2025/result.npz)
-  factors   Fig. 5: one physical effect at a time (outputs/step3_factors), as in experiments/step_16a_figures.py
+  memory    Fig. 4: forget the spin / learned constant slip / keep the spin (experiments/review_2026-12-25/spinmem, logs/real_ball_2025_memory.log, outputs/review_constant_slip)
+  matches   Fig. 3: real balls, match by match: lead against the speed lost while sliding (outputs/real_ball_test, outputs/real_ball_2025)
+  hops      Fig. 5: real balls, measured hop against the hop that the speeds on the floor demand (outputs/review_hop_spin)
+  factors   Fig. 6: one physical effect at a time (outputs/step3_factors), as in experiments/step_16a_figures.py
 Run from ball_estimation/:  python3 -W ignore -B paper/make_figures.py [idea,tests,...]      ->  paper/figures/<name>.pdf and .png"""
-import glob, json, sys
+import glob, json, re, sys
 from pathlib import Path
 import numpy as np
 root = Path(__file__).resolve().parents[1]; OUT = root / "paper" / "figures"
@@ -14,7 +15,7 @@ import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Circle, FancyArrowPatch, Rectangle, Arc
 INK, INK2, GRID, AXIS, REST = "#191919", "#666666", "#e7e7e7", "#c2c2c2", "#b4b4b4"
-SLIP, ROLL, THIRD, FOURTH = "#257de0", "#f47230", "#00b894", "#b0368a"                         # slip filter, rolling filter, IMM, forgets the spin: one colour per method (checked for colour blindness)
+SLIP, ROLL, THIRD, FOURTH, FIFTH = "#257de0", "#f47230", "#00b894", "#b0368a", "#8a6d00"          # slip filter, rolling filter, IMM, forgets the spin, constant slip: one colour per method (checked for colour blindness in the sets that share a figure)
 plt.rcParams.update({"font.family": ["Liberation Sans", "DejaVu Sans"], "font.size": 8, "axes.edgecolor": AXIS, "axes.linewidth": 0.6, "axes.labelcolor": INK2, "axes.titlesize": 8.5, "axes.titleweight": "bold", "axes.titlecolor": INK, "axes.titlelocation": "left",
                      "xtick.color": INK2, "ytick.color": INK2, "xtick.major.size": 0, "ytick.major.size": 0, "axes.grid": True, "grid.color": GRID, "grid.linewidth": 0.6, "axes.axisbelow": True, "axes.spines.top": False, "axes.spines.right": False, "text.color": INK,
                      "legend.frameon": False, "legend.fontsize": 8, "legend.labelcolor": INK2, "lines.linewidth": 1.5, "lines.solid_capstyle": "round", "pdf.fonttype": 42, "savefig.dpi": 200})
@@ -49,20 +50,21 @@ def scene(ax, x0, title, text, share, v, spin, slip, wall):
     ax.text(x0 - 1.75, 3.62, title, fontweight="bold", va="top"); ax.text(x0 - 1.75, -0.42, text, va="top", color=INK2, linespacing=1.25); ax.text(x0, 2.18, share, ha="center", va="bottom")
 
 
-def hits():
-    """Paths of the 242 hits of the locked test: one view per hit, the rule of experiments/real_ball/summary.py (more seen pictures, then the smaller camera number)."""
+def hits(folder="outputs/real_ball_test", keep=None):
+    """Paths of the useful hits of a locked test (242 in 2026): one view per hit, the rule of experiments/real_ball/summary.py (more seen pictures, then the smaller camera number)."""
     H = []
-    for f in sorted(glob.glob(str(root / "outputs/real_ball_test/fits/2026-*.npz"))):
+    for f in sorted(glob.glob(str(root / folder / "fits/202?-*.npz"))):
+        if keep and Path(f).stem not in keep: continue
         z = np.load(f); M, c = z["M"], {k: j for j, k in enumerate(z["keys"])}
         if not len(M): continue
         U = M[M[:, c["useful"]] == 1]
         for e in np.unique(U[:, c["event"]]):
             v = U[U[:, c["event"]] == e]; seen = np.round(v[:, c["seen_before"]] + v[:, c["seen_after"]], 3); m = v[np.lexsort((v[:, c["cam"]], -seen))[0]]; p = z["path"]; H.append((p[(p[:, 1] == e) & (p[:, 2] == m[c["cam"]])][:, 3:], {k: m[j] for k, j in c.items()}))
-    assert len(H) == 242, len(H); return H
+    return H
 
 
 def idea():
-    H = hits(); t = np.r_[np.arange(-0.20, -0.03, 0.02), np.arange(0.04, 0.47, 0.02)]; V = np.full((len(H), len(t)), np.nan)
+    H = hits(); assert len(H) == 242, len(H); t = np.r_[np.arange(-0.20, -0.03, 0.02), np.arange(0.04, 0.47, 0.02)]; V = np.full((len(H), len(t)), np.nan)
     for i, (p, m) in enumerate(H):
         for j, x in enumerate(t):
             s = (np.abs(p[:, 0] - x) <= 0.028) & ((p[:, 0] > 0.002) if x > 0 else (p[:, 0] < -0.002))
@@ -90,7 +92,7 @@ def tests():
     k = len(rows); L = R["also"]; g = lambda r: (r["difference"], r["low"], r["high"])
     for name, key, tag in (("0.5 s ahead", "0.5 s ahead", "P"), ("0.2 s ahead", "0.2 s ahead", "S"), ("1.0 s ahead", "1.0 s ahead", ""), ("Forecast made after the hit", "0.5 s ahead, after the hit", "S"), ("Hit between now and the target", "0.5 s ahead, over the hit", ""), ("Hit comes after the target", "0.5 s ahead, hit comes later", "")):
         r, i = L[f"{key}: slip+mu against roll+mu"], L[f"{key}: slip+mu against imm"]; rows.append((name, g(r), g(i), f"{r['b']:.1f} → {r['a']:.1f}", f"{r['hits_better']} of {r['hits']}", tag)); print(f"  real, {name}: {r['difference']:+.1f}, IMM {i['difference']:+.1f}")
-    rows.append(("Extra hits: still slides before", (1.5, -9.7, 16.6), None, "", "34 of 60", ""))                                                             # docs/real_ball_test_results_2026-12-25.md, section 5 (sliding_hits.py)
+    w = re.search(r"slip\+mu against roll\+mu, 0\.5 s: (\S+) mm \[(\S+), (\S+)\], better in (\d+) of (\d+)", X6 := (root / "logs/review_sliding_hits_new.log").read_text().split("\n\n")[1]).groups(); e6 = [re.search(rf"^   {n}\s+\S+\s+(\S+)", X6, re.M).group(1) for n in ("roll\\+mu", "slip\\+mu")]; rows.append(("Extra hits: still slides before", tuple(map(float, w[:3])), None, " → ".join(e6), f"{w[3]} of {w[4]}", ""))          # review_2026-12-25/sliding_hits.py new
     k2 = len(rows); Q = json.loads((root / "outputs/real_ball_2025/result.json").read_text()); X = Q["also"]                                                    # second event; IMM: analysis after the test (experiments/real_ball_2025/fair25.py)
     e5 = np.load(root / "outputs/real_ball_2025/fair/errors.npz"); from_log = lambda j: boot_matches(e5["ours"][:, j] - e5["IMM+mu"][:, j], e5["match"])
     for name, r, tag in (("0.5 s ahead", Q["primary"], "P"), ("0.2 s ahead", X["0.2 s ahead: ours against rolling"], ""), ("1.0 s ahead", X["1.0 s ahead: ours against rolling"], ""), ("Constants of 2026", Q["secondary"]["3 ours against rolling, numbers of 2026"], "S")):
@@ -107,28 +109,45 @@ def tests():
 
 # ---------------------------------------------------------------- Fig. 3
 def memory():
-    S = root / "experiments/review_2026-12-25/spinmem"; z = np.load(S / "cams.npz"); r = np.load(root / "outputs/real_ball_test/result.npz"); real = {"roll+mu": r["E|roll+mu"], "forget": np.load(S / "real_forget.npy"), "keep": r["E|slip+mu"], "free": np.load(S / "real_free.npy")}
-    W = (("roll+mu", ROLL, "Rolls after a bounce"), ("forget", FOURTH, "Slides, forgets the spin"), ("keep", SLIP, "Slides, keeps the spin (ours)"), ("free", "white", "Slides, learns how much spin stays")); rows = [(n, {m: np.nanmean(z[f"{c}|C|{m}"][:, 1]) for m, _, _ in W}) for c, n in CAMS] + [("Real balls 2026", {m: np.nanmean(real[m][:, 1]) for m, _, _ in W})]
-    G = [l.split("[")[1].strip(" ]\n").split() for n in ("rolling", "forgets", "ours, tested", "learns r") for l in (root / "logs/real_ball_2025_memory.log").read_text().splitlines() if l.startswith(f"   {n:14s} [")]; assert len(G) == 4; rows.append(("Real balls 2025", {m: float(v[1]) for (m, _, _), v in zip(W, G)}))
-    fig, ax = plt.subplots(1, 2, figsize=(6.85, 2.8), gridspec_kw=dict(width_ratios=(1.75, 1))); fig.subplots_adjust(left=0.145, right=0.97, top=0.82, bottom=0.155, wspace=0.40); y = [-i for i in range(5)] + [-5.5, -6.5]
+    S = root / "experiments/review_2026-12-25/spinmem"; N = root / "outputs/review_constant_slip"; z = np.load(S / "cams.npz"); k = np.load(N / "cams.npz"); q = np.load(N / "result.npz"); r = np.load(root / "outputs/real_ball_test/result.npz")
+    W = (("roll+mu", ROLL, "Rolls after a bounce", "o"), ("forget", FOURTH, "Slides, forgets the spin", "o"), ("constant", FIFTH, "Slides, learned constant slip", "D"), ("keep", SLIP, "Slides, keeps the spin (ours)", "o")); mean = lambda e: float(np.nanmean(e[:, 1]))
+    rows = [(n, {m: mean(k[f"{c}|C"] if m == "constant" else z[f"{c}|C|{m}"]) for m, *_ in W}) for c, n in CAMS] + [("Real balls 2026", {"roll+mu": mean(r["E|roll+mu"]), "forget": mean(np.load(S / "real_forget.npy")), "constant": mean(q["2026|constant"]), "keep": mean(r["E|slip+mu"])})]
+    G = [l.split("[")[1].strip(" ]\n").split() for n in ("rolling", "forgets", "ours, tested") for l in (root / "logs/real_ball_2025_memory.log").read_text().splitlines() if l.startswith(f"   {n:14s} [")]; assert len(G) == 3; rows.append(("Real balls 2025", {**{m: float(v[1]) for m, v in zip(("roll+mu", "forget", "keep"), G)}, "constant": mean(q["2025|constant"])}))
+    fig, ax = plt.subplots(1, 2, figsize=(6.85, 2.9), gridspec_kw=dict(width_ratios=(1.75, 1))); fig.subplots_adjust(left=0.145, right=0.97, top=0.825, bottom=0.15, wspace=0.40); y = [-i for i in range(5)] + [-5.5, -6.5]
     for (n, e), v in zip(rows, y):
         ax[0].plot([e["keep"], e["roll+mu"]], [v] * 2, color=GRID, lw=3, zorder=2)
-        for m, c, l in W: dot(ax[0], e[m], v, c, 6.5 if m != "free" else 4, mec=SLIP if m == "free" else "white", label=l if n == "Real balls 2026" else None)
-        print(f"  {n}: " + ", ".join(f"{m} {e[m]:.1f}" for m, _, _ in W))
+        for m, c, l, mark in W: ax[0].plot(e[m], v + (0.27 if m == "constant" else 0), mark, ms=6.5 if mark == "o" else 5, mfc=c, mec="white", mew=1.0 if mark == "o" else 0.6, zorder=5, label=l if n == "Real balls 2026" else None)          # the constant slip a little higher: on the real balls it lies on ours
+        print(f"  {n}: " + ", ".join(f"{m} {e[m]:.1f}" for m, *_ in W))
     ax[0].set_yticks(y, [n for n, _ in rows]); ax[0].tick_params(axis="y", labelcolor=INK); ax[0].grid(axis="y", visible=False); ax[0].spines["left"].set_visible(False); ax[0].set_xlabel("Mean error 0.5 s ahead (mm)"); ax[0].set_xlim(35, 97); ax[0].axhline(-4.75, color=AXIS, lw=0.6); fig.legend(*ax[0].get_legend_handles_labels(), loc="upper left", bbox_to_anchor=(0.0, 1.015), ncol=4, handletextpad=0.2, columnspacing=1.0)
     ax[0].set_title("Simulator C with five cameras, and two real events", pad=5); sim = [[json.loads((S / f"numbers/free_{c}_s{j}.json").read_text())["numbers"]["c_t"] for j in range(3)] for c, _ in CAMS]; re = [json.loads((S / f"numbers/real_free_s{j}.json").read_text())["numbers"]["c_t"] for j in range(3)]; re5 = [json.loads((root / f"outputs/real_ball_2025/memory/learns_s{j}.json").read_text())["numbers"]["c_t"] for j in range(3)]
     for q, v in zip(sim + [re, re5], y): ax[1].plot(np.array(q) * 100, [v] * 3, "o", ms=5, mfc="white", mec=SLIP, mew=1.0, zorder=5)
     ax[1].axvline(50, color=INK2, lw=0.8, ls=(0, (3, 2))); ax[1].text(48.5, -2.0, "start of\nthe learning", ha="right", va="center", color=INK2); ax[1].set_yticks(y, []); ax[1].grid(axis="y", visible=False); ax[1].spines["left"].set_visible(False); ax[1].set_xlim(0, 104); ax[1].set_xticks(range(0, 101, 25), [f"{x} %" for x in range(0, 101, 25)]); ax[1].axhline(-4.75, color=AXIS, lw=0.6)
-    ax[1].set_title("Learned share of the spin", pad=5); ax[1].set_xlabel("Share that stays after a bounce"); [a.set_ylim(-7.05, 0.5) for a in ax]; print("  learned share, simulator:", np.round(np.ravel(sim), 3), "real:", np.round(re, 3), np.round(re5, 3)); save(fig, "fig_memory")
+    ax[1].set_title("Learned share of the spin", pad=5); ax[1].set_xlabel("Share that stays after a bounce"); [a.set_ylim(-7.05, 0.6) for a in ax]; print("  learned share, simulator:", np.round(np.ravel(sim), 3), "real:", np.round(re, 3), np.round(re5, 3)); save(fig, "fig_memory")
+
+
+# ---------------------------------------------------------------- Fig. 5
+def hops():
+    """Real balls: the hop that was seen against the hop that follows from the speeds along the floor, 2/5 (1 - spin that is left / v).  Small dots: hits; large dots: medians of the matches with 4 hits or more."""
+    z = np.load(root / "outputs/review_hop_spin/result.npz", allow_pickle=True); fig, ax = plt.subplots(figsize=(3.3, 2.95)); fig.subplots_adjust(left=0.15, right=0.975, top=0.91, bottom=0.145); hi = 48
+    ax.plot([0, hi], [0, hi], color=INK2, lw=0.8, zorder=2); ax.axhline(200 / 7, color=AXIS, lw=0.8, ls=(0, (3, 2)), zorder=2)
+    for year, c in ((2026, REST), (2025, "#4a4a4a")):
+        h, r, m = 100 * z[f"{year}|hop"], 100 * z[f"{year}|right"], z[f"{year}|match"]; inside = (h >= 0) & (h <= hi) & (r >= 0) & (r <= hi); M = [k for k in np.unique(m) if (m == k).sum() >= 4]; a, b = (np.array([np.median(q[m == k]) for k in M]) for q in (r, h))
+        ax.scatter(r[inside], h[inside], s=5, color=c, linewidths=0, alpha=0.45, zorder=3); ax.scatter(a, b, s=42, color=c, edgecolors="white", linewidths=0.9, zorder=5 if year == 2025 else 4); ax.plot([], [], "o", color=c, ms=5, label=f"{year} ({len(h)} hits)"); print(f"   {year}: {len(h)} hits, {(~inside).sum()} outside the picture, {len(M)} match medians")
+    ax.set_xlim(0, hi); ax.set_ylim(0, hi); t = range(0, 41, 10); ax.set_xticks(t, [f"{v} %" for v in t]); ax.set_yticks(t, [f"{v} %" for v in t]); ax.set_xlabel("Hop expected from the speeds on the floor"); ax.set_ylabel("Hop seen by the camera"); ax.text(0.8, 200 / 7 + 0.7, "limit of a rigid ball", color=INK2, fontsize=7)
+    ax.legend(loc="lower center", bbox_to_anchor=(0.47, 0.985), ncol=2, handletextpad=0.2, columnspacing=1.2, borderaxespad=0.1); save(fig, "fig_hops")
 
 
 # ---------------------------------------------------------------- Fig. 4
 def matches():
-    a, b = np.load(root / "outputs/real_ball_test/result.npz"), np.load(root / "outputs/real_ball_2025/result.npz", allow_pickle=True); u = b["kind"] == 0; fig, axes = plt.subplots(2, 1, figsize=(3.3, 3.3), sharey=True); fig.subplots_adjust(left=0.14, right=0.985, top=0.94, bottom=0.03, hspace=0.24)
-    for ax, year, m, d in ((axes[0], 2026, a["match"], a["E|slip+mu"][:, 1] - a["E|roll+mu"][:, 1]), (axes[1], 2025, b["match"][u], (b["E|ours"] - b["E|rolling"])[u, 1])):
-        ok = np.isfinite(d); m, d = m[ok], d[ok]; T = sorted((d[m == k].mean(), int((m == k).sum())) for k in np.unique(m)); ax.bar(range(len(T)), [x for x, _ in T], width=0.62, color=SLIP, lw=0); [ax.text(i, 1.0, str(n), ha="center", va="bottom", fontsize=7, color=INK2) for i, (_, n) in enumerate(T)]
-        ax.axhline(0, color=INK2, lw=0.8); ax.set_xticks([]); ax.set_xlim(-0.7, 19.7); ax.set_ylim(-58, 8); ax.set_yticks(range(-50, 1, 10), [str(x).translate(MINUS) for x in range(-50, 1, 10)]); ax.set_ylabel("Difference (mm)"); ax.grid(axis="x", visible=False); ax.spines["bottom"].set_visible(False); ax.set_title(f"{year}: {len(T)} matches", pad=3); print("  ", year, [(round(float(x), 1), n) for x, n in T])
-    save(fig, "fig_matches")
+    """Every match is one dot.  Across: the speed that the ball loses while it slides after the bounce (median of the hits; law fitted to the pictures by the reading program, no filter).  Up: slip filter minus rolling filter."""
+    a, b = np.load(root / "outputs/real_ball_test/result.npz"), np.load(root / "outputs/real_ball_2025/result.npz", allow_pickle=True); u = b["kind"] == 0; T = json.loads((root / "outputs/real_ball_2025/result.json").read_text())["test_matches"]
+    fig, ax = plt.subplots(figsize=(3.3, 2.75)); fig.subplots_adjust(left=0.15, right=0.975, top=0.9, bottom=0.155); out = {}
+    for year, H, m, d, c in ((2026, hits(), a["match"], a["E|slip+mu"][:, 1] - a["E|roll+mu"][:, 1], REST), (2025, hits("outputs/real_ball_2025", T), b["match"][u], (b["E|ours"] - b["E|rolling"])[u, 1], "#4a4a4a")):          # events are no methods: grey, not a colour of a filter
+        loss = 100 * np.array([h["out"] - h["roll"] for _, h in H]); speed = np.array([h["vn"] for _, h in H]) / 1000; assert np.allclose(speed, a["speed"] if year == 2026 else b["speed"][u])          # the same hits in the same order as in the stored results
+        M = np.unique(m); x, y, n = (np.array([f(m == k) for k in M]) for f in (lambda s: np.median(loss[s]), lambda s: np.nanmean(d[s]), lambda s: int((s & np.isfinite(d)).sum()))); out[year] = np.c_[x, y]
+        ax.scatter(x, y, s=5.5 * n, color=c, edgecolors="white", linewidths=0.8, zorder=4, alpha=0.9); ax.plot([], [], "o", color=c, ms=5, label=f"{year} ({len(M)} matches)"); print("  ", year, [(round(float(i)), round(float(j), 1), int(k)) for i, j, k in zip(x, y, n)])
+    ax.axhline(0, color=INK2, lw=0.8); ax.set_xlim(11, 41); ax.set_ylim(-60, 5); ax.set_xticks((15, 20, 25, 30, 35, 40), [f"{v} %" for v in (15, 20, 25, 30, 35, 40)]); ax.set_yticks(range(-60, 1, 10), [str(v).translate(MINUS) for v in range(-60, 1, 10)]); ax.set_xlabel("Speed lost while sliding after the bounce"); ax.set_ylabel("Slip minus rolling filter (mm)")
+    ax.legend(loc="lower center", bbox_to_anchor=(0.47, 0.985), ncol=2, handletextpad=0.2, columnspacing=1.2, borderaxespad=0.1); save(fig, "fig_matches"); return out
 
 
 # ---------------------------------------------------------------- Fig. 5
@@ -148,4 +167,4 @@ def factors():
 
 
 if __name__ == "__main__":
-    for f in (sys.argv[1].split(",") if len(sys.argv) > 1 else ("idea", "tests", "memory", "matches", "factors")): dict(idea=idea, tests=tests, memory=memory, matches=matches, factors=factors)[f]()
+    for f in (sys.argv[1].split(",") if len(sys.argv) > 1 else ("idea", "tests", "memory", "matches", "hops", "factors")): dict(idea=idea, tests=tests, memory=memory, matches=matches, hops=hops, factors=factors)[f]()

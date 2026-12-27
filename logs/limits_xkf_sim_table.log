@@ -1,0 +1,29 @@
+Error 0.5 s ahead (mm) in the simulators; differences against our filter (none) and the rolling filter, 95 % interval over launches
+
+camera all_real, learned on A, tested on A (75 launches): rolling filter 52.4, our filter 75.3
+   lam                        53.1   against none  -22.2 [-27.2, -17.2]   against rolling   +0.6 [ -1.1,  +2.6]   (3 starts; lam 0.94 s_m 0.14 e_wall 0.76 mu_w 0.01)
+   hop+bank+lam               51.7   against none  -23.6 [-28.4, -18.9]   against rolling   -0.8 [ -2.1,  +0.3]   (3 starts; lam 0.92 hop 1.15 ef 0.67 cn 1.29 b0 1.45 b1 -0.77 e_wall 0.77 mu_w 0.01)
+   hop+bank+freeze+lam        52.4   against none  -22.9 [-27.4, -18.5]   against rolling   -0.1 [ -1.9,  +1.8]   (3 starts; lam 0.92 hop 0.89 ef 0.43 cn 0.10 b0 1.08 b1 -0.60 e_wall 0.77 mu_w 0.01)
+
+camera ideal, learned on A, tested on A (75 launches): rolling filter 33.0, our filter 51.5
+   lam                        32.0   against none  -19.5 [-23.1, -15.9]   against rolling   -0.9 [ -4.4,  +1.8]   (3 starts; lam 0.98 s_m 0.18 e_wall 0.76 mu_w 0.02)
+
+camera all_real, learned on B, tested on B (75 launches): rolling filter 60.6, our filter 44.6
+   bank                       43.8   against none   -0.8 [ -2.0,  +0.2]   against rolling  -16.9 [-21.0, -13.0]   (3 starts; cn 0.02 b0 -0.08 b1 -0.15 e_wall 0.76 mu_w 0.19)
+   hop                        44.4   against none   -0.2 [ -0.5,  +0.0]   against rolling  -16.3 [-20.0, -12.7]   (3 starts; hop 0.03 ef 0.49 s_m 0.54 e_wall 0.76 mu_w 0.19)
+   hop+bank+lam               44.3   against none   -0.3 [ -1.3,  +0.7]   against rolling  -16.3 [-20.0, -12.8]   (3 starts; lam 0.18 hop 0.63 ef 0.52 cn 0.10 b0 -0.16 b1 -0.42 e_wall 0.72 mu_w 0.17)
+   hop+bank+freeze+lam        45.0   against none   +0.4 [ -0.7,  +1.5]   against rolling  -15.7 [-19.2, -12.3]   (3 starts; lam 0.18 hop 0.47 ef 0.29 cn 0.05 b0 -0.18 b1 -0.48 e_wall 0.72 mu_w 0.17)
+
+camera all_real, learned on B, tested on C (150 launches): rolling filter 71.1, our filter 52.4
+   bank                       51.9   against none   -0.5 [ -1.7,  +0.6]   against rolling  -19.2 [-22.3, -16.1]   (3 starts; cn 0.02 b0 -0.08 b1 -0.15 e_wall 0.76 mu_w 0.19)
+   hop                        52.1   against none   -0.3 [ -0.5,  -0.1]   against rolling  -18.9 [-22.2, -15.7]   (3 starts; hop 0.03 ef 0.49 s_m 0.54 e_wall 0.76 mu_w 0.19)
+   hop+bank+lam               53.1   against none   +0.7 [ -0.7,  +1.9]   against rolling  -18.0 [-20.9, -15.2]   (3 starts; lam 0.18 hop 0.63 ef 0.52 cn 0.10 b0 -0.16 b1 -0.42 e_wall 0.72 mu_w 0.17)
+   hop+bank+freeze+lam        54.5   against none   +2.0 [ +0.5,  +3.5]   against rolling  -16.6 [-19.4, -13.9]   (3 starts; lam 0.18 hop 0.47 ef 0.29 cn 0.05 b0 -0.18 b1 -0.48 e_wall 0.72 mu_w 0.17)
+
+camera ideal, learned on B, tested on B (75 launches): rolling filter 46.2, our filter 31.5
+   bank                       31.2   against none   -0.3 [ -1.5,  +0.8]   against rolling  -15.0 [-18.4, -11.8]   (3 starts; cn 0.14 b0 0.16 b1 -0.54 e_wall 0.74 mu_w 0.20)
+   hop                        31.4   against none   -0.2 [ -0.9,  +0.5]   against rolling  -14.8 [-18.1, -11.8]   (3 starts; hop 0.04 ef 0.69 s_m 0.61 e_wall 0.74 mu_w 0.20)
+
+camera ideal, learned on B, tested on C (150 launches): rolling filter 53.1, our filter 39.6
+   bank                       38.5   against none   -1.1 [ -3.2,  +1.2]   against rolling  -14.5 [-17.1, -11.9]   (3 starts; cn 0.14 b0 0.16 b1 -0.54 e_wall 0.74 mu_w 0.20)
+   hop                        38.7   against none   -0.9 [ -2.1,  +0.1]   against rolling  -14.4 [-16.8, -11.9]   (3 starts; hop 0.04 ef 0.69 s_m 0.61 e_wall 0.74 mu_w 0.20)

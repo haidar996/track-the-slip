@@ -1,0 +1,18 @@
+
+Learned on B, tested on C, ideal: contact velocity, estimate against truth (m/s); 'assume rolling' = the error of a filter that always takes 0
+  all scored frames                         1931 frames   assume rolling 0.703   filter 0.284   explained  84 %   correlation 0.93
+  sliding (truth > 0.05 m/s)                 326 frames   assume rolling 1.710   filter 0.681   explained  84 %   correlation 0.93
+    after the launch, before any bounce       33 frames   assume rolling 1.356   filter 1.146   explained  29 %   correlation 0.69
+    after a bounce                           293 frames   assume rolling 1.745   filter 0.607   explained  88 %   correlation 0.95
+    < 0.1 s after a bounce                   104 frames   assume rolling 2.036   filter 0.565   explained  92 %   correlation 0.97
+    0.1 - 0.3 s after a bounce               130 frames   assume rolling 1.762   filter 0.574   explained  89 %   correlation 0.96
+  rolling (truth < 0.05 m/s)                1605 frames   assume rolling 0.002   filter 0.053   
+
+Learned on B, tested on C, all_real: contact velocity, estimate against truth (m/s); 'assume rolling' = the error of a filter that always takes 0
+  all scored frames                         1896 frames   assume rolling 0.709   filter 0.324   explained  79 %   correlation 0.90
+  sliding (truth > 0.05 m/s)                 324 frames   assume rolling 1.715   filter 0.770   explained  80 %   correlation 0.91
+    after the launch, before any bounce       31 frames   assume rolling 1.393   filter 1.166   explained  30 %   correlation 0.68
+    after a bounce                           293 frames   assume rolling 1.745   filter 0.716   explained  83 %   correlation 0.93
+    < 0.1 s after a bounce                   104 frames   assume rolling 2.036   filter 0.775   explained  86 %   correlation 0.94
+    0.1 - 0.3 s after a bounce               130 frames   assume rolling 1.762   filter 0.635   explained  87 %   correlation 0.95
+  rolling (truth < 0.05 m/s)                1572 frames   assume rolling 0.002   filter 0.066   

@@ -25,3 +25,15 @@ What must be said with it:
 - 77 % of the gain (22.2 of 28.8 mm) comes from the memory of the spin (2026: about 70 %). Better in 20 of 20 matches.
 - Across the hit the whole gain comes from the memory (-12.6 of -11.8 mm). Before the hit most comes from the sliding phase (-13.0 of -19.2 mm): more balls slide there on this field.
 - A filter that may choose learns that 90 % of the spin survives (2026: 71 to 76 %).
+
+## Afterwards, 27 December: networks, second loss, extended filter at the first event (analyses, no tests)
+
+**Networks (corrects an unfair comparison).** `net25.py large` ("372 hits") took its learning steps only on the hits of 2026 and corrected a rolling filter with the constants of 2026. Do not use its result (79.6 mm). Fair runs with rules written before: `net_fair.py`, logs `real_ball_net_fair_*.log`, text and table by `paper/add_net.py`.
+Error 0.5 s ahead on 2026 / 2025: network on the rolling filter with few hits 69.9 / 83.8, with many 68.0 / 64.2; ours 74.7 / 65.3; network on ours with few hits 67.6 / 65.8, with many **65.3 / 61.7** mm.
+- With several hundred hits a network is better than ours at the first event (+6.7 [+2.7, +10.6]) and not clearly different at the second (+1.1 [-1.0, +3.6]).
+- On top of our filter it is best at both events. Without hits of the event itself it is worse than ours (by 9.9 and 11.7 mm).
+
+**Why the gain differs between the events.** `review_2026-12-26/second_loss.py`: the speed lost while sliding after the wall is 19 % in 2026 and 30 % in 2025, and the gain follows it (rank correlation 0.77 over 37 matches).
+
+**Extended filter on the 242 hits of the first event** (`review_2026-12-26/extended_first_event.py`, constants of the old hits, run once): 71.8 mm, ours 74.7 (-2.8 [-5.4, -0.3]). It closes about a third of the gap to the best network.
+**What the network corrects there** (`review_2026-12-26/net_corrects.py`): mostly forecasts from the first 0.1 s after the hit (104 -> 70 mm), and the path along the wall of fast balls.

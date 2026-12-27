@@ -1,0 +1,43 @@
+{'2026 learning': 9, '2026 test': 20, '2025 learning': 3, '2025 test': 20}
+match files used twice: 0
+1866 views; pairs of different files within 0.5 s: 7 , of these at the same place with the same speed: 0
+2026 learning: 272 arrivals (with at least one view)
+      15   5.5 %  not at the wall (turns more than 10 cm away)
+       5   1.8 %  at a goal
+      79  29.0 %  not seen well enough
+      34  12.5 %  robot within 20 cm
+       1   0.4 %  flying
+      18   6.6 %  slower than 0.6 m/s
+      30  11.0 %  not rolling freely before the wall
+      90 left; useful 90
+2026 test: 655 arrivals (with at least one view)
+      32   4.9 %  not at the wall (turns more than 10 cm away)
+       3   0.5 %  at a goal
+     193  29.5 %  not seen well enough
+      72  11.0 %  robot within 20 cm
+       1   0.2 %  flying
+      51   7.8 %  slower than 0.6 m/s
+      61   9.3 %  not rolling freely before the wall
+     242 left; useful 242
+2025 learning: 117 arrivals (with at least one view)
+      11   9.4 %  not at the wall (turns more than 10 cm away)
+       5   4.3 %  at a goal
+      15  12.8 %  not seen well enough
+      17  14.5 %  robot within 20 cm
+       0   0.0 %  flying
+      16  13.7 %  slower than 0.6 m/s
+      13  11.1 %  not rolling freely before the wall
+      40 left; useful 40
+2025 test: 750 arrivals (with at least one view)
+      96  12.8 %  not at the wall (turns more than 10 cm away)
+      12   1.6 %  at a goal
+     123  16.4 %  not seen well enough
+      92  12.3 %  robot within 20 cm
+       7   0.9 %  flying
+      75  10.0 %  slower than 0.6 m/s
+      64   8.5 %  not rolling freely before the wall
+     281 left; useful 281
+
+real	0m1.271s
+user	0m1.100s
+sys	0m0.074s

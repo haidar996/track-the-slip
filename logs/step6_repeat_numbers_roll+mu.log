@@ -1,0 +1,4 @@
+roll+mu round 0: error training 51.9, validation 52.6 mm; ball in motion, per launch: 7.3 of 8.2 repeated pictures dropped, 18.8 of 165.5 good ones (194 s)
+roll+mu round 1: error training 51.9, validation 53.0 mm; ball in motion, per launch: 7.4 of 8.2 repeated pictures dropped, 20.6 of 165.5 good ones (184 s)
+roll+mu round 2: error training 51.9, validation 53.0 mm; ball in motion, per launch: 7.4 of 8.2 repeated pictures dropped, 20.0 of 165.5 good ones (40 s)
+roll+mu: round 0 is used

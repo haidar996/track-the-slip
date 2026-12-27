@@ -1,0 +1,10 @@
+error 0.5 s ahead (mm)                             n    paper filter  rolling + hop     hop + bank         frozen
+_Warthog_Robotics-vs-UBC_Thunderbots               1          148.9          165.8          147.6          146.2
+ASE_KIKS-vs-RoboCin                                3          169.1          137.2          180.7          137.7
+ION_PHASE_Delft_Mercurians-vs-ITAndroids          11          128.5          128.5          122.6           96.9
+ION_PHASE_The_Bots-vs-TRAPS                        1           98.0           65.2           32.3           31.9
+_The_Bots-vs-Delft_Mercurians                      3          139.0          116.8          110.4           92.9
+all sliding balls                                 19          136.0          126.7          126.4          101.9
+without the match with 11 balls                    8          146.4          124.1          131.6          108.7
+frozen against rolling + hop, without the big match: -15.4 mm, better in 6 of 8 balls and 3 of 4 matches
+frozen against hop + bank, without the big match: -22.9 mm, better in 7 of 8 balls and 4 of 4 matches

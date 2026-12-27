@@ -1,0 +1,13 @@
+[F_no_small ideal] roll      start 0: VAL h0.5   60.7 ->   46.0 mm (h0.2  14.2, h1.0  106.3), training error 46.7, skipped 0, at bound ['beta'], 180 s
+[F_no_small ideal] roll+mu   start 0: VAL h0.5   57.8 ->   43.7 mm (h0.2  13.6, h1.0   99.4), training error 44.7, skipped 0, at bound ['beta'], 146 s
+[F_no_small ideal] slip      start 0: VAL h0.5   41.6 ->   36.6 mm (h0.2  10.3, h1.0   92.8), training error 36.4, skipped 0, at bound [], 344 s
+[F_no_small ideal] slip+mu   start 0: VAL h0.5   38.3 ->   30.2 mm (h0.2   9.4, h1.0   72.8), training error 30.3, skipped 0, at bound [], 357 s
+[F_no_small ideal] roll      start 1: VAL h0.5   70.9 ->   46.0 mm (h0.2  14.1, h1.0  106.3), training error 46.8, skipped 0, at bound ['beta'], 228 s
+[F_no_small ideal] roll+mu   start 1: VAL h0.5   66.7 ->   43.8 mm (h0.2  13.6, h1.0   99.5), training error 44.7, skipped 0, at bound ['beta'], 186 s
+[F_no_small ideal] slip      start 1: VAL h0.5   42.7 ->   36.6 mm (h0.2  10.3, h1.0   92.8), training error 36.4, skipped 0, at bound [], 245 s
+[F_no_small ideal] slip+mu   start 1: VAL h0.5   39.2 ->   30.2 mm (h0.2   9.3, h1.0   73.1), training error 30.3, skipped 0, at bound [], 219 s
+[F_no_small ideal] roll      start 2: VAL h0.5   57.3 ->   45.9 mm (h0.2  14.1, h1.0  106.2), training error 46.7, skipped 0, at bound ['beta'], 132 s
+[F_no_small ideal] roll+mu   start 2: VAL h0.5   55.8 ->   43.7 mm (h0.2  13.6, h1.0   99.4), training error 44.7, skipped 0, at bound ['beta'], 382 s
+[F_no_small ideal] slip      start 2: VAL h0.5   48.8 ->   36.6 mm (h0.2  10.3, h1.0   92.8), training error 36.4, skipped 0, at bound [], 527 s
+[F_no_small ideal] slip+mu   start 2: VAL h0.5   47.2 ->   30.2 mm (h0.2   9.4, h1.0   72.7), training error 30.3, skipped 0, at bound [], 568 s
+stopped after 60.7 min, 0 learning runs left

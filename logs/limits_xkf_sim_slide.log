@@ -1,0 +1,7 @@
+150 launches, 119 with a bounce; first bounce after 0.38 s (median); slides at the first wall: 37, median slip there 1.29 m/s
+C ideal     bank          slides at the first wall   n  37   not frozen   61.3 -> frozen   61.8   +0.55 [-1.90, +3.45]   better in 17, worse in 17
+C ideal     bank          rolls at the first wall    n  82   not frozen   38.5 -> frozen   39.0   +0.52 [+0.14, +1.00]   better in 9, worse in 17
+C all_real  bank          slides at the first wall   n  37   not frozen   75.3 -> frozen   75.1   -0.26 [-2.20, +1.65]   better in 21, worse in 14
+C all_real  bank          rolls at the first wall    n  82   not frozen   50.4 -> frozen   50.9   +0.44 [+0.12, +0.84]   better in 12, worse in 28
+C all_real  hop+bank+lam  slides at the first wall   n  37   not frozen   75.5 -> frozen   76.6   +1.06 [-0.87, +2.99]   better in 16, worse in 20
+C all_real  hop+bank+lam  rolls at the first wall    n  82   not frozen   52.6 -> frozen   53.5   +0.91 [+0.29, +1.79]   better in 21, worse in 36

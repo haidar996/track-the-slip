@@ -1,0 +1,24 @@
+
+hollow ball, camera ideal, 75 launches: rolling filter 67.6; our filter with the constant of a solid ball 62.8, with the true constant 46.9 mm
+   learned from  5 launches (10 random draws): constant 0.72 (0.65-0.94), error on the other launches 47.6 mm (46.1-52.1), against the constant of a solid ball -15.6 mm
+   learned from 10 launches (10 random draws): constant 0.71 (0.66-0.82), error on the other launches 47.2 mm (44.3-50.3), against the constant of a solid ball -16.2 mm
+   learned from 25 launches (10 random draws): constant 0.73 (0.66-0.79), error on the other launches 46.1 mm (41.1-49.7), against the constant of a solid ball -16.0 mm
+
+solid ball, camera ideal, 75 launches: rolling filter 53.7; our filter with the constant of a solid ball 41.8, with the true constant 41.8 mm
+   learned from  5 launches (10 random draws): constant 0.48 (0.38-0.52), error on the other launches 40.4 mm (38.6-43.2), against the constant of a solid ball -1.7 mm
+   learned from 10 launches (10 random draws): constant 0.48 (0.42-0.54), error on the other launches 40.3 mm (37.8-42.4), against the constant of a solid ball -1.8 mm
+   learned from 25 launches (10 random draws): constant 0.49 (0.45-0.53), error on the other launches 38.7 mm (34.9-42.5), against the constant of a solid ball -2.0 mm
+
+hollow ball, camera all_real, 75 launches: rolling filter 93.9; our filter with the constant of a solid ball 86.1, with the true constant 65.0 mm
+   learned from  5 launches (10 random draws): constant 0.69 (0.64-0.81), error on the other launches 65.8 mm (64.0-67.3), against the constant of a solid ball -20.8 mm
+   learned from 10 launches (10 random draws): constant 0.71 (0.63-0.79), error on the other launches 65.4 mm (62.1-69.2), against the constant of a solid ball -21.1 mm
+   learned from 25 launches (10 random draws): constant 0.71 (0.68-0.74), error on the other launches 63.6 mm (53.5-70.4), against the constant of a solid ball -21.3 mm
+
+solid ball, camera all_real, 75 launches: rolling filter 72.8; our filter with the constant of a solid ball 56.0, with the true constant 56.0 mm
+   learned from  5 launches (10 random draws): constant 0.43 (0.40-0.50), error on the other launches 55.5 mm (51.9-56.6), against the constant of a solid ball -0.9 mm
+   learned from 10 launches (10 random draws): constant 0.44 (0.42-0.49), error on the other launches 55.3 mm (52.6-58.2), against the constant of a solid ball -1.2 mm
+   learned from 25 launches (10 random draws): constant 0.44 (0.42-0.49), error on the other launches 53.8 mm (49.1-59.5), against the constant of a solid ball -0.9 mm
+
+real	0m36.294s
+user	0m43.327s
+sys	0m0.533s

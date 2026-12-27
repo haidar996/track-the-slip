@@ -1,0 +1,9 @@
+constant sim start 0: learning error 49.65 mm, 18 numbers, at a limit [], skipped 0 (84 s); c_t 0.927, rho_n 1.253, rho_t 0.111, mu_s 0.238, e_wall 0.713, s_m 0.509, s0 0.696
+constant 2026 start 0: learning error 60.74 mm, 17 numbers, at a limit ['s0', 's_m'], skipped 0 (52 s); c_t 0.689, rho_n 1.388, rho_t -0.136, mu_s 0.124, e_wall 0.582, s0 2.000
+constant 2025 start 0: learning error 71.02 mm, 17 numbers, at a limit ['beta', 's0'], skipped 0 (25 s); c_t 0.888, rho_n 1.887, rho_t 0.009, mu_s 0.313, e_wall 0.701, s_m 0.385, s0 2.000
+constant sim start 1: learning error 49.58 mm, 18 numbers, at a limit [], skipped 0 (80 s); c_t 0.925, rho_n 1.256, rho_t 0.114, mu_s 0.232, e_wall 0.713, s_m 0.497, s0 0.915
+constant 2026 start 1: learning error 61.25 mm, 17 numbers, at a limit ['s0', 's_m'], skipped 0 (51 s); c_t 0.682, rho_n 1.457, rho_t -0.192, mu_s 0.162, e_wall 0.624, s0 2.000
+constant 2025 start 1: learning error 71.01 mm, 17 numbers, at a limit ['beta'], skipped 0 (20 s); c_t 0.888, rho_n 1.881, rho_t 0.003, mu_s 0.310, e_wall 0.699, s_m 0.399, s0 1.989
+constant sim start 2: learning error 49.66 mm, 18 numbers, at a limit [], skipped 0 (82 s); c_t 0.927, rho_n 1.263, rho_t 0.130, mu_s 0.222, e_wall 0.711, s_m 0.567, s0 0.569
+constant 2026 start 2: learning error 59.98 mm, 18 numbers, at a limit ['s0'], skipped 0 (67 s); c_t 0.690, rho_n 1.432, rho_t -0.133, mu_s 0.157, e_wall 0.606, s_m 0.157, s0 2.000
+constant 2025 start 2: learning error 71.12 mm, 17 numbers, at a limit ['beta'], skipped 0 (21 s); c_t 0.884, rho_n 1.896, rho_t -0.008, mu_s 0.320, e_wall 0.701, s_m 0.404, s0 1.726

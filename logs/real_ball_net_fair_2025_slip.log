@@ -1,0 +1,28 @@
+check: the filter below the network is the tested slip filter, mean error 0.5 s ahead 65.3 mm
+   own seed 0: 33 hits, 7 for the epoch; validation 29.8 -> 25.1 mm, epoch 20 of 440
+   pooled seed 0: 365 hits, 7 for the epoch; validation 29.8 -> 22.2 mm, epoch 55 of 74
+   other seed 0: 249 hits, 83 for the epoch; validation 71.4 -> 60.9 mm, epoch 35 of 110
+   tuned seed 0: 33 hits, 7 for the epoch; validation 37.8 -> 24.3 mm, epoch 191 of 440
+   own seed 1: 24 hits, 16 for the epoch; validation 83.0 -> 83.0 mm, epoch 0 of 880
+   pooled seed 1: 356 hits, 16 for the epoch; validation 83.0 -> 65.3 mm, epoch 31 of 74
+   other seed 1: 250 hits, 82 for the epoch; validation 62.6 -> 52.6 mm, epoch 47 of 110
+   tuned seed 1: 24 hits, 16 for the epoch; validation 83.0 -> 66.2 mm, epoch 37 of 880
+   own seed 2: 23 hits, 17 for the epoch; validation 73.8 -> 73.8 mm, epoch 0 of 880
+   pooled seed 2: 355 hits, 17 for the epoch; validation 73.8 -> 70.0 mm, epoch 11 of 74
+   other seed 2: 249 hits, 83 for the epoch; validation 70.8 -> 60.1 mm, epoch 32 of 110
+   tuned seed 2: 23 hits, 17 for the epoch; validation 78.9 -> 73.0 mm, epoch 16 of 880
+
+2025: 281 test hits; rolling [ 33.1  94.  139. ], slip filter [ 25.   65.3 119.7] mm at 0.2 / 0.5 / 1.0 s
+   network, own    [ 25.6  65.8 128.6], seeds at 0.5 s [67.0, 65.3, 65.3]; slip filter minus network at 0.5 s -0.6 [-1.8, +0.6], better in 7 of 20 matches; at 1.0 s -9.0 [-15.6, -3.4]
+   network, pooled [ 23.3  61.7 123.1], seeds at 0.5 s [60.8, 62.0, 62.3]; slip filter minus network at 0.5 s +3.6 [+2.3, +5.1], better in 2 of 20 matches; at 1.0 s -3.4 [-6.2, -0.6]
+   network, tuned  [ 24.1  63.2 123.8], seeds at 0.5 s [63.7, 63.2, 62.8]; slip filter minus network at 0.5 s +2.1 [+0.7, +3.9], better in 5 of 20 matches; at 1.0 s -4.2 [-7.6, -0.8]
+   network, other  [ 30.5  75.7 156. ], seeds at 0.5 s [78.3, 77.9, 70.8]; slip filter minus network at 0.5 s -10.4 [-12.7, -7.9], better in 19 of 20 matches; at 1.0 s -36.4 [-43.3, -29.7]
+mean validation error (mm): {'own': 60.7, 'pooled': 52.5, 'tuned': 54.5}
+network on the slip filter against network on the rolling filter (much data: pooled against tuned)
+   few hits, 0.2 s: 27.5 -> 25.6 mm, -1.9 [-2.8, -1.1], better in 17 of 20 matches
+   few hits, 0.5 s: 83.8 -> 65.8 mm, -18.0 [-26.8, -9.9], better in 18 of 20 matches
+   few hits, 1.0 s: 140.6 -> 128.6 mm, -12.0 [-20.2, -1.7], better in 17 of 20 matches
+   much data, 0.2 s: 24.1 -> 23.3 mm, -0.8 [-1.4, -0.2], better in 12 of 20 matches
+   much data, 0.5 s: 64.2 -> 61.7 mm, -2.5 [-4.2, -0.6], better in 13 of 20 matches
+   much data, 1.0 s: 127.4 -> 123.1 mm, -4.3 [-8.1, -0.1], better in 12 of 20 matches
+207 s

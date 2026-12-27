@@ -1,0 +1,5 @@
+ideal (file 39.62): mu_w as learned: learning 39.62, C 45.90 | mu_w 0.00: learning 39.54, C 45.96 | mu_w 0.02: learning 39.73, C 45.86 | mu_w 0.05: learning 40.17, C 45.90 | mu_w 0.20: learning 44.15, C 48.44
+noise (file 43.54): mu_w as learned: learning 43.54, C 49.23 | mu_w 0.00: learning 43.43, C 49.25 | mu_w 0.02: learning 43.68, C 49.23 | mu_w 0.05: learning 44.21, C 49.36 | mu_w 0.20: learning 48.36, C 51.93
+all_real (file 55.97): mu_w as learned: learning 55.97, C 60.97 | mu_w 0.00: learning 55.85, C 61.03 | mu_w 0.02: learning 56.13, C 60.94 | mu_w 0.05: learning 56.74, C 61.05 | mu_w 0.20: learning 61.76, C 63.99
+all_plane (file 48.52): mu_w as learned: learning 48.52, C 55.45 | mu_w 0.00: learning 48.42, C 55.48 | mu_w 0.02: learning 48.64, C 55.45 | mu_w 0.05: learning 49.18, C 55.61 | mu_w 0.20: learning 53.76, C 58.41
+dropout_silent_noisy (file 73.60): mu_w as learned: learning 73.60, C 79.66 | mu_w 0.00: learning 73.53, C 79.64 | mu_w 0.02: learning 73.71, C 79.68 | mu_w 0.05: learning 74.17, C 78.96 | mu_w 0.20: learning 78.29, C 81.74
