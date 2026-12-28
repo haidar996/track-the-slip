@@ -1,0 +1,22 @@
+FIRST TEST: 500 launches, 49 count
+  slip+mu  lifted rolling 43.5 %, lifted at all 85.7 %, time 4.47 s
+  imm+mu   lifted rolling 36.1 %, lifted at all 82.3 %, time 4.68 s
+  roll+mu  lifted rolling 34.0 %, lifted at all 76.9 %, time 4.92 s
+  knet     lifted rolling 30.6 %, lifted at all 68.0 %, time 5.49 s
+  cv       lifted rolling 4.1 %, lifted at all 26.5 %, time 7.99 s
+  slip against rolling: 43.5 against 34.0 %, +9.5 [-2.7, +21.1] points, better in 20, worse in 12 launches, exact p = 0.079
+SECOND TEST: 3500 launches, 451 count, fingerprints of planner and adapter in all files: 1
+  slip against rolling: 45.3 against 32.9 %, +12.4 [+9.1, +15.8] points, better in 173, worse in 70 launches, exact p = 7.3e-13
+  slip against IMM: 45.3 against 36.7 %, +8.6 [+5.4, +11.7] points, better in 146, worse in 72 launches, exact p = 9.6e-08
+  lifted at all, slip against rolling: 88.7 against 85.1 %, +3.5 [+1.6, +5.5] points, better in 70, worse in 38 launches, exact p = 0.00017
+FIG. 6 (slip+mu minus roll+mu, 0.5 s, every filter learned in the same version)
+  none         ideal +11.4 [+8.9, +14.0]; all_real +14.6 [+11.1, +18.0]
+  only_slip    ideal +7.2 [+4.9, +9.5]; all_real +11.9 [+8.9, +15.0]
+  only_wall    ideal +9.8 [+4.2, +14.2]; all_real +14.6 [+10.8, +18.5]
+  only_small   ideal +11.4 [+8.8, +14.0]; all_real +15.5 [+12.6, +18.6]
+  only_memory  ideal -27.8 [-33.4, -22.0]; all_real -33.2 [-41.6, -24.3]
+  no_memory    ideal +8.8 [+6.4, +11.3]; all_real +12.4 [+9.7, +15.1]
+  no_slip      ideal -14.3 [-18.7, -8.5]; all_real -16.4 [-22.2, -9.4]
+  no_wall      ideal -26.9 [-32.4, -21.6]; all_real -33.4 [-40.3, -26.8]
+  no_small     ideal -15.4 [-18.4, -12.5]; all_real -17.7 [-22.1, -13.5]
+  all          ideal -13.9 [-16.8, -10.9]; all_real -16.4 [-20.1, -12.7]

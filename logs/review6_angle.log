@@ -1,0 +1,13 @@
+518 hits of 37 matches; slip filter minus constant slip, 0.5 s ahead: -0.59 mm
+  0 to 20 degrees  223 hits, 35 matches: +0.1 [-1.0, +1.0], better in 108, p = 0.8948 (Holm 0.8948); median +0.1, without the largest and smallest 10 % +0.4; friction limit reached in 55 %; by event 2026: -0.8 (101 hits, limit 0 %), 2025: +0.8 (122 hits, limit 100 %)
+  20 to 45 degrees 208 hits, 37 matches: +0.8 [-0.6, +2.1], better in 84, p = 0.3128 (Holm 0.6256); median +0.6, without the largest and smallest 10 % +0.7; friction limit reached in 51 %; by event 2026: +0.7 (102 hits, limit 0 %), 2025: +0.8 (106 hits, limit 100 %)
+  45 to 91 degrees  87 hits, 31 matches: -5.5 [-9.2, -1.8], better in 59, p = 0.0081 (Holm 0.0244); median -3.3, without the largest and smallest 10 % -3.5; friction limit reached in 56 %; by event 2026: -5.1 (38 hits, limit 0 %), 2025: -5.9 (49 hits, limit 100 %)
+other borders:
+  above 30: 190 hits -1.7 [-3.5, -0.0] p = 0.1032, median -0.3      below: +0.0 [-1.0, +1.0]
+  above 35: 155 hits -2.5 [-4.6, -0.5] p = 0.0335, median -1.1      below: +0.2 [-0.8, +1.1]
+  above 40: 119 hits -3.3 [-5.3, -1.2] p = 0.0061, median -2.4      below: +0.2 [-0.9, +1.1]
+  above 45:  87 hits -5.5 [-9.2, -1.8] p = 0.0081, median -3.3      below: +0.4 [-0.5, +1.2]
+  above 50:  65 hits -7.8 [-12.2, -3.4] p = 0.0006, median -4.3      below: +0.4 [-0.6, +1.3]
+  above 55:  41 hits -10.6 [-18.5, -3.1] p = 0.0060, median -4.3      below: +0.3 [-0.7, +1.1]
+  above 60:  22 hits -17.8 [-28.5, -5.9] p = 0.0079, median -10.3      below: +0.2 [-0.9, +1.1]
+rank correlation of angle and difference: -0.10; 2026 -0.03, 2025 -0.20

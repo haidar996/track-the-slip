@@ -17,8 +17,9 @@ and predicts how the ball slides afterwards. It needs positions only.
 ## What the results do not show
 
 - **The real balls do not show that a filter needs the memory of the spin.** They all rolled before the wall. There a
-  filter that slides after a bounce with a learned constant slip is as accurate (75.5 mm in 2026, 64.9 mm in 2025). In simulation the memory is needed (52.4 against 60.4 mm on 147 development launches), above all when a ball
-  meets a second wall before it rolls again.
+  filter that slides after a bounce with a learned constant slip is as accurate (75.5 mm in 2026, 64.9 mm in 2025). In simulation the memory helps (52.4 against 60.4 mm on 147 development launches), above all when a ball
+  meets a second wall before it rolls again. A locked test of this point with 500 new launches is under way; its rules were
+  uploaded before the launches could exist: `docs/constant_slip_test_design.md`, `LOCKS.md`.
 - **With several hundred real hits to learn from, a neural network is as good or better** (68.0 mm in 2026, 64.2 mm in
   2025). The smallest errors come from the same network on top of the slip filter (65.3 and 61.7 mm).
 - The filter does not help if balls slide before the first bounce, it is worse than the rolling filter where balls never
@@ -39,6 +40,8 @@ The paper reports these and the other limits.
 | `experiments/limits_2026-12-25/` | extended filter and the test on sliding balls |
 | `experiments/review_2026-12-25/`, `_12-26/`, `_12-27/` | analyses after the tests: filters that forget the spin or use a constant slip, hops, uncertainty, worse camera, other kinds of filters |
 | `experiments/review_paper_2026-12-27/` | checks of the paper: both filters written again from its text alone (`from_the_paper.py`), hits that the selection leaves out, learned inertia, GRU for one camera |
+| `experiments/review_6_2026-12-28/` | review of all results: headline numbers calculated again with other programs, time of the gain, angle of the hit, clock of the camera |
+| `experiments/constant_slip_test/` | locked test in simulation: memory of the spin against a learned constant slip |
 | `experiments/corner_balls/` | rules and program for reading further public matches, to test the spin memory on balls that meet two walls (not run yet) |
 | `experiments/planner_2026-12-25/`, `experiments/catch_2/` | the two catching tests |
 | `docs/` | rules, amendments, checksums and results of the tests; results on the development launches (`step4` to `step6`) |
@@ -65,8 +68,8 @@ python3 example.py      # a ball rolls to a wall and back; the filter forecasts 
 - **The meshes of the robot arm** and the compiled libraries.
 - **The simulated launches.** The programs make them again.
 - **The manuscript.** `paper/check_numbers.py` needs it and therefore does not run from this repository alone.
-  `paper/make_tables.py` and four of the six figures do; the figures `idea` and `matches` also need the motion that was
-  fitted to every hit, which we count as a part of the logs.
+  `paper/make_tables.py` and four of the seven figures do; the figures `idea`, `matches` and `when` also need the motion of
+  single hits, which we count as a part of the logs.
 - **Internal notes.** Some programs and documents name notes of our working repository that are not copied here.
 
 Locked programs are unchanged, so that their checksums still hold. Some of them contain absolute paths of our computer.

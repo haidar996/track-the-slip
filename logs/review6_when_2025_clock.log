@@ -1,0 +1,6 @@
+REAL BALLS 2025: 281 hits, 20 matches; published errors reproduced; mean 0.5 s ahead: rolling 94.0, slip 65.3, constant 64.9 mm
+
+CLOCK: rolling / slip, slip minus rolling
+  line through all pictures              94.2   65.4   -28.8 [-34.2, -23.8], better in 248 of 279 hits; times differ by 0.07 ms (RMS), at most 0.1 ms
+  line through earlier pictures only     94.0   65.2   -28.8 [-34.3, -23.7], better in 248 of 279 hits; times differ by 0.98 ms (RMS), at most 14.8 ms
+  raw times                              94.0   65.8   -28.2 [-33.4, -23.3], better in 245 of 279 hits; times differ by 1.42 ms (RMS), at most 19.0 ms

@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Figures of the paper.  They only read stored results; no filter runs here.
-  idea      Fig. 1: what happens at a wall, and the measured speed of the 242 real balls of the locked test
+  idea      Fig. 1: what happens at a wall, and the measured speed of the real balls of both locked tests (242 and 281 hits)
   tests     Fig. 2: slip filter minus rolling filter and minus IMM, all tests (outputs/step8/final_*.json, outputs/real_ball_test/result.json, outputs/real_ball_2025/result.json)
-  memory    Fig. 4: forget the spin / learned constant slip / keep the spin (experiments/review_2026-12-25/spinmem, logs/real_ball_2025_memory.log, outputs/review_constant_slip)
   matches   Fig. 3: real balls, match by match: lead against the speed lost while sliding (outputs/real_ball_test, outputs/real_ball_2025)
-  hops      Fig. 5: real balls, measured hop against the hop that the speeds on the floor demand (outputs/review_hop_spin)
-  factors   Fig. 6: one physical effect at a time (outputs/step3_factors), as in experiments/step_16a_figures.py
+  when      Fig. 4: real balls: one hit with one forecast, and the error against the time at which the forecast is made (outputs/review_6, written by experiments/review_6_2026-12-28/{example,when}.py)
+  memory    Fig. 5: forget the spin / learned constant slip / keep the spin (experiments/review_2026-12-25/spinmem, logs/real_ball_2025_memory.log, outputs/review_constant_slip)
+  hops      Fig. 6: real balls, measured hop against the hop that the speeds on the floor demand (outputs/review_hop_spin)
+  factors   Fig. 7: one physical effect at a time (outputs/step3_factors)
 Run from ball_estimation/:  python3 -W ignore -B paper/make_figures.py [idea,tests,...]      ->  paper/figures/<name>.pdf and .png"""
 import glob, json, re, sys
 from pathlib import Path
@@ -16,6 +17,7 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Circle, FancyArrowPatch, Rectangle, Arc
 INK, INK2, GRID, AXIS, REST = "#191919", "#666666", "#e7e7e7", "#c2c2c2", "#b4b4b4"
 SLIP, ROLL, THIRD, FOURTH, FIFTH = "#257de0", "#f47230", "#00b894", "#b0368a", "#8a6d00"          # slip filter, rolling filter, IMM, forgets the spin, constant slip: one colour per method (checked for colour blindness in the sets that share a figure)
+SPIN, SLIDE = "#6a4ce2", "#ec4647"; EVENT = {2026: REST, 2025: "#4a4a4a"}          # arrows of Fig. 1 (no colour of a method); events are no methods: grey
 plt.rcParams.update({"font.family": ["Liberation Sans", "DejaVu Sans"], "font.size": 8, "axes.edgecolor": AXIS, "axes.linewidth": 0.6, "axes.labelcolor": INK2, "axes.titlesize": 8.5, "axes.titleweight": "bold", "axes.titlecolor": INK, "axes.titlelocation": "left",
                      "xtick.color": INK2, "ytick.color": INK2, "xtick.major.size": 0, "ytick.major.size": 0, "axes.grid": True, "grid.color": GRID, "grid.linewidth": 0.6, "axes.axisbelow": True, "axes.spines.top": False, "axes.spines.right": False, "text.color": INK,
                      "legend.frameon": False, "legend.fontsize": 8, "legend.labelcolor": INK2, "lines.linewidth": 1.5, "lines.solid_capstyle": "round", "pdf.fonttype": 42, "savefig.dpi": 200})
@@ -41,13 +43,14 @@ def final(test, cond):
 
 
 # ---------------------------------------------------------------- Fig. 1
-def scene(ax, x0, title, text, share, v, spin, slip, wall):
-    """One ball: v = velocity arrow (length, + = to the wall), spin = +1 clockwise / -1, slip = velocity of the lowest point."""
+def scene(ax, x0, title, text, v, spin, slip, wall, labels=()):
+    """One ball: v = velocity arrow (length, + = to the wall), spin = +1 clockwise / -1, slip = velocity of the lowest point; labels = (x, y, text, alignment) relative to the ball."""
     ax.plot([x0 - 1.75, x0 + 1.9], [0, 0], color=AXIS, lw=1.2, solid_capstyle="butt"); ax.add_patch(Rectangle((x0 + 1.9, 0), 0.22, 2.9, color=INK2, lw=0)) if wall else None; ax.add_patch(Circle((x0, 1), 1, fc="#f3f3f3", ec=INK2, lw=0.9))
     arrow = lambda p, q, c, lw=1.6, rad=0.0: ax.add_patch(FancyArrowPatch(p, q, arrowstyle="-|>", mutation_scale=9, color=c, lw=lw, shrinkA=0, shrinkB=0, connectionstyle=f"arc3,rad={rad}", zorder=6))
-    arrow((x0, 1), (x0 + v, 1), INK); a = np.radians((150, 30) if spin > 0 else (30, 150)); arrow(tuple(np.array([x0, 1]) + 0.72 * np.array([np.cos(a[0]), np.sin(a[0])])), tuple(np.array([x0, 1]) + 0.72 * np.array([np.cos(a[1]), np.sin(a[1])])), SLIP, 1.6, -0.45 if spin > 0 else 0.45)
-    if slip: arrow((x0, 0.05), (x0 + slip, 0.05), ROLL, 2.0)
-    ax.text(x0 - 1.75, 3.62, title, fontweight="bold", va="top"); ax.text(x0 - 1.75, -0.42, text, va="top", color=INK2, linespacing=1.25); ax.text(x0, 2.18, share, ha="center", va="bottom")
+    arrow((x0, 1), (x0 + v, 1), INK); a = np.radians((150, 30) if spin > 0 else (30, 150)); arrow(tuple(np.array([x0, 1]) + 0.72 * np.array([np.cos(a[0]), np.sin(a[0])])), tuple(np.array([x0, 1]) + 0.72 * np.array([np.cos(a[1]), np.sin(a[1])])), SPIN, 1.6, -0.45 if spin > 0 else 0.45)
+    if slip: arrow((x0, 0.05), (x0 + slip, 0.05), SLIDE, 2.0)
+    ax.text(x0 - 1.75, 3.75, title, fontweight="bold", va="top"); ax.text(x0 - 1.75, -0.38, text, va="top", color=INK2, linespacing=1.25)
+    for x, y, t, ha in labels: ax.text(x0 + x, y, t, ha=ha, va="center", color=INK2, fontsize=7, zorder=7)
 
 
 def hits(folder="outputs/real_ball_test", keep=None):
@@ -64,21 +67,25 @@ def hits(folder="outputs/real_ball_test", keep=None):
 
 
 def idea():
-    H = hits(); assert len(H) == 242, len(H); t = np.r_[np.arange(-0.20, -0.03, 0.02), np.arange(0.04, 0.47, 0.02)]; V = np.full((len(H), len(t)), np.nan)
-    for i, (p, m) in enumerate(H):
-        for j, x in enumerate(t):
-            s = (np.abs(p[:, 0] - x) <= 0.028) & ((p[:, 0] > 0.002) if x > 0 else (p[:, 0] < -0.002))
-            if s.sum() >= 3: V[i, j] = np.polyfit(p[s, 0], p[s, 1], 1)[0] / m["vn"]
-    q = np.nanpercentile(V, [25, 50, 75], axis=0); out, roll = np.median([m["out"] for _, m in H]), np.median([m["roll"] for _, m in H]); lost = np.median([1 - m["roll"] / m["out"] for _, m in H])
-    print(f"  242 real hits: speed after the wall {out:.3f}, rolling again {roll:.3f} of the speed before (medians of the fits); lost in between {lost:.3f}; without a law: first 0.1 s {np.median([m['early'] for _, m in H]):.3f}, 0.35 to 0.5 s {np.nanmedian([m['late'] for _, m in H]):.3f}; sliding time {np.median([m['slide'] for _, m in H]):.2f} s; speed to the wall {np.percentile([m['vn'] for _, m in H], [0, 50, 100]) / 1000}")
-    fig = plt.figure(figsize=(6.85, 2.3)); a = fig.add_axes((0.0, 0.0, 0.645, 1.0)); b = fig.add_axes((0.762, 0.175, 0.228, 0.70)); a.set(xlim=(-1.95, 14.35), ylim=(-2.35, 3.9)); a.axis("off"); a.set_aspect("equal", anchor="W")
-    scene(a, 0.0, "1  Rolls to the wall", "Spin matches velocity:\nthe lowest point is at rest.", "", 1.75, 1, 0, True)
-    scene(a, 5.75, "2  Slides away from it", "The velocity is reversed,\nthe spin is not. The lowest\npoint slides.", "", -0.95, 1, -1.7, True)
-    scene(a, 11.5, "3  Rolls again", "Friction has reversed the\nspin. The ball is slower.", "", -0.62, -1, 0, False)
-    neg, pos = t < 0, t > 0
-    for s in (neg, pos): b.fill_between(t[s], q[0][s], q[2][s], color=INK, alpha=0.13, lw=0); b.plot(t[s], q[1][s], color=INK, lw=1.8)
-    b.axhline(0, color=INK2, lw=0.6); b.axvline(0, color=INK2, lw=0.6); b.set(xlabel="Time after the hit (s)", ylabel="Share of the speed before the hit", ylim=(-1.25, 0.85), xlim=(-0.21, 0.47)); b.yaxis.labelpad = 3; b.set_title("Speed away from the wall", loc="left"); b.set_yticks([-1, -0.5, 0, 0.5], ["−100 %", "−50 %", "0", "50 %"])
-    b.text(-0.012, -0.86, "1", ha="right", fontweight="bold"); b.text(0.075, 0.62, "2", fontweight="bold"); b.text(0.42, 0.42, "3", fontweight="bold"); save(fig, "fig_idea")
+    t = np.r_[np.arange(-0.20, -0.03, 0.02), np.arange(0.04, 0.47, 0.02)]; V = []
+    for year, H in ((2026, hits()), (2025, hits("outputs/real_ball_2025", json.loads((root / "outputs/real_ball_2025/result.json").read_text())["test_matches"]))):
+        assert len(H) == {2026: 242, 2025: 281}[year], len(H); v = np.full((len(H), len(t)), np.nan); med = lambda f: np.median([f(m) for _, m in H])
+        for i, (p, m) in enumerate(H):
+            for j, x in enumerate(t):
+                s = (np.abs(p[:, 0] - x) <= 0.028) & ((p[:, 0] > 0.002) if x > 0 else (p[:, 0] < -0.002))
+                if s.sum() >= 3: v[i, j] = 100 * np.polyfit(p[s, 0], p[s, 1], 1)[0] / m["vn"] * np.sign(x)          # speed towards the wall before the hit, away from it afterwards
+        V.append(v); print(f"  {len(H)} real hits of {year}: speed after the wall {med(lambda m: m['out']):.3f}, rolling again {med(lambda m: m['roll']):.3f} of the speed before (medians of the fits); lost in between {med(lambda m: 1 - m['roll'] / m['out']):.3f}; without a law: first 0.1 s {med(lambda m: m['early']):.3f}, 0.35 to 0.5 s {np.nanmedian([m['late'] for _, m in H]):.3f}; sliding time {med(lambda m: m['slide']):.2f} s; speed to the wall {np.percentile([m['vn'] for _, m in H], [0, 50, 100]) / 1000}")
+    q = np.nanpercentile(np.concatenate(V), [25, 50, 75], axis=0); print("  both events, median (%) at 0.04, 0.06, 0.46 s:", q[1][[9, 10, -1]].round(1))
+    fig = plt.figure(figsize=(6.85, 2.3)); a = fig.add_axes((0.0, 0.0, 0.645, 1.0)); b = fig.add_axes((0.735, 0.175, 0.255, 0.70)); a.set(xlim=(-1.85, 14.2), ylim=(-2.2, 3.9)); a.axis("off"); a.set_aspect("equal", anchor="W")
+    scene(a, 0.0, "1  Rolls to the wall", "The spin fits the velocity:\nthe lowest point is at rest.", 1.75, 1, 0, True, ((0.0, 2.24, "spin", "center"), (0.10, 0.70, "velocity", "center")))
+    scene(a, 5.6, "2  Slides away from it", "The velocity is reversed,\nthe spin is not. The lowest\npoint slides over the floor.", -0.95, 1, -1.7, True, ((-1.95, 0.37, "sliding", "left"),))
+    scene(a, 11.2, "3  Rolls again", "Friction has reversed the\nspin. The ball is slower.", -0.62, -1, 0, False)
+    for s in (t < 0, t > 0): b.fill_between(t[s], q[0][s], q[2][s], color=INK, alpha=0.13, lw=0); b.plot(t[s], q[1][s], color=INK, lw=1.8, zorder=4)
+    top, end = q[1][9], q[1][-1]; b.plot([0.04, 0.42], [top] * 2, color=INK2, lw=0.7, ls=(0, (3, 2)), zorder=3)
+    for x, u, v in ((0.02, 100, top), (0.42, top, end)): b.add_patch(FancyArrowPatch((x, u), (x, v), arrowstyle="-|>", mutation_scale=7, color=INK2, lw=1.0, shrinkA=0, shrinkB=0, zorder=5))
+    for x, y, w, ha in ((0.045, 90, "first loss:\nthe bounce", "left"), (0.455, 67, "second loss:\nthe slide", "right")): b.text(x, y, w, fontsize=7, linespacing=1.15, color=INK2, va="center", ha=ha)
+    for x, y, w in ((-0.12, 113, "1"), (0.085, 38, "2"), (0.42, 19, "3")): b.text(x, y, w, ha="center", va="center", fontweight="bold")
+    b.axvline(0, color=INK2, lw=0.6); b.set(xlabel="Time after the hit (s)", ylabel="Share of the speed before the hit", ylim=(0, 125), xlim=(-0.21, 0.47)); b.yaxis.labelpad = 3; b.set_title("Speed to and from the wall", loc="left"); b.set_xticks((-0.2, 0, 0.2, 0.4), ("−0.2", "0", "0.2", "0.4")); b.set_yticks((0, 25, 50, 75, 100), [f"{v} %" if v else "0" for v in (0, 25, 50, 75, 100)]); save(fig, "fig_idea")
 
 
 # ---------------------------------------------------------------- Fig. 2
@@ -101,16 +108,17 @@ def tests():
     for (name, a, b, err, better, tag), v in zip(rows, y):
         for (z, c, o, mark) in ((a, ROLL, 0.2, "o"), (b, THIRD, -0.2, "D")):
             if z: ax.plot(z[1:], [v + o] * 2, color=c, lw=1.5, solid_capstyle="butt", zorder=4); dot(ax, z[0], v + o, c, 5 if mark == "o" else 4.3, mark, mew=0.5)
-        put = lambda x, s, **q: ax.text(x, v, s, transform=ax.get_yaxis_transform(), va="center", **q); put(-0.075, name, ha="right"); put(-0.022, tag, ha="right", fontweight="bold"); put(1.03, err); put(1.375, better)
+        main = dict(fontweight="bold") if tag == "P" else {}; put = lambda x, s, **q: ax.text(x, v, s, transform=ax.get_yaxis_transform(), va="center", **q); put(-0.075, name, ha="right", **main); put(-0.022, tag, ha="right", fontweight="bold"); put(1.03, err, **main); put(1.375, better, **main)
+        if tag == "P": ax.add_patch(Rectangle((-0.75, v - 0.47), 2.40, 0.94, transform=ax.get_yaxis_transform(), color="#f0f0f0", lw=0, zorder=0, clip_on=False))          # the primary tests stand out
     ax.axvline(0, color=INK2, lw=0.8); ax.set_yticks([]); ax.set_ylim(y[-1] - 0.7, -0.4); ax.set_xlim(-36, 23); ax.spines["left"].set_visible(False); ax.set_xticks(range(-30, 21, 10), [f"{x:+d}".translate(MINUS) if x else "0" for x in range(-30, 21, 10)]); ax.set_xlabel("Difference of the error (mm)\n← slip filter better              slip filter worse →")
     head = dict(transform=ax.get_yaxis_transform(), va="center", fontweight="bold", clip_on=False); ax.text(-0.75, 0.0, "Simulation, 0.5 s ahead", **head); ax.text(-0.75, y[k] + 1.0, "Real balls 2026, 242 wall hits", **head); ax.text(-0.75, y[k2] + 1.0, "Real balls 2025, 281 wall hits", **head); ax.text(1.03, 0.0, "Error (mm)", **head); ax.text(1.375, 0.0, "Better in", **head)
     ax.plot([], [], "o-", color=ROLL, ms=5, label="against the rolling filter"); ax.plot([], [], "D-", color=THIRD, ms=4, label="against the IMM"); ax.legend(loc="lower center", bbox_to_anchor=(0.5, 0.985), ncol=2, handlelength=1.6, columnspacing=1.4); save(fig, "fig_tests")
 
 
-# ---------------------------------------------------------------- Fig. 3
+# ---------------------------------------------------------------- Fig. 5
 def memory():
     S = root / "experiments/review_2026-12-25/spinmem"; N = root / "outputs/review_constant_slip"; z = np.load(S / "cams.npz"); k = np.load(N / "cams.npz"); q = np.load(N / "result.npz"); r = np.load(root / "outputs/real_ball_test/result.npz")
-    W = (("roll+mu", ROLL, "Rolls after a bounce", "o"), ("forget", FOURTH, "Slides, forgets the spin", "o"), ("constant", FIFTH, "Slides, learned constant slip", "D"), ("keep", SLIP, "Slides, keeps the spin (ours)", "o")); mean = lambda e: float(np.nanmean(e[:, 1]))
+    W = (("keep", SLIP, "Slides, keeps the spin (ours)", "o"), ("constant", FIFTH, "Slides, learned constant slip", "D"), ("forget", FOURTH, "Slides, forgets the spin", "o"), ("roll+mu", ROLL, "Rolls after a bounce", "o")); mean = lambda e: float(np.nanmean(e[:, 1]))
     rows = [(n, {m: mean(k[f"{c}|C"] if m == "constant" else z[f"{c}|C|{m}"]) for m, *_ in W}) for c, n in CAMS] + [("Real balls 2026", {"roll+mu": mean(r["E|roll+mu"]), "forget": mean(np.load(S / "real_forget.npy")), "constant": mean(q["2026|constant"]), "keep": mean(r["E|slip+mu"])})]
     G = [l.split("[")[1].strip(" ]\n").split() for n in ("rolling", "forgets", "ours, tested") for l in (root / "logs/real_ball_2025_memory.log").read_text().splitlines() if l.startswith(f"   {n:14s} [")]; assert len(G) == 3; rows.append(("Real balls 2025", {**{m: float(v[1]) for m, v in zip(("roll+mu", "forget", "keep"), G)}, "constant": mean(q["2025|constant"])}))
     fig, ax = plt.subplots(1, 2, figsize=(6.85, 2.9), gridspec_kw=dict(width_ratios=(1.75, 1))); fig.subplots_adjust(left=0.145, right=0.97, top=0.825, bottom=0.15, wspace=0.40); y = [-i for i in range(5)] + [-5.5, -6.5]
@@ -125,19 +133,19 @@ def memory():
     ax[1].set_title("Learned share of the spin", pad=5); ax[1].set_xlabel("Share that stays after a bounce"); [a.set_ylim(-7.05, 0.6) for a in ax]; print("  learned share, simulator:", np.round(np.ravel(sim), 3), "real:", np.round(re, 3), np.round(re5, 3)); save(fig, "fig_memory")
 
 
-# ---------------------------------------------------------------- Fig. 5
+# ---------------------------------------------------------------- Fig. 6
 def hops():
     """Real balls: the hop that was seen against the hop that follows from the speeds along the floor, 2/5 (1 - spin that is left / v).  Small dots: hits; large dots: medians of the matches with 4 hits or more."""
     z = np.load(root / "outputs/review_hop_spin/result.npz", allow_pickle=True); fig, ax = plt.subplots(figsize=(3.3, 2.95)); fig.subplots_adjust(left=0.15, right=0.975, top=0.91, bottom=0.145); hi = 48
     ax.plot([0, hi], [0, hi], color=INK2, lw=0.8, zorder=2); ax.axhline(200 / 7, color=AXIS, lw=0.8, ls=(0, (3, 2)), zorder=2)
-    for year, c in ((2026, REST), (2025, "#4a4a4a")):
+    for year, c in EVENT.items():
         h, r, m = 100 * z[f"{year}|hop"], 100 * z[f"{year}|right"], z[f"{year}|match"]; inside = (h >= 0) & (h <= hi) & (r >= 0) & (r <= hi); M = [k for k in np.unique(m) if (m == k).sum() >= 4]; a, b = (np.array([np.median(q[m == k]) for k in M]) for q in (r, h))
         ax.scatter(r[inside], h[inside], s=5, color=c, linewidths=0, alpha=0.45, zorder=3); ax.scatter(a, b, s=42, color=c, edgecolors="white", linewidths=0.9, zorder=5 if year == 2025 else 4); ax.plot([], [], "o", color=c, ms=5, label=f"{year} ({len(h)} hits)"); print(f"   {year}: {len(h)} hits, {(~inside).sum()} outside the picture, {len(M)} match medians")
     ax.set_xlim(0, hi); ax.set_ylim(0, hi); t = range(0, 41, 10); ax.set_xticks(t, [f"{v} %" for v in t]); ax.set_yticks(t, [f"{v} %" for v in t]); ax.set_xlabel("Hop expected from the speeds on the floor"); ax.set_ylabel("Hop seen by the camera"); ax.text(0.7, 200 / 7 + 0.7, "limit of a\nrigid ball", color=INK2, fontsize=7, linespacing=1.05)
     ax.legend(loc="lower center", bbox_to_anchor=(0.47, 0.985), ncol=2, handletextpad=0.2, columnspacing=1.2, borderaxespad=0.1); save(fig, "fig_hops")
 
 
-# ---------------------------------------------------------------- Fig. 4
+# ---------------------------------------------------------------- Fig. 3
 def matches():
     """Every match is one dot.  Across: the speed that the ball loses while it slides after the bounce (median of the hits; law fitted to the pictures by the reading program, no filter).  Up: slip filter minus rolling filter."""
     a, b = np.load(root / "outputs/real_ball_test/result.npz"), np.load(root / "outputs/real_ball_2025/result.npz", allow_pickle=True); u = b["kind"] == 0; T = json.loads((root / "outputs/real_ball_2025/result.json").read_text())["test_matches"]
@@ -150,21 +158,45 @@ def matches():
     ax.legend(loc="lower center", bbox_to_anchor=(0.47, 0.985), ncol=2, handletextpad=0.2, columnspacing=1.2, borderaxespad=0.1); save(fig, "fig_matches"); return out
 
 
-# ---------------------------------------------------------------- Fig. 5
-FACTORS = [("Nothing: rolls from the start, no wall friction", "none"), ("Only: thrown with slip", "only_slip"), ("Only: friction at the walls", "only_wall"), ("Only: small effects", "only_small"), ("Only: spin survives a bounce", "only_memory"),
-           ("All, but the spin is lost in a bounce", "no_memory"), ("All, but not thrown with slip", "no_slip"), ("All, but no friction at the walls", "no_wall"), ("All, but no small effects", "no_small"), ("All (simulator B)", "all")]
+# ---------------------------------------------------------------- Fig. 4
+def when():
+    """Left: one real hit (chosen by a rule fixed before looking: the median gain) and one forecast of both filters.  Middle and right: mean error 0.5 s ahead against the time at which the forecast is made, windows of 0.1 s."""
+    z = np.load(root / "outputs/review_6/example.npz"); fig, ax = plt.subplots(1, 3, figsize=(6.85, 2.5), gridspec_kw=dict(width_ratios=(1.0, 1.12, 1.12))); fig.subplots_adjust(left=0.062, right=0.995, top=0.80, bottom=0.165, wspace=0.30); a = ax[0]; box = ax[2].get_position(); ax[2].set_position([box.x0 - 0.035, box.y0, box.width + 0.035, box.height]); box = ax[1].get_position(); ax[1].set_position([box.x0, box.y0, box.width + 0.0175, box.height])
+    t, y, s0, h = z["t"], z["away"], float(z["start"]), z["ahead"]; k = t <= s0 + 0.5 + 0.004; a.plot(t[k], y[k], "o", ms=2.3, mfc=INK, mec="none", zorder=3)
+    for n, c, e in (("rolling", ROLL, z["error"][0]), ("slip", SLIP, z["error"][1])): a.plot(s0 + h, z[n][:, 0], color=c, lw=1.8, zorder=4); dot(a, s0 + h[-1], z[n][-1, 0], c, 6); a.text(s0 + h[-1] + 0.035, z[n][-1, 0], f"{e:.0f} mm", va="center", color=INK2, fontsize=7)
+    a.plot(t[k][-1], y[k][-1], "o", ms=6, mfc="white", mec=INK, mew=1.2, zorder=5); a.axvline(s0, color=INK2, lw=0.7, ls=(0, (3, 2)), zorder=2); a.text(s0 + 0.02, 0.715, "forecast\nmade here", fontsize=7, color=INK2, va="top", linespacing=1.15)
+    a.set(xlim=(-0.47, 0.96), ylim=(-0.02, 0.73), xlabel="Time after the hit (s)", ylabel="Distance from the wall (m)"); a.set_xticks((-0.4, 0, 0.4, 0.8), ("−0.4", "0", "0.4", "0.8")); a.set_yticks((0, 0.2, 0.4, 0.6)); a.set_title("One hit (median gain)", pad=5); a.yaxis.labelpad = 3
+    for a, year in zip(ax[1:], (2026, 2025)):
+        w = np.load(root / f"outputs/review_6/when_{year}.npz")["when"]; x = w[:, 0]; a.axvspan(-0.5, 0, color="#f3f3f3", lw=0, zorder=0)
+        for j, c, mark, ms, lw in ((2, ROLL, "o", 5, 1.6), (3, FIFTH, "D", 4.2, 1.0), (4, SLIP, "o", 5, 1.6)):
+            a.plot(x, w[:, j], color=c, lw=lw, zorder=3 + (j == 4))
+            for r in w: clear = r[6] > 0 or r[7] < 0; dot(a, r[0], r[j], c, ms, mark, **(dict(mew=0.7) if j != 4 or clear else dict(mfc="white", mec=c, mew=1.1)))          # open circle: the 95 % interval of slip minus rolling includes zero
+        a.set(xlim=(-0.93, 0.53), ylim=(0, 190), xlabel="Time of the forecast after the hit (s)"); a.set_xticks((-0.8, -0.4, 0, 0.4), ("−0.8", "−0.4", "0", "0.4")); a.set_yticks(range(0, 151, 50)); a.set_title(f"RoboCup {year}", pad=5)
+        for u, q in ((-0.715, "hit after\nthe target"), (-0.25, "hit in\nbetween"), (0.265, "hit is\npast")): a.text(u, 187, q, ha="center", va="top", fontsize=7, color=INK2, linespacing=1.1)
+        print(f"  {year}: largest gain {w[np.argmin(w[:, 5]), 5]:+.1f} mm for forecasts made {w[np.argmin(w[:, 5]), 0]:.2f} s after the hit; interval of the difference includes zero in the windows", [round(float(r[0]), 2) for r in w if r[6] <= 0 <= r[7]])
+    ax[1].set_ylabel("Mean error 0.5 s ahead (mm)"); ax[1].yaxis.labelpad = 3; ax[2].set_yticks(range(0, 151, 50), [""] * 4)
+    L = [plt.Line2D([], [], ls="", marker="o", ms=3, mfc=INK, mec="none", label="measured ball"), *(plt.Line2D([], [], color=c, marker=m, ms=ms, mec="white", mew=0.7, lw=1.6, label=l) for c, m, ms, l in ((ROLL, "o", 5.5, "rolling filter"), (FIFTH, "D", 4.5, "constant slip"), (SLIP, "o", 5.5, "slip filter (ours)")))]
+    fig.legend(handles=L, loc="upper left", bbox_to_anchor=(0.05, 1.02), ncol=4, handlelength=1.8, handletextpad=0.5, columnspacing=1.6); save(fig, "fig_when")
+
+
+# ---------------------------------------------------------------- Fig. 7
+FACTORS = [("The ball keeps its spin in a bounce", None), ("no other effect", "only_memory"), ("all effects (simulator B)", "all"), ("all, but not thrown with slip", "no_slip"), ("all, but no friction at the walls", "no_wall"), ("all, but no small effects", "no_small"),
+           ("The bounce resets the spin", None), ("no other effect", "none"), ("all other effects", "no_memory"), ("only thrown with slip", "only_slip"), ("only friction at the walls", "only_wall"), ("only small effects", "only_small")]
 
 
 def factors():
     def best(s, c, f): R = [json.loads(p.read_text()) for p in sorted((root / "outputs/step3_factors" / f"F_{s}_{c}").glob(f"{f}_s*.json"))]; assert len(R) >= 3; return np.array(min(R, key=lambda r: r["train_error"])["test_mm"])[:, 1]
-    fig, ax = plt.subplots(1, 2, figsize=(6.85, 2.75), sharex=True, sharey=True); fig.subplots_adjust(left=0.335, right=0.985, top=0.83, bottom=0.185, wspace=0.08); y = np.arange(len(FACTORS))[::-1]
+    fig, ax = plt.subplots(1, 2, figsize=(6.85, 2.75), sharex=True, sharey=True); fig.subplots_adjust(left=0.285, right=0.985, top=0.915, bottom=0.155, wspace=0.08); y, v = [], 0.0
+    for n, s in FACTORS: v -= 1.0 + 0.45 * (s is None and v < 0); y.append(v)
     for a, c, title in zip(ax, ("ideal", "all_real"), ("Ideal camera", "Realistic camera")):
-        for k, (n, s) in enumerate(FACTORS):
-            m, lo, hi = boot(best(s, c, "slip+mu") - best(s, c, "roll+mu"), 20261223); keeps = s in ("only_memory", "no_slip", "no_wall", "no_small", "all"); a.plot([lo, hi], [y[k]] * 2, color=SLIP if keeps else REST, lw=1.5, solid_capstyle="butt"); dot(a, m, y[k], SLIP if keeps else REST, 5.5)
-        a.axvline(0, color=INK2, lw=0.8); a.set_yticks(y, [n for n, _ in FACTORS]); a.tick_params(axis="y", labelcolor=INK); a.grid(axis="y", visible=False); a.spines["left"].set_visible(False); a.set_title(title, pad=4); a.set_xticks(range(-40, 21, 10), [f"{x:+d}".translate(MINUS) if x else "0" for x in range(-40, 21, 10)])
-    ax[0].plot([], [], "o-", color=SLIP, ms=5, label="the ball keeps its spin in a bounce"); ax[0].plot([], [], "o-", color=REST, ms=5, label="the bounce resets the spin"); fig.legend(*ax[0].get_legend_handles_labels(), loc="upper right", bbox_to_anchor=(0.995, 1.02), ncol=2, handlelength=1.6)
-    fig.text(0.66, 0.045, "Error, slip filter minus rolling filter (mm)      ← slip filter better", ha="center", color=INK2); save(fig, "fig_factors")
+        keeps = False
+        for (n, s), u in zip(FACTORS, y):
+            if s is None: keeps = not keeps; continue
+            m, lo, hi = boot(best(s, c, "slip+mu") - best(s, c, "roll+mu"), 20261223); assert (hi < 0) if keeps else (lo > 0), (s, c); a.plot([lo, hi], [u] * 2, color=SLIP if keeps else INK2, lw=1.5, solid_capstyle="butt"); dot(a, m, u, SLIP if keeps else INK2, 5.5)
+        a.axvline(0, color=INK2, lw=0.8); a.set_yticks([u for (n, s), u in zip(FACTORS, y) if s], [n for n, s in FACTORS if s]); a.tick_params(axis="y", labelcolor=INK); a.grid(axis="y", visible=False); a.spines["left"].set_visible(False); a.set_title(title, pad=4); a.set_xticks(range(-40, 21, 10), [f"{x:+d}".translate(MINUS) if x else "0" for x in range(-40, 21, 10)]); a.set_ylim(y[-1] - 0.6, -0.45)
+    [ax[0].text(-0.83, u, n, transform=ax[0].get_yaxis_transform(), va="center", fontweight="bold") for (n, s), u in zip(FACTORS, y) if s is None]
+    fig.text(0.635, 0.02, "Error, slip filter minus rolling filter (mm)      ← slip filter better", ha="center", color=INK2); save(fig, "fig_factors")
 
 
 if __name__ == "__main__":
-    for f in (sys.argv[1].split(",") if len(sys.argv) > 1 else ("idea", "tests", "memory", "matches", "hops", "factors")): dict(idea=idea, tests=tests, memory=memory, matches=matches, hops=hops, factors=factors)[f]()
+    for f in (sys.argv[1].split(",") if len(sys.argv) > 1 else ("idea", "tests", "matches", "when", "memory", "hops", "factors")): dict(idea=idea, tests=tests, matches=matches, when=when, memory=memory, hops=hops, factors=factors)[f]()

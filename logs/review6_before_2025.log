@@ -1,0 +1,12 @@
+REAL BALLS 2025: 281 hits, 20 matches; published errors reproduced; mean 0.5 s ahead: rolling 94.0, slip 65.3, constant 64.9 mm
+
+2025: mean error 0.5 s ahead (mm)       hit comes later      over the hit     after the hit       all
+  R                                               63.8              70.2             115.3      94.0
+  R+f                                             52.3              69.3             118.0      94.4
+  R+f+n                                           56.7              69.9             121.2      97.2
+  S                                               44.6              58.5              67.6      65.3
+  S-s                                             51.2              59.1              66.5      66.1
+  S-s-w                                           56.0              60.3              66.8      68.0
+  lead before the hit 19.2 mm; friction 11.5; friction and noise 7.1; the start (S-s minus S) 6.5; start and wandering spin (S-s-w minus S) 11.3; check R+f+n minus S-s-w +0.8
+  S-s minus S before the hit: +6.5 [+2.5, +9.7] mm
+  S-s-w minus S before the hit: +11.3 [+6.2, +15.5] mm

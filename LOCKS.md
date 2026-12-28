@@ -19,6 +19,18 @@ Checksum lists: `docs/protocol_v2_files.txt` (final test in simulation), `docs/r
 `docs/real_ball_2025_files.txt` (RoboCup 2025), `docs/catch_mppi_lock.json` and `docs/catch_test_2_files.json` (catching).
 Some files in these lists are not in this repository: see "What is not here" in `README.md`.
 
+## A test whose rules were public before its data could exist
+
+For the locked test of the spin memory against a learned constant slip (`docs/constant_slip_test_design.md`) nobody has to
+trust our dates. Its rules, its program and its checksums were uploaded to this repository before 2026-12-28 21:35:00 UTC.
+All its launches follow from one public random number, round 6768756 of drand (League of Entropy), which was published at
+that time: <https://api.drand.sh/public/6768756>. So nobody could know the launches when the rules were fixed. The time of the
+upload is recorded by GitHub (public event of the push, also in the archive <https://www.gharchive.org>).
+
+| Commit of our working repository | Date | Message |
+|---|---|---|
+| `de2db4b932b5e0fa3bb70b594bfc61683e9b17b0` | 2026-12-29 00:18:46 +0300 | LOCK: test of the spin memory against a learned constant slip in simulation; rules, program and checksums; the launches follow from a public random number that is published after the upload of the rules |
+
 ## Analyses after the tests
 
 These analyses are not tests. Their data were known, because the tests had been evaluated before. Their rules or programs
