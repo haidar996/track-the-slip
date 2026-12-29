@@ -1,0 +1,15 @@
+LEARNING HITS 2026: 90 hits, 8 matches, 445 forecasts at least 5 pictures after the hit; all methods inside their learning data
+  filters, forecasts after the hit: rolling 71.1, slip 51.6, constant 51.7 mm;  all forecasts: rolling 70.4, slip 61.4, constant 60.0 mm
+  path fit, fixed    56.9 mm   sliding 1.47, rolling 0.23 m/s2, loss of slip 0.22, share 0.62   our filter minus path fit -5.2 [-18.9, +11.9], better in 33 of 88;  with the rolling filter before: 66.2 mm, ours minus this -4.8 [-11.5, +3.6]
+  path fit, free     61.7 mm   sliding 1.50, rolling 0.26 m/s2, loss of slip 0.21   our filter minus path fit -10.1 [-23.6, +7.7], better in 45 of 88;  with the rolling filter before: 68.2 mm, ours minus this -6.9 [-13.8, +1.7]
+  path fit, smooth   57.9 mm   sliding 1.54, rolling 0.24 m/s2, loss of slip 0.22, share 0.61   our filter minus path fit -6.3 [-21.0, +12.0], better in 34 of 88;  with the rolling filter before: 66.8 mm, ours minus this -5.4 [-12.6, +3.5]
+  path fit, prior    56.8 mm   sliding 1.50, rolling 0.23 m/s2, loss of slip 0.21, share 0.66, pull 79.2 mm   our filter minus path fit -5.2 [-19.4, +12.5], better in 32 of 88;  with the rolling filter before: 66.2 mm, ours minus this -4.9 [-11.7, +3.7]
+  272 s
+Traceback (most recent call last):
+  File "/home/haidar/dynamic-grasping-7dof/src/franka_grasping/ball_estimation/experiments/review_7_2026-12-29/path_fit.py", line 84, in <module>
+    t0 = time.time(); H, TH = event(year, "learn"); m = np.array([h["match"] for h in H]); D, when = RD.build(H, (0.5,)); F = Fits(H, D, when); mask = lambda o: D | dict(ok=np.ascontiguousarray(o, np.uint8).reshape(D["ok"].shape), count=np.bincount(F.hit, o, len(H)).astype(int)[:, None]); late, early = mask(F.use), mask(D["ok"].reshape(-1).astype(bool) & ~F.use)
+  File "/home/haidar/dynamic-grasping-7dof/src/franka_grasping/ball_estimation/experiments/review_7_2026-12-29/path_fit.py", line 44, in __init__
+    h = H[s.hit[j]]; q = (h["td"] > 0) & (h["td"] <= s.at[j] + 1e-9); c = q.sum(); s.t[k, :c], s.x[k, :c], s.w[k, :c] = h["td"][q], h["xd"][q], 1; b = (h["td"] < 0) & (h["td"] >= -0.15); b = b if b.sum() >= 4 else (h["td"] < 0); s.vin[k] = np.polyfit(h["td"][b], h["xd"][b], 1)[0]
+  File "/home/haidar/.local/lib/python3.10/site-packages/numpy/lib/polynomial.py", line 639, in polyfit
+    raise TypeError("expected non-empty vector for x")
+TypeError: expected non-empty vector for x

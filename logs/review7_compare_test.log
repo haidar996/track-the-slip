@@ -1,0 +1,94 @@
+
+===== TEST HITS 2026: 242 hits, 17 matches; published errors reproduced; path fit: version 'prior' (smallest learning error)
+ALL FORECASTS, mean error 0.2 / 0.5 / 1.0 s ahead (median 0.5 s)
+   slip             30.9 /  74.7 / 139.6   (61.4)
+   rolling          33.8 /  84.1 / 150.7   (67.1)
+   constant         31.2 /  75.5 / 142.2   (62.5)
+   slip+place       28.1 /  70.6 / 135.6   (57.0)
+   rolling+place    31.3 /  83.3 / 149.7   (73.6)
+   constant+place   28.6 /  70.7 / 138.6   (59.6)
+   path fit where possible, else rolling filter: 76.1 (63.6) at 0.5 s
+AFTER THE HIT, at least 5 pictures, no second wall: 1070 of 3434 forecasts, 208 hits; mean (median) 0.5 s ahead
+   slip             65.5 (52.4)
+   rolling          85.7 (68.9)
+   constant         66.4 (54.9)
+   slip+place       55.0 (38.0)
+   rolling+place    81.0 (64.3)
+   constant+place   53.2 (39.1)
+   path fit         54.5 (38.2)
+   other versions of the path fit: fixed 54.9 (38.9), free 63.5 (48.4), smooth 56.1 (40.0)
+COMPARISONS after the hit (same forecasts)
+   after: path fit - slip                                54.5 against  65.5: -10.9 [-15.0, -6.7], better in 141 of 208 hits, 14 of 17 matches, p = 1.1e-07 (two-sided)
+   after: path fit - slip+place                          54.5 against  55.0:  -0.4 [-2.7, +2.3], better in 104 of 208 hits, 11 of 17 matches, p = 6.7e-01 (two-sided)
+   after: path fit - constant                            54.5 against  66.4: -11.9 [-17.0, -6.8], better in 139 of 208 hits, 14 of 17 matches, p = 3.8e-07 (two-sided)
+   after: path fit - rolling                             54.5 against  85.7: -31.2 [-37.2, -25.7], better in 181 of 208 hits, 17 of 17 matches, p = 4.7e-25 (two-sided)
+   after: slip+place - slip                              55.0 against  65.5: -10.5 [-13.6, -7.9], better in 168 of 208 hits, 16 of 17 matches, p = 4.9e-21
+   after: slip - rolling                                 65.5 against  85.7: -20.2 [-24.5, -15.6], better in 161 of 208 hits, 16 of 17 matches, p = 4.5e-20
+COMPARISONS over all forecasts
+   all: slip+place - slip                                70.6 against  74.7:  -4.1 [-5.2, -3.1], better in 209 of 242 hits, 17 of 17 matches, p = 2.5e-26
+   all: rolling+place - rolling                          83.3 against  84.1:  -0.8 [-2.9, +1.1], better in 137 of 242 hits, 11 of 17 matches, p = 6.0e-02
+   all: constant+place - constant                        70.7 against  75.5:  -4.8 [-6.2, -3.5], better in 205 of 242 hits, 17 of 17 matches, p = 6.2e-26
+   all: slip - rolling                                   74.7 against  84.1:  -9.4 [-11.9, -6.7], better in 174 of 242 hits, 17 of 17 matches, p = 3.4e-18
+   all: slip+place - rolling+place                       70.6 against  83.3: -12.7 [-15.1, -10.2], better in 193 of 242 hits, 17 of 17 matches, p = 2.3e-22
+   all: slip+place - constant+place                      70.6 against  70.7:  -0.2 [-1.1, +0.8], better in 134 of 242 hits, 8 of 17 matches, p = 1.3e-01
+   all: slip - path fit where possible, else rolling     74.7 against  76.1:  -1.4 [-4.1, +0.8], better in 129 of 242 hits, 8 of 17 matches, p = 4.3e-01 (two-sided)
+   all: slip+place - path fit where possible, else rolling  70.6 against  76.1:  -5.5 [-7.5, -4.0], better in 163 of 242 hits, 17 of 17 matches, p = 5.7e-10 (two-sided)
+BY TIME SINCE THE HIT (same forecasts as above), mean (median)
+   0.00 to 0.15 s (200 hits): rolling 101.6 (88.7), constant 99.5 (85.2), slip 97.5 (81.4), slip+place 76.7 (56.8), path fit 85.5 (55.9)
+   0.15 to 0.30 s (196 hits): rolling 91.5 (74.5), constant 57.6 (41.0), slip 59.4 (43.1), slip+place 52.1 (30.0), path fit 42.5 (28.5)
+   0.30 to 0.60 s (182 hits): rolling 56.1 (31.3), constant 37.1 (23.1), slip 35.7 (22.6), slip+place 30.7 (17.5), path fit 34.8 (20.8)
+BY TIME OF THE HIT, all forecasts, mean
+   hit comes later  slip 55.3, rolling 64.3, constant 51.5, slip+place 50.2, rolling+place 55.7, constant+place 47.1
+   over the hit     slip 81.1, rolling 82.1, constant 82.2, slip+place 79.8, rolling+place 83.1, constant+place 81.5
+   after the hit    slip 69.8, rolling 90.1, constant 72.3, slip+place 59.8, rolling+place 88.0, constant+place 60.4
+   (6 s)
+
+===== TEST HITS 2025: 281 hits, 20 matches; published errors reproduced; path fit: version 'prior' (smallest learning error)
+ALL FORECASTS, mean error 0.2 / 0.5 / 1.0 s ahead (median 0.5 s)
+   slip             25.0 /  65.3 / 119.7   (46.9)
+   rolling          33.1 /  94.0 / 139.0   (70.8)
+   constant         24.9 /  64.9 / 121.1   (46.2)
+   slip+place       23.3 /  63.9 / 122.9   (45.5)
+   rolling+place    29.6 /  88.4 / 138.9   (68.1)
+   constant+place   23.1 /  63.1 / 125.3   (44.6)
+   path fit where possible, else rolling filter: 72.0 (52.5) at 0.5 s
+AFTER THE HIT, at least 5 pictures, no second wall: 1142 of 3910 forecasts, 247 hits; mean (median) 0.5 s ahead
+   slip             48.9 (35.7)
+   rolling         110.4 (74.8)
+   constant         47.5 (36.7)
+   slip+place       43.3 (31.3)
+   rolling+place    97.8 (74.0)
+   constant+place   42.0 (30.9)
+   path fit         38.3 (27.3)
+   other versions of the path fit: fixed 39.3 (28.8), free 58.7 (38.8), smooth 42.3 (27.6)
+COMPARISONS after the hit (same forecasts)
+   after: path fit - slip                                38.3 against  48.9: -10.6 [-12.9, -8.2], better in 168 of 247 hits, 20 of 20 matches, p = 1.5e-12 (two-sided)
+   after: path fit - slip+place                          38.3 against  43.3:  -4.9 [-9.3, -1.0], better in 145 of 247 hits, 12 of 20 matches, p = 1.8e-03 (two-sided)
+   after: path fit - constant                            38.3 against  47.5:  -9.1 [-12.1, -6.2], better in 168 of 247 hits, 19 of 20 matches, p = 1.2e-11 (two-sided)
+   after: path fit - rolling                             38.3 against 110.4: -72.1 [-83.5, -61.3], better in 236 of 247 hits, 20 of 20 matches, p = 3.7e-40 (two-sided)
+   after: slip+place - slip                              43.3 against  48.9:  -5.7 [-8.3, -2.7], better in 163 of 247 hits, 18 of 20 matches, p = 7.6e-08
+   after: slip - rolling                                 48.9 against 110.4: -61.5 [-72.6, -51.5], better in 215 of 247 hits, 20 of 20 matches, p = 8.6e-34
+COMPARISONS over all forecasts
+   all: slip+place - slip                                63.9 against  65.3:  -1.4 [-3.8, +1.4], better in 173 of 279 hits, 12 of 20 matches, p = 8.2e-05
+   all: rolling+place - rolling                          88.4 against  94.0:  -5.7 [-9.0, -2.8], better in 187 of 279 hits, 16 of 20 matches, p = 3.0e-10
+   all: constant+place - constant                        63.1 against  64.9:  -1.7 [-3.8, +0.4], better in 175 of 279 hits, 15 of 20 matches, p = 5.5e-06
+   all: slip - rolling                                   65.3 against  94.0: -28.8 [-34.1, -23.8], better in 250 of 279 hits, 20 of 20 matches, p = 1.4e-37
+   all: slip+place - rolling+place                       63.9 against  88.4: -24.5 [-28.3, -20.5], better in 244 of 279 hits, 20 of 20 matches, p = 1.5e-36
+   all: slip+place - constant+place                      63.9 against  63.1:  +0.8 [-0.5, +2.4], better in 128 of 279 hits, 8 of 20 matches, p = 9.6e-01
+   all: slip - path fit where possible, else rolling     65.3 against  72.0:  -6.8 [-9.6, -3.9], better in 207 of 279 hits, 17 of 20 matches, p = 8.9e-18 (two-sided)
+   all: slip+place - path fit where possible, else rolling  63.9 against  72.0:  -8.1 [-10.6, -5.5], better in 208 of 279 hits, 18 of 20 matches, p = 2.9e-17 (two-sided)
+BY TIME SINCE THE HIT (same forecasts as above), mean (median)
+   0.00 to 0.15 s (243 hits): rolling 155.7 (124.0), constant 59.5 (46.1), slip 59.1 (43.5), slip+place 48.5 (38.7), path fit 39.4 (29.9)
+   0.15 to 0.30 s (238 hits): rolling 116.9 (65.2), constant 42.2 (31.1), slip 46.0 (33.4), slip+place 43.7 (29.7), path fit 31.4 (24.5)
+   0.30 to 0.60 s (224 hits): rolling 51.8 (30.2), constant 29.1 (16.1), slip 31.0 (16.1), slip+place 32.3 (18.7), path fit 34.5 (21.3)
+BY TIME OF THE HIT, all forecasts, mean
+   hit comes later  slip 44.6, rolling 63.8, constant 43.3, slip+place 44.7, rolling+place 59.6, constant+place 44.1
+   over the hit     slip 58.5, rolling 70.2, constant 59.1, slip+place 60.1, rolling+place 71.9, constant+place 60.8
+   after the hit    slip 67.6, rolling 115.3, constant 67.5, slip+place 62.9, rolling+place 105.1, constant+place 61.8
+   (6 s)
+
+FOUR MAIN QUESTIONS (Holm over 4)
+   A1: -10.9 mm [-15.0, -6.7], corrected p = 2.1e-07: SHOWN
+   A2: -10.6 mm [-12.9, -8.2], corrected p = 4.6e-12: SHOWN
+   B1: -4.1 mm [-5.2, -3.1], corrected p = 1.0e-25: SHOWN
+   B2: -1.4 mm [-3.8, +1.4], corrected p = 8.2e-05: not shown

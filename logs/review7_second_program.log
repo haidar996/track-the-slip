@@ -1,0 +1,16 @@
+2026 slip+place after: second program  54.96 mm, compare.py  54.96 mm; difference per hit: median 0.0000, largest 0.00 mm; same hits: True; 1070 forecasts after the hit   (8 s)
+2026 slip+place all  : second program  70.56 mm, compare.py  70.56 mm; difference per hit: median 0.0000, largest 0.00 mm; same hits: True   (8 s)
+2026 slip       after: second program  65.45 mm, compare.py  65.45 mm; difference per hit: median 0.0003, largest 0.09 mm; same hits: True; 1070 forecasts after the hit   (8 s)
+2026 slip       all  : second program  74.66 mm, compare.py  74.66 mm; difference per hit: median 0.0002, largest 0.02 mm; same hits: True   (8 s)
+2025 slip+place after: second program  43.26 mm, compare.py  43.26 mm; difference per hit: median 0.0000, largest 0.01 mm; same hits: True; 1142 forecasts after the hit   (9 s)
+2025 slip+place all  : second program  63.91 mm, compare.py  63.91 mm; difference per hit: median 0.0000, largest 0.00 mm; same hits: True   (9 s)
+2025 slip       after: second program  48.94 mm, compare.py  48.94 mm; difference per hit: median 0.0000, largest 0.01 mm; same hits: True; 1142 forecasts after the hit   (9 s)
+2025 slip       all  : second program  65.26 mm, compare.py  65.26 mm; difference per hit: median 0.0000, largest 0.00 mm; same hits: True   (9 s)
+2026 path fit   after: second program  54.53 mm, compare.py  54.54 mm; difference per hit: median 0.0000, largest 1.65 mm; same hits: True; 1070 forecasts after the hit   (16 s)
+2025 path fit   after: second program  38.13 mm, compare.py  38.32 mm; difference per hit: median 0.0000, largest 10.81 mm; same hits: True; 1142 forecasts after the hit   (18 s)
+2026 path fit - slip, after the hit         -10.93 [-15.01, -6.79], better in 141 of 208, two-sided p = 1.1e-07
+2026 path fit - slip+place, after the hit    -0.43 [-2.72, +2.23], better in 105 of 208, two-sided p = 6.7e-01
+2026 slip+place - slip, all forecasts        -4.10 [-5.17, -3.10], better in 209 of 242, two-sided p = 5.2e-26
+2025 path fit - slip, after the hit         -10.81 [-13.11, -8.39], better in 168 of 247, two-sided p = 5.8e-13
+2025 path fit - slip+place, after the hit    -5.13 [-9.58, -1.24], better in 145 of 247, two-sided p = 1.2e-03
+2025 slip+place - slip, all forecasts        -1.35 [-3.76, +1.42], better in 173 of 279, two-sided p = 1.6e-04

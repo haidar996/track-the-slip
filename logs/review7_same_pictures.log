@@ -1,0 +1,6 @@
+2026: 1070 forecasts, in 0 of them the path fit sees 0 to 0 more pictures than the filter (0 hits)
+   without these hits: path fit - slip: 54.5 against 65.5 mm, -10.9 [-15.0, -6.8], better in 141 of 208 hits, two-sided p = 1.1e-07
+   without these hits: path fit - slip+place: 54.5 against 55.0 mm, -0.4 [-2.7, +2.2], better in 104 of 208 hits, two-sided p = 6.7e-01
+2025: 1142 forecasts, in 16 of them the path fit sees 1 to 3 more pictures than the filter (6 hits)
+   without these hits: path fit - slip: 38.5 against 48.9 mm, -10.5 [-12.8, -8.0], better in 162 of 241 hits, two-sided p = 9.4e-12
+   without these hits: path fit - slip+place: 38.5 against 43.2 mm, -4.7 [-9.3, -0.7], better in 140 of 241 hits, two-sided p = 3.8e-03

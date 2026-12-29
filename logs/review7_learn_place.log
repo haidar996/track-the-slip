@@ -1,0 +1,30 @@
+1/30 2026 slip start 1: learning error 61.5 mm, 16 constants, at bound ['s0'], 25 s   0.4 min
+2/30 2026 slip start 2: learning error 66.0 mm, 16 constants, at bound [], 37 s   0.6 min
+3/30 2026 slip start 0: learning error 61.4 mm, 16 constants, at bound [], 37 s   0.6 min
+4/30 2026 rolling start 0: learning error 70.5 mm, 11 constants, at bound ['beta'], 15 s   0.7 min
+5/30 2026 rolling start 1: learning error 70.5 mm, 11 constants, at bound ['beta'], 23 s   1.0 min
+6/30 2026 rolling start 2: learning error 70.4 mm, 11 constants, at bound ['beta'], 23 s   1.1 min
+7/30 2026 slip+place start 0: learning error 57.8 mm, 17 constants, at bound [], 55 s   1.6 min
+8/30 2026 rolling+place start 0: learning error 69.1 mm, 12 constants, at bound ['beta'], 24 s   2.1 min
+9/30 2026 slip+place start 2: learning error 57.1 mm, 17 constants, at bound [], 63 s   2.1 min
+10/30 2026 slip+place start 1: learning error 57.5 mm, 17 constants, at bound ['s_m'], 64 s   2.1 min
+11/30 2026 rolling+place start 1: learning error 70.4 mm, 12 constants, at bound ['beta'], 24 s   2.5 min
+12/30 2026 rolling+place start 2: learning error 69.0 mm, 12 constants, at bound ['beta'], 25 s   2.6 min
+13/30 2026 constant+place start 0: learning error 56.0 mm, 19 constants, at bound [], 61 s   3.2 min
+14/30 2026 constant+place start 1: learning error 57.1 mm, 19 constants, at bound [], 51 s   3.4 min
+15/30 2025 slip start 0: learning error 69.4 mm, 16 constants, at bound ['beta', 's0'], 17 s   3.5 min
+16/30 2026 constant+place start 2: learning error 55.8 mm, 19 constants, at bound [], 62 s   3.7 min
+17/30 2025 slip start 1: learning error 69.4 mm, 16 constants, at bound ['beta', 's0'], 17 s   3.7 min
+18/30 2025 slip start 2: learning error 70.4 mm, 16 constants, at bound ['beta', 's0'], 17 s   3.8 min
+19/30 2025 rolling start 0: learning error 98.4 mm, 11 constants, at bound ['beta'], 10 s   3.8 min
+20/30 2025 rolling start 1: learning error 98.4 mm, 11 constants, at bound ['beta'], 10 s   3.8 min
+21/30 2025 rolling start 2: learning error 98.4 mm, 11 constants, at bound ['beta'], 10 s   4.0 min
+22/30 2025 slip+place start 0: learning error 64.5 mm, 17 constants, at bound ['beta'], 26 s   4.3 min
+23/30 2025 slip+place start 1: learning error 64.0 mm, 17 constants, at bound ['beta'], 26 s   4.3 min
+24/30 2025 slip+place start 2: learning error 63.9 mm, 17 constants, at bound ['beta'], 26 s   4.4 min
+25/30 2025 rolling+place start 0: learning error 93.4 mm, 12 constants, at bound ['beta'], 10 s   4.5 min
+26/30 2025 rolling+place start 1: learning error 94.0 mm, 12 constants, at bound ['beta'], 10 s   4.5 min
+27/30 2025 rolling+place start 2: learning error 93.4 mm, 12 constants, at bound ['beta'], 10 s   4.6 min
+28/30 2025 constant+place start 0: learning error 65.3 mm, 19 constants, at bound ['beta', 'sig_p'], 26 s   4.9 min
+29/30 2025 constant+place start 1: learning error 65.7 mm, 19 constants, at bound ['beta'], 26 s   4.9 min
+30/30 2025 constant+place start 2: learning error 65.7 mm, 19 constants, at bound ['beta', 'sig_p'], 23 s   5.0 min

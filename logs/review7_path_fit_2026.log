@@ -1,0 +1,5 @@
+LEARNING HITS 2026: 90 hits; 445 forecasts at least 5 pictures after the hit, 438 of them without a second wall, in 86 hits.  Our filters there (published constants, inside their learning data): rolling 70.7, slip 50.9, constant 49.9 mm
+   fixed  learning error  44.7 mm (starts 44.7 / 44.7); sliding 1.48, rolling 0.24 m/s2, loss of slip 0.21, share 0.69   49 s
+   free   learning error  51.3 mm (starts 51.4 / 51.3); sliding 1.50, rolling 0.25 m/s2, loss of slip 0.21   79 s
+   smooth learning error  45.6 mm (starts 45.8 / 45.6); sliding 1.50, rolling 0.24 m/s2, loss of slip 0.21, share 0.67   137 s
+   prior  learning error  44.4 mm (starts 44.5 / 44.4); sliding 1.49, rolling 0.24 m/s2, loss of slip 0.21, share 0.69, pull 54 mm   171 s

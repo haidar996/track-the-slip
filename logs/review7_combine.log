@@ -1,0 +1,22 @@
+===== 2026: the path fit serves 1070 of 3434 forecasts (31 %)
+ALL FORECASTS, 0.5 s ahead
+   slip, then fit - slip                                 72.8 against  74.7:  -1.8 [-3.1, -0.6], better in 142 of 242 hits, 14 of 17 matches, p = 1.6e-06 (two-sided)
+   slip, then fit - rolling, then fit                    72.8 against  76.1:  -3.3 [-5.3, -1.7], better in 139 of 242 hits, 15 of 17 matches, p = 2.7e-05 (two-sided)
+   slip, then fit - slip+place                           72.8 against  70.6:  +2.3 [+1.3, +3.4], better in 79 of 242 hits, 2 of 17 matches, p = 1.4e-09 (two-sided)
+   slip+place, then fit - slip+place                     70.8 against  70.6:  +0.2 [-0.8, +1.3], better in 104 of 242 hits, 6 of 17 matches, p = 2.8e-01 (two-sided)
+   slip, then fit - rolling                              72.8 against  84.1: -11.3 [-13.6, -8.6], better in 193 of 242 hits, 17 of 17 matches, p = 2.9e-23 (two-sided)
+AFTER THE HIT, by the time since the hit: path fit - slip
+   window 0.00-0.15: path fit - slip                     85.5 against  97.5: -12.0 [-21.3, -1.0], better in 133 of 200 hits, 12 of 17 matches, p = 8.9e-05 (two-sided)
+   window 0.15-0.30: path fit - slip                     42.5 against  59.4: -16.8 [-22.9, -11.2], better in 146 of 196 hits, 16 of 17 matches, p = 5.2e-15 (two-sided)
+   window 0.30-0.60: path fit - slip                     34.8 against  35.7:  -0.9 [-2.8, +1.1], better in 99 of 182 hits, 9 of 17 matches, p = 9.6e-02 (two-sided)
+===== 2025: the path fit serves 1142 of 3910 forecasts (29 %)
+ALL FORECASTS, 0.5 s ahead
+   slip, then fit - slip                                 62.5 against  65.3:  -2.8 [-4.3, -1.5], better in 168 of 279 hits, 19 of 20 matches, p = 7.7e-12 (two-sided)
+   slip, then fit - rolling, then fit                    62.5 against  72.0:  -9.6 [-11.9, -7.3], better in 232 of 279 hits, 20 of 20 matches, p = 8.6e-29 (two-sided)
+   slip, then fit - slip+place                           62.5 against  63.9:  -1.4 [-4.0, +0.8], better in 138 of 279 hits, 11 of 20 matches, p = 7.3e-01 (two-sided)
+   slip+place, then fit - slip+place                     62.8 against  63.9:  -1.1 [-2.3, +0.2], better in 145 of 279 hits, 10 of 20 matches, p = 5.0e-03 (two-sided)
+   slip, then fit - rolling                              62.5 against  94.0: -31.6 [-36.8, -26.2], better in 255 of 279 hits, 20 of 20 matches, p = 4.3e-41 (two-sided)
+AFTER THE HIT, by the time since the hit: path fit - slip
+   window 0.00-0.15: path fit - slip                     39.4 against  59.1: -19.7 [-24.6, -15.1], better in 162 of 243 hits, 19 of 20 matches, p = 2.2e-10 (two-sided)
+   window 0.15-0.30: path fit - slip                     31.4 against  46.0: -14.6 [-19.5, -9.3], better in 158 of 238 hits, 19 of 20 matches, p = 1.7e-12 (two-sided)
+   window 0.30-0.60: path fit - slip                     34.5 against  31.0:  +3.6 [-0.2, +7.8], better in 90 of 224 hits, 6 of 20 matches, p = 1.7e-03 (two-sided)

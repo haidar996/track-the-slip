@@ -1,0 +1,20 @@
+150 development launches of C; all bounces: 22 % at more than 45 degrees (real balls: 17 %)
+   rolled, all angles            2765 forecasts, 105 launches: ours 45.0, constant slip 49.6, rolling 64.3 mm; ours - constant -4.6 mm [-5.9, -3.3], better in 88, p = 3.9e-11
+   rolled, below 45 degrees      2346 forecasts,  99 launches: ours 44.0, constant slip 48.3, rolling 63.4 mm; ours - constant -4.2 mm [-5.6, -3.0], better in 81, p = 3.2e-10
+   rolled, 45 degrees or more     419 forecasts,  34 launches: ours 62.7, constant slip 71.2, rolling 88.6 mm; ours - constant -8.5 mm [-13.2, -4.4], better in 28, p = 2.6e-05
+   rolled, below 20 degrees      1279 forecasts,  68 launches: ours 46.2, constant slip 49.6, rolling 69.0 mm; ours - constant -3.5 mm [-5.0, -2.0], better in 52, p = 3.0e-06
+   rolled, 20 to 45 degrees      1067 forecasts,  36 launches: ours 39.9, constant slip 46.5, rolling 56.0 mm; ours - constant -6.6 mm [-9.2, -4.2], better in 33, p = 5.4e-08
+Traceback (most recent call last):
+  File "/home/haidar/dynamic-grasping-7dof/src/franka_grasping/ball_estimation/experiments/review_7_2026-12-29/angle_sim.py", line 14, in <module>
+    C, q = X.lib("slipkf_constant", X.CONST), X.numbers("all_real"); ids = L.SPLIT["val"] + L.SPLIT["test"]; raw = [np.load(R / "outputs" / L.SETS[SIM] / f"launch_{i:04d}.npz") for i in ids]; rec = [L.apply_condition(L.CAM, z, L.CONDITIONS["all_real"], 1000 + i) for i, z in zip(ids, raw)]; D = K.make_data(rec, L.HS3, L.prepare); k = X.bounce_classes(raw, rec, D); g, o = np.full(len(k), np.nan), 0; allg = []
+  File "/home/haidar/dynamic-grasping-7dof/src/franka_grasping/ball_estimation/experiments/constant_slip_test/locked_test.py", line 110, in bounce_classes
+    b, T, V, w = r["bounces"].reshape(-1, 4)[:, 0], r["t_phys"], r["vel"], 0.03 * r["spin"]; j = np.clip(np.searchsorted(T, b) - 3, 0, len(T) - 1); slide = np.hypot(V[j, 0] - w[j, 1], V[j, 1] + w[j, 0]) > 0.1 * np.maximum(np.hypot(*V[j].T), 1e-6)
+  File "/home/haidar/.local/lib/python3.10/site-packages/numpy/lib/npyio.py", line 263, in __getitem__
+    raise KeyError(f"{key} is not a file in the archive")
+KeyError: 'spin is not a file in the archive'
+150 development launches of B; all bounces: 23 % at more than 45 degrees (real balls: 17 %)
+   rolled, all angles            3030 forecasts, 107 launches: ours 40.0, constant slip 43.9, rolling 56.0 mm; ours - constant -3.9 mm [-5.2, -2.6], better in 74, p = 1.9e-08
+   rolled, below 45 degrees      2461 forecasts, 101 launches: ours 39.7, constant slip 43.0, rolling 55.5 mm; ours - constant -3.3 mm [-4.6, -2.0], better in 66, p = 5.4e-06
+   rolled, 45 degrees or more     569 forecasts,  35 launches: ours 43.0, constant slip 53.5, rolling 63.5 mm; ours - constant -10.5 mm [-17.3, -5.3], better in 28, p = 7.3e-06
+   rolled, below 20 degrees      1195 forecasts,  67 launches: ours 43.6, constant slip 45.2, rolling 59.4 mm; ours - constant -1.6 mm [-3.2, +0.0], better in 37, p = 2.8e-02
+   rolled, 20 to 45 degrees      1266 forecasts,  42 launches: ours 37.2, constant slip 43.6, rolling 54.0 mm; ours - constant -6.4 mm [-9.0, -3.9], better in 34, p = 8.9e-07

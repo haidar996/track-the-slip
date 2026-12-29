@@ -22,6 +22,12 @@ and predicts how the ball slides afterwards. It needs positions only.
   the constant slip (difference -7.7 mm, 95 % interval -9.7 to -6.1, better in 370 of 486 launches). About half of the
   difference comes from balls that meet a second wall before they roll again. The rules of this test were uploaded before the
   launches could exist: `docs/constant_slip_test_design.md`, `docs/constant_slip_test_results.md`, `LOCKS.md`.
+- **Right after a bounce, a curve fit is more accurate.** The software of the RoboCup team TIGERs Mannheim fits a sliding and
+  rolling path to the positions after a contact with a robot. We moved this idea to walls. From the fifth image after the hit
+  on, and if the time of the hit is known, its error is 54.5 against 65.5 mm (2026) and 38.3 against 48.9 mm (2025). It
+  cannot forecast earlier or across a second wall. The filter followed by the fit is better than the filter alone (72.8 and
+  62.5 mm over all forecasts, calculated after the result was known). This comparison is an analysis after the tests:
+  `docs/path_fit_and_wall_place_design.md`, `docs/path_fit_and_wall_place_results.md`.
 - **With several hundred real hits to learn from, a neural network is as good or better** (68.0 mm in 2026, 64.2 mm in
   2025). The smallest errors come from the same network on top of the slip filter (65.3 and 61.7 mm).
 - The filter does not help if balls slide before the first bounce, it is worse than the rolling filter where balls never
@@ -44,6 +50,7 @@ The paper reports these and the other limits.
 | `experiments/review_paper_2026-12-27/` | checks of the paper: both filters written again from its text alone (`from_the_paper.py`), hits that the selection leaves out, learned inertia, GRU for one camera |
 | `experiments/review_6_2026-12-28/` | review of all results: headline numbers calculated again with other programs, time of the gain, angle of the hit, clock of the camera |
 | `experiments/constant_slip_test/` | locked test in simulation: memory of the spin against a learned constant slip |
+| `experiments/review_7_2026-12-29/` | comparison with the closest idea (path fit) and with a learned uncertainty for the place of the wall; a second program that checks it |
 | `experiments/corner_balls/` | rules and program for reading further public matches, to test the spin memory on balls that meet two walls (not run yet) |
 | `experiments/planner_2026-12-25/`, `experiments/catch_2/` | the two catching tests |
 | `docs/` | rules, amendments, checksums and results of the tests; results on the development launches (`step4` to `step6`) |

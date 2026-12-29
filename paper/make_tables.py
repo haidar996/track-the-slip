@@ -25,3 +25,12 @@ ROWS = [("$\\mu_s$", "friction between ball and floor while sliding", "mu_s", 1,
         ("$\\mu_w$", "friction between ball and wall", "mu_w", 1, ""), ("$\\sigma$", "camera noise that the filter assumes", "sigma", 1000, "mm"), ("$q$", "acceleration noise", "q", 1, "m$^2$/s$^3$"), ("$q_w$", "noise of the spin", "q_w", 1, "m$^2$/s$^3$"), ("$\\sigma_b$", "uncertainty of the velocity after an impact", "sig_b", 1, ""), ("$\\sigma_w$", "uncertainty of the spin after an impact", "sig_w", 1, ""),
         ("$s_m$", "share of sliding at the start", "s_m", 1, ""), ("$s_0$", "its uncertainty", "s0", 1, ""), ("$s_\\ell$", "uncertainty of $\\ell$ at the start", "s_l", 1, ""), ("$q_\\mu$", "random walk of $\\ell$", "q_mu", 1, "1/s")]
 f = lambda v: "0" if v == 0 else f"{v:#.2g}" if abs(v) < 10 else f"{v:.0f}"; s = "".join(f"{a} & {b} & {u or '--'} & " + " & ".join("--" if k == "e_arm" and i >= 2 else f(m * n[k]) for i, n in enumerate(N)) + " \\\\\n" for a, b, k, m, u in ROWS); put("numbers.tex", s)
+
+# ------------------------------------------------ path fit and uncertain place of the wall (review 7, analysis after the tests)
+EV, CO = json.loads((root / "outputs/review_7/compare_test.json").read_text())["events"], json.loads((root / "outputs/review_7/combine.json").read_text()); Y = ("2026", "2025"); s = ""
+one = lambda k: [x for y in Y for x in (EV[y]["b"][k], EV[y]["all"][k][1])]; then = lambda f: [x for y in Y for x in (EV[y]["b"]["path fit"], f(y))]
+ROWS = [("Rolling\\,+\\,$\\mu$", one("rolling")), ("\\quad with $\\sigma_p$", one("rolling+place")), ("\\quad then path fit", then(lambda y: EV[y]["both"])), None, ("Slip\\,+\\,$\\mu$ (main)", one("slip")), ("\\quad with $\\sigma_p$", one("slip+place")), ("\\quad then path fit", then(lambda y: CO[y]["slip, then fit - slip"]["a"])),
+        ("\\quad with $\\sigma_p$, then path fit", then(lambda y: CO[y]["slip+place, then fit - slip+place"]["a"])), None, ("Constant slip\\,+\\,$\\mu$", one("constant")), ("\\quad with $\\sigma_p$", one("constant+place"))]
+low = np.min([np.round(r[1], 1) for r in ROWS if r], 0)
+for r in ROWS: s += LINE if r is None else r[0] + "".join(cell(v, round(float(v), 1) == low[j]) for j, v in enumerate(r[1])) + END
+put("fit.tex", s)
