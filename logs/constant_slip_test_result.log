@@ -1,0 +1,56 @@
+nothing changed after the lock
+
+500 launches of C, learned on B, 0.5 s ahead
+PRIMARY TEST: CONFIRMED
+   realistic camera: ours 51.8 mm, constant slip 59.5 mm, difference -7.7 mm [-9.7, -6.1], better in 370 of 486 launches, p = 2.7e-40
+
+SECONDARY TESTS (Holm over 6)
+   confirmed (corrected p = 3.0e-22) ideal, against the constant slip: -5.0 mm [-6.0, -4.0], better in 331 of 488 launches, p = 1.5e-22
+   confirmed (corrected p = 5.3e-35) noise, against the constant slip: -5.7 mm [-6.8, -4.7], better in 361 of 488 launches, p = 8.8e-36
+   confirmed (corrected p = 1.3e-28) all_plane, against the constant slip: -6.8 mm [-8.6, -5.3], better in 346 of 486 launches, p = 3.3e-29
+   confirmed (corrected p = 5.4e-27) dropout_silent_noisy, against the constant slip: -6.5 mm [-8.8, -4.6], better in 352 of 488 launches, p = 1.8e-27
+   confirmed (corrected p = 1.6e-29) all_real, against the filter that forgets the spin: -7.8 mm [-9.3, -6.4], better in 355 of 486 launches, p = 3.1e-30
+   confirmed (corrected p = 7.9e-11) all_real, only forecasts for which the ball slid at a later bounce, against the constant slip: -28.4 mm [-39.7, -19.6], better in 65 of 79 launches, p = 7.9e-11
+
+ALWAYS REPORTED: mean error in mm, 0.2 / 0.5 / 1.0 s ahead
+   all_real: ours 23.8 / 51.8 / 100.0; rolling 33.6 / 70.7 / 130.0; rolling_mu 33.6 / 70.7 / 130.0; imm 32.1 / 68.7 / 128.8; constant 27.1 / 59.5 / 114.9; forgets 28.1 / 59.6 / 110.5; learned_share 23.7 / 51.5 / 99.5; assumed 26.4 / 58.7 / 114.7
+   ideal: ours 12.9 / 39.2 / 87.6; rolling 17.5 / 52.9 / 112.9; rolling_mu 17.3 / 52.1 / 110.7; imm 16.9 / 50.6 / 108.2; constant 14.4 / 44.1 / 99.0; forgets 15.0 / 44.6 / 95.4; learned_share 12.8 / 38.2 / 84.3
+   noise: ours 14.8 / 40.4 / 86.4; rolling 20.6 / 56.2 / 115.6; rolling_mu 20.6 / 56.2 / 115.6; imm 19.9 / 54.4 / 113.7; constant 16.5 / 46.1 / 98.9; forgets 17.3 / 46.7 / 96.5; learned_share 14.7 / 40.3 / 86.4
+   all_plane: ours 20.2 / 48.1 / 97.4; rolling 26.3 / 62.2 / 120.7; rolling_mu 26.3 / 62.2 / 120.7; imm 25.2 / 60.1 / 116.4; constant 22.9 / 54.9 / 111.2; forgets 23.1 / 53.7 / 103.9; learned_share 20.1 / 47.8 / 96.7
+   dropout_silent_noisy: ours 39.3 / 75.6 / 134.2; rolling 43.4 / 85.0 / 147.7; rolling_mu 45.8 / 87.0 / 148.7; imm 44.9 / 86.8 / 150.2; constant 42.4 / 82.1 / 145.1; forgets 43.1 / 82.3 / 142.5; learned_share 40.1 / 76.6 / 135.3
+
+Share of the lead over the rolling filter (+mu) that is lost, 0.5 s ahead (95 % interval over launches)
+   all_real, constant: 41 % [33, 51]
+   all_real, forgets: 41 % [36, 46]
+   ideal, constant: 38 % [32, 45]
+   ideal, forgets: 42 % [35, 50]
+   noise, constant: 36 % [30, 42]
+   noise, forgets: 40 % [35, 45]
+   all_plane, constant: 48 % [38, 60]
+   all_plane, forgets: 40 % [32, 47]
+   dropout_silent_noisy, constant: 57 % [41, 80]
+   dropout_silent_noisy, forgets: 59 % [44, 78]
+
+Where the difference arises (realistic camera, error of a launch over the forecasts of one class)
+   no bounce matters: 1432 forecasts, ours 42.6, constant 42.8, forgets 43.2, rolling 48.7 mm; ours - constant -0.2 mm [-0.8, +0.5], better in 93 of 173 launches, p = 1.4e-01
+   the ball rolled at every bounce that matters: 8077 forecasts, ours 43.9, constant 50.2, forgets 55.6, rolling 65.1 mm; ours - constant -6.3 mm [-7.5, -5.2], better in 296 of 348 launches, p = 9.9e-37
+   it slid, but only at the first bounce: 839 forecasts, ours 94.1, constant 110.2, forgets 103.4, rolling 125.3 mm; ours - constant -16.1 mm [-23.4, -9.7], better in 54 of 71 launches, p = 2.9e-07
+   it slid at a later bounce: 1731 forecasts, ours 95.1, constant 123.5, forgets 103.6, rolling 125.2 mm; ours - constant -28.4 mm [-39.7, -19.6], better in 65 of 79 launches, p = 7.9e-11
+
+Other comparisons (described, not tested)
+   ours - rolling, all_real: -18.9 mm [-20.9, -16.9], better in 400 of 486 launches, p = 4.5e-52
+   constant - rolling, all_real: -11.3 mm [-13.3, -8.9], better in 374 of 486 launches, p = 1.4e-35
+   ours - learned_share, all_real: +0.3 mm [+0.2, +0.4], better in 200 of 486 launches, p = 1.0e+00
+   ours - rolling, ideal: -13.7 mm [-15.5, -11.9], better in 409 of 488 launches, p = 3.0e-45
+   constant - rolling, ideal: -8.7 mm [-10.1, -7.3], better in 382 of 488 launches, p = 1.3e-33
+   ours - learned_share, ideal: +1.0 mm [+0.7, +1.3], better in 166 of 488 launches, p = 1.0e+00
+   ours - rolling, noise: -15.8 mm [-17.4, -14.3], better in 426 of 488 launches, p = 3.4e-55
+   constant - rolling, noise: -10.1 mm [-11.5, -8.6], better in 396 of 488 launches, p = 1.0e-37
+   ours - learned_share, noise: +0.0 mm [-0.1, +0.2], better in 208 of 488 launches, p = 9.9e-01
+   ours - rolling, all_plane: -14.2 mm [-16.0, -12.3], better in 400 of 486 launches, p = 2.1e-43
+   constant - rolling, all_plane: -7.4 mm [-9.2, -5.4], better in 367 of 486 launches, p = 6.5e-24
+   ours - learned_share, all_plane: +0.3 mm [+0.1, +0.7], better in 186 of 486 launches, p = 1.0e+00
+   ours - rolling, dropout_silent_noisy: -9.5 mm [-11.8, -6.9], better in 389 of 488 launches, p = 5.1e-32
+   constant - rolling, dropout_silent_noisy: -2.9 mm [-5.7, +0.1], better in 354 of 488 launches, p = 1.3e-18
+   ours - learned_share, dropout_silent_noisy: -1.0 mm [-2.4, -0.2], better in 266 of 488 launches, p = 4.5e-03
+   ours - assumed, all_real: -6.9 mm [-8.4, -5.4], better in 327 of 486 launches, p = 5.5e-25

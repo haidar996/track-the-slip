@@ -4,7 +4,7 @@
   tests     Fig. 2: slip filter minus rolling filter and minus IMM, all tests (outputs/step8/final_*.json, outputs/real_ball_test/result.json, outputs/real_ball_2025/result.json)
   matches   Fig. 3: real balls, match by match: lead against the speed lost while sliding (outputs/real_ball_test, outputs/real_ball_2025)
   when      Fig. 4: real balls: one hit with one forecast, and the error against the time at which the forecast is made (outputs/review_6, written by experiments/review_6_2026-12-28/{example,when}.py)
-  memory    Fig. 5: forget the spin / learned constant slip / keep the spin (experiments/review_2026-12-25/spinmem, logs/real_ball_2025_memory.log, outputs/review_constant_slip)
+  memory    Fig. 5: forget the spin / learned constant slip / keep the spin (outputs/constant_slip_test/test, experiments/review_2026-12-25/spinmem, logs/real_ball_2025_memory.log, outputs/review_constant_slip)
   hops      Fig. 6: real balls, measured hop against the hop that the speeds on the floor demand (outputs/review_hop_spin)
   factors   Fig. 7: one physical effect at a time (outputs/step3_factors)
 Run from ball_estimation/:  python3 -W ignore -B paper/make_figures.py [idea,tests,...]      ->  paper/figures/<name>.pdf and .png"""
@@ -117,9 +117,9 @@ def tests():
 
 # ---------------------------------------------------------------- Fig. 5
 def memory():
-    S = root / "experiments/review_2026-12-25/spinmem"; N = root / "outputs/review_constant_slip"; z = np.load(S / "cams.npz"); k = np.load(N / "cams.npz"); q = np.load(N / "result.npz"); r = np.load(root / "outputs/real_ball_test/result.npz")
+    S = root / "experiments/review_2026-12-25/spinmem"; N = root / "outputs/review_constant_slip"; q = np.load(N / "result.npz"); r = np.load(root / "outputs/real_ball_test/result.npz"); t = json.loads((root / "outputs/constant_slip_test/test/result.json").read_text())["means"]; own = {"keep": "ours", "constant": "constant", "forget": "forgets", "roll+mu": "rolling_mu"}
     W = (("keep", SLIP, "Slides, keeps the spin (ours)", "o"), ("constant", FIFTH, "Slides, learned constant slip", "D"), ("forget", FOURTH, "Slides, forgets the spin", "o"), ("roll+mu", ROLL, "Rolls after a bounce", "o")); mean = lambda e: float(np.nanmean(e[:, 1]))
-    rows = [(n, {m: mean(k[f"{c}|C"] if m == "constant" else z[f"{c}|C|{m}"]) for m, *_ in W}) for c, n in CAMS] + [("Real balls 2026", {"roll+mu": mean(r["E|roll+mu"]), "forget": mean(np.load(S / "real_forget.npy")), "constant": mean(q["2026|constant"]), "keep": mean(r["E|slip+mu"])})]
+    rows = [(n, {m: t[f"{c}|{own[m]}"][1] for m, *_ in W}) for c, n in CAMS] + [("Real balls 2026", {"roll+mu": mean(r["E|roll+mu"]), "forget": mean(np.load(S / "real_forget.npy")), "constant": mean(q["2026|constant"]), "keep": mean(r["E|slip+mu"])})]
     G = [l.split("[")[1].strip(" ]\n").split() for n in ("rolling", "forgets", "ours, tested") for l in (root / "logs/real_ball_2025_memory.log").read_text().splitlines() if l.startswith(f"   {n:14s} [")]; assert len(G) == 3; rows.append(("Real balls 2025", {**{m: float(v[1]) for m, v in zip(("roll+mu", "forget", "keep"), G)}, "constant": mean(q["2025|constant"])}))
     fig, ax = plt.subplots(1, 2, figsize=(6.85, 2.9), gridspec_kw=dict(width_ratios=(1.75, 1))); fig.subplots_adjust(left=0.145, right=0.97, top=0.825, bottom=0.15, wspace=0.40); y = [-i for i in range(5)] + [-5.5, -6.5]
     for (n, e), v in zip(rows, y):

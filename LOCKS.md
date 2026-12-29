@@ -25,7 +25,9 @@ For the locked test of the spin memory against a learned constant slip (`docs/co
 trust our dates. Its rules, its program and its checksums were uploaded to this repository before 2026-12-28 21:35:00 UTC.
 All its launches follow from one public random number, round 6768756 of drand (League of Entropy), which was published at
 that time: <https://api.drand.sh/public/6768756>. So nobody could know the launches when the rules were fixed. The time of the
-upload is recorded by GitHub (public event of the push, also in the archive <https://www.gharchive.org>).
+upload, 2026-12-28 21:19:00 UTC, is in GitHub's activity record of this repository:
+<https://api.github.com/repos/haidar996/track-the-slip/activity>. The test was evaluated once, on 2026-12-29
+(`docs/constant_slip_test_results.md`).
 
 | Commit of our working repository | Date | Message |
 |---|---|---|

@@ -1,0 +1,5 @@
+ours: 394 of 486 scored launches stay away from the arm; mean here 47.07, in the test 47.07 mm; difference per launch: median 0.000, 95 % below 0.00, largest 0.00 mm
+constant: 394 of 486 scored launches stay away from the arm; mean here 53.74, in the test 53.74 mm; difference per launch: median 0.000, 95 % below 0.00, largest 0.09 mm
+launches away from the arm, second programs: ours - constant slip -6.67 mm [-9.09, -4.83], better in 288 of 394, p = 2.0e-28
+the same launches, errors of the test: ours - constant slip -6.67 mm [-9.10, -4.81], better in 288 of 394, p = 2.0e-28
+all launches, errors of the test, second statistics: ours - constant slip -7.68 mm [-9.76, -6.05], better in 370 of 486, p = 2.7e-40

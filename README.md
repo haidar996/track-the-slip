@@ -17,9 +17,11 @@ and predicts how the ball slides afterwards. It needs positions only.
 ## What the results do not show
 
 - **The real balls do not show that a filter needs the memory of the spin.** They all rolled before the wall. There a
-  filter that slides after a bounce with a learned constant slip is as accurate (75.5 mm in 2026, 64.9 mm in 2025). In simulation the memory helps (52.4 against 60.4 mm on 147 development launches), above all when a ball
-  meets a second wall before it rolls again. A locked test of this point with 500 new launches is under way; its rules were
-  uploaded before the launches could exist: `docs/constant_slip_test_design.md`, `LOCKS.md`.
+  filter that slides after a bounce with a learned constant slip is as accurate (75.5 mm in 2026, 64.9 mm in 2025).
+  In simulation the memory helps. A locked test with 500 new launches confirmed this: 51.8 mm with the memory, 59.5 mm with
+  the constant slip (difference -7.7 mm, 95 % interval -9.7 to -6.1, better in 370 of 486 launches). About half of the
+  difference comes from balls that meet a second wall before they roll again. The rules of this test were uploaded before the
+  launches could exist: `docs/constant_slip_test_design.md`, `docs/constant_slip_test_results.md`, `LOCKS.md`.
 - **With several hundred real hits to learn from, a neural network is as good or better** (68.0 mm in 2026, 64.2 mm in
   2025). The smallest errors come from the same network on top of the slip filter (65.3 and 61.7 mm).
 - The filter does not help if balls slide before the first bounce, it is worse than the rolling filter where balls never
