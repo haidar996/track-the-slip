@@ -1,0 +1,10 @@
+{
+ "slip": 1.0,
+ "hit": 172,
+ "hit_error": 1377.984078938608,
+ "forecasts": 17,
+ "time_after_hit": -0.8321088148168252,
+ "tested": 5672.276806713534,
+ "corrected": 248.2687625176615,
+ "next_largest_tested": 212.400364847678
+}

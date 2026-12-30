@@ -1,0 +1,15 @@
+C 692 bounces, median speed 1.38 m/s; slip of the balls 1.48 [1.39, 1.62]
+   rolling   slip 0.00  error 70.7 mm, minus ours +18.9 [+16.9, +20.9]
+   forgets   slip 1.00  error 59.6 mm, minus ours +7.8 [+6.4, +9.3]
+   constant  slip 1.26  error 59.5 mm, minus ours +7.7 [+6.1, +9.7]
+   ours      slip 1.40  error 51.8 mm, minus ours +0.0 [+0.0, +0.0]
+2026 242 bounces, median speed 1.45 m/s; slip of the balls 1.30 [1.11, 1.45]; law with the constants of B 1.40
+   rolling   slip 0.00  error 84.1 mm, minus ours +9.4 [+6.7, +11.9]
+   forgets   slip 1.00  error 81.5 mm, minus ours +6.8 [+4.9, +8.5]
+   constant  slip 1.43  error 75.5 mm, minus ours +0.9 [-1.0, +3.2]
+   ours      slip 1.49  error 74.7 mm, minus ours +0.0 [+0.0, +0.0]
+2025 281 bounces, median speed 1.39 m/s; slip of the balls 1.68 [1.36, 1.99]; law with the constants of B 1.40
+   rolling   slip 0.00  error 94.0 mm, minus ours +28.8 [+23.8, +34.1]
+   forgets   slip 1.00  error 87.5 mm, minus ours +22.2 [+19.0, +25.2]
+   constant  slip 1.88  error 64.9 mm, minus ours -0.4 [-1.5, +0.9]
+   ours      slip 1.75  error 65.3 mm, minus ours +0.0 [+0.0, +0.0]

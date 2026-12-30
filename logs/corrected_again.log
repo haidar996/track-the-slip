@@ -1,0 +1,5 @@
+4 jobs, 3 at the same time; rules 8196bebde95b21dc, started 2026-12-30 18:58:32
+1/4 final test, launches of C, realistic camera: rolling 73.67 -> 73.72 -> 73.84, imm 71.16 -> 71.21 -> 70.96, forgets 62.24 -> 62.27 -> 61.87, constant 61.81 -> 61.81 -> 62.36, ours 54.69 -> 54.73 -> 54.81; 16 s   0.3 min
+2/4 final test, launches of D, realistic camera: rolling 56.10 -> 56.19 -> 56.24, imm 53.90 -> 53.92 -> 53.71, forgets 50.26 -> 50.31 -> 50.18, constant 48.40 -> 48.41 -> 48.67, ours 47.95 -> 47.93 -> 48.04; 21 s   0.4 min
+3/4 final test, launches of B, realistic camera: rolling 62.50 -> 62.54 -> 62.57, imm 60.31 -> 60.35 -> 60.26, forgets 56.06 -> 56.03 -> 55.82, constant 50.87 -> 50.82 -> 51.53, ours 46.89 -> 46.83 -> 47.08; 21 s   0.4 min
+4/4 slip test, realistic camera, learned again: ours 51.80 -> 51.87, rolling 70.73 -> 70.85, rolling_mu 70.73 -> 70.85, imm 68.67 -> 68.44, constant 59.48 -> 60.02, forgets 59.63 -> 59.35; 11 s   0.5 min

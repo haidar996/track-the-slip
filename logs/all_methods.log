@@ -1,0 +1,60 @@
+
+===== 2026: 242 hits, 17 matches.  Mean error 0.2 / 0.5 / 1.0 s ahead (median 0.5 s); 0.5 s ahead against the rolling filter
+   none  rolling                    33.8 /  84.1 / 150.7   (67.1)
+   other imm                        33.3 /  82.7 / 150.8   (67.3)     -1.4 [-1.8, -1.0], better in 16 of 17 matches
+   other forgets                    33.0 /  81.5 / 148.4   (70.6)     -2.6 [-4.2, -0.8], better in 14 of 17 matches
+   known ours                       30.9 /  74.7 / 139.6   (61.4)     -9.4 [-11.9, -6.7], better in 17 of 17 matches
+   known constant                   31.2 /  75.5 / 142.2   (62.5)     -8.5 [-11.3, -5.9], better in 16 of 17 matches
+   known rolling, then fit           --  /  76.1 /   --    (63.6)     -8.0 [-10.3, -5.8], better in 17 of 17 matches
+   known network on rolling, few    27.9 /  69.9 / 136.4   (56.2)    -14.2 [-18.3, -10.4], better in 17 of 17 matches
+   known network on rolling, many   26.7 /  68.0 / 132.7   (52.4)    -16.1 [-19.8, -12.8], better in 17 of 17 matches
+   both  ours, then fit              --  /  72.8 /   --    (61.4)    -11.3 [-13.6, -8.6], better in 17 of 17 matches
+   both  extended                   28.8 /  71.8 / 133.1   (60.8)    -12.3 [-14.5, -10.1], better in 17 of 17 matches
+   both  network on ours, few       27.0 /  67.6 / 136.0   (54.6)    -16.5 [-19.3, -13.5], better in 16 of 17 matches
+   both  network on ours, many      25.8 /  65.3 / 132.3   (52.7)    -18.8 [-21.7, -15.7], better in 16 of 17 matches
+   every method that knows the slip against every method that does not (0.5 s ahead)
+      ours                       - rolling    -9.4 [-11.9, -6.7], 17 of 17 matches
+      ours                       - imm        -8.0 [-10.4, -5.4], 16 of 17 matches
+      ours                       - forgets    -6.8 [-8.5, -4.9], 14 of 17 matches
+      constant                   - rolling    -8.5 [-11.3, -5.9], 16 of 17 matches
+      constant                   - imm        -7.1 [-9.7, -4.7], 16 of 17 matches
+      constant                   - forgets    -5.9 [-7.7, -4.1], 16 of 17 matches
+      rolling, then fit          - rolling    -8.0 [-10.3, -5.8], 17 of 17 matches
+      rolling, then fit          - imm        -6.6 [-8.8, -4.5], 17 of 17 matches
+      rolling, then fit          - forgets    -5.4 [-7.3, -3.3], 14 of 17 matches
+      network on rolling, few    - rolling   -14.2 [-18.3, -10.4], 17 of 17 matches
+      network on rolling, few    - imm       -12.8 [-16.8, -9.2], 17 of 17 matches
+      network on rolling, few    - forgets   -11.6 [-15.9, -7.5], 16 of 17 matches
+      network on rolling, many   - rolling   -16.1 [-19.8, -12.8], 17 of 17 matches
+      network on rolling, many   - imm       -14.7 [-18.2, -11.5], 17 of 17 matches
+      network on rolling, many   - forgets   -13.5 [-17.3, -10.0], 16 of 17 matches
+
+===== 2025: 281 hits, 20 matches.  Mean error 0.2 / 0.5 / 1.0 s ahead (median 0.5 s); 0.5 s ahead against the rolling filter
+   none  rolling                    33.1 /  94.0 / 139.0   (70.8)
+   other imm                        33.6 /  90.9 / 133.8   (72.0)     -3.2 [-6.4, -0.1], better in 12 of 20 matches
+   other forgets                    30.2 /  87.5 / 156.3   (72.9)     -6.6 [-9.9, -3.6], better in 17 of 20 matches
+   known ours                       25.0 /  65.3 / 119.7   (46.9)    -28.8 [-34.1, -23.8], better in 20 of 20 matches
+   known constant                   24.9 /  64.9 / 121.1   (46.2)    -29.2 [-35.0, -23.4], better in 20 of 20 matches
+   known rolling, then fit           --  /  72.0 /   --    (52.5)    -22.0 [-26.0, -18.0], better in 20 of 20 matches
+   known network on rolling, few    27.5 /  83.8 / 140.6   (50.5)    -10.2 [-21.5, +1.4], better in 17 of 20 matches
+   known network on rolling, many   24.1 /  64.2 / 127.4   (42.9)    -29.9 [-34.7, -25.7], better in 20 of 20 matches
+   both  ours, then fit              --  /  62.5 /   --    (44.8)    -31.6 [-36.8, -26.2], better in 20 of 20 matches
+   both  extended                   24.0 /  63.0 / 120.0   (45.9)    -31.1 [-36.9, -25.5], better in 20 of 20 matches
+   both  network on ours, few       25.6 /  65.8 / 128.6   (47.2)    -28.2 [-34.0, -22.9], better in 20 of 20 matches
+   both  network on ours, many      23.3 /  61.7 / 123.1   (42.7)    -32.4 [-37.3, -27.7], better in 20 of 20 matches
+   every method that knows the slip against every method that does not (0.5 s ahead)
+      ours                       - rolling   -28.8 [-34.1, -23.8], 20 of 20 matches
+      ours                       - imm       -25.6 [-30.5, -21.0], 20 of 20 matches
+      ours                       - forgets   -22.2 [-25.2, -19.0], 20 of 20 matches
+      constant                   - rolling   -29.2 [-35.0, -23.4], 20 of 20 matches
+      constant                   - imm       -26.0 [-31.1, -20.9], 20 of 20 matches
+      constant                   - forgets   -22.6 [-26.2, -18.4], 20 of 20 matches
+      rolling, then fit          - rolling   -22.0 [-26.0, -18.0], 20 of 20 matches
+      rolling, then fit          - imm       -18.8 [-22.5, -15.1], 20 of 20 matches
+      rolling, then fit          - forgets   -15.5 [-18.6, -12.5], 20 of 20 matches
+      network on rolling, few    - rolling   -10.2 [-21.5, +1.4], 17 of 20 matches      <- interval includes zero
+      network on rolling, few    - imm        -7.0 [-17.6, +3.9], 16 of 20 matches      <- interval includes zero
+      network on rolling, few    - forgets    -3.6 [-13.4, +6.8], 15 of 20 matches      <- interval includes zero
+      network on rolling, many   - rolling   -29.9 [-34.7, -25.7], 20 of 20 matches
+      network on rolling, many   - imm       -26.7 [-31.1, -22.8], 20 of 20 matches
+      network on rolling, many   - forgets   -23.3 [-25.9, -21.0], 20 of 20 matches

@@ -1,0 +1,234 @@
+2026, 12 fixed slips learned again, all forecasts: 0.00:80.3 0.25:80.3 0.50:80.3 0.75:78.6 1.00:76.7 1.25:75.1 1.50:75.8 1.75:75.9 2.00:78.2 2.25:82.4 2.50:86.8 3.00:87.9 | learned 75.2 | lowest 1.25 [1.25, 1.75] | minus 0 / 1 / 3: -5.3 [-8.1, -2.6] better / -1.6 [-2.4, -0.7] better / -12.9 [-15.6, -9.7] better | rules True, True
+2026, 12 fixed slips learned again, after the hit: 0.00:88.6 0.25:87.3 0.50:84.7 0.75:78.7 1.00:76.1 1.25:72.0 1.50:72.1 1.75:72.8 2.00:79.2 2.25:87.4 2.50:91.5 3.00:96.5 | learned 70.8 | lowest 1.25 [1.25, 1.75] | minus 0 / 1 / 3: -16.5 [-20.0, -13.1] better / -4.0 [-5.1, -2.9] better / -24.5 [-32.9, -16.1] better | rules True, True
+2026, mean error 0.5 s ahead, published / corrected / learned again: rolling 84.09 / 83.62 / 83.62, imm 82.67 / 82.43 / 82.04, forgets 81.48 / 81.42 / 81.33, constant 75.55 / 75.15 / 75.23, ours 74.66 / 74.65 / 74.73, extended 71.81 / 72.19 / 72.06; forgets minus slip fixed at 1.0, learned again: +4.7 [+3.4, +5.9] worse; after the hit: published ours 65.5, rolling 85.7, constant 66.4, path fit 54.5; corrected ours 65.6, rolling 84.9, constant 65.5, path fit 54.5; learned again ours 65.4, rolling 84.8, constant 65.2, path fit 54.5; then path fit: published ours 72.8, rolling 76.1; corrected ours 72.8, rolling 75.8; learned again ours 72.9, rolling 75.8; gain lost by forgetting 72 % / 75 % / 74 %
+   extended filter on 42 balls that still slide before the wall, learned again: 113.6 mm
+2025, 12 fixed slips learned again, all forecasts: 0.00:92.6 0.25:88.9 0.50:84.5 0.75:80.9 1.00:77.2 1.25:73.3 1.50:68.6 1.75:65.3 2.00:64.7 2.25:66.9 2.50:71.7 3.00:82.9 | learned 64.5 | lowest 2.00 [1.75, 2.0] | minus 0 / 1 / 3: -27.9 [-34.0, -22.1] better / -12.5 [-16.7, -8.4] better / -18.2 [-23.5, -13.0] better | rules True, True
+2025, 12 fixed slips learned again, after the hit: 0.00:113.7 0.25:106.6 0.50:100.2 0.75:94.4 1.00:88.1 1.25:81.5 1.50:73.9 1.75:68.2 2.00:67.1 2.25:71.0 2.50:81.5 3.00:95.2 | learned 66.7 | lowest 2.00 [1.75, 2.0] | minus 0 / 1 / 3: -46.6 [-59.5, -35.2] better / -21.0 [-29.3, -13.2] better / -28.1 [-37.1, -19.0] better | rules True, True
+2025, mean error 0.5 s ahead, published / corrected / learned again: rolling 94.05 / 93.86 / 93.86, imm 90.87 / 90.69 / 90.43, forgets 87.49 / 87.29 / 86.90, constant 64.86 / 64.49 / 64.48, ours 65.26 / 65.21 / 65.20, extended 62.97 / 62.91 / 62.96; forgets minus slip fixed at 1.0, learned again: +9.7 [+7.2, +12.1] worse; after the hit: published ours 48.9, rolling 110.4, constant 47.5, path fit 38.3; corrected ours 48.9, rolling 110.0, constant 47.0, path fit 38.3; learned again ours 48.9, rolling 110.0, constant 48.8, path fit 38.3; then path fit: published ours 62.5, rolling 72.0; corrected ours 62.4, rolling 72.0; learned again ours 62.4, rolling 72.0; gain lost by forgetting 77 % / 77 % / 76 %
+   extended filter on 10 balls that still slide before the wall, learned again: 108.1 mm
+COMPARISONS THAT COUNT (published / corrected programs / learned again)
+   2026: imm - rolling: published -1.4 [-1.8, -1.0] better; corrected -1.2 [-1.7, -0.5] better; learned again -1.6 [-2.0, -1.1] better
+   2026: forgets - rolling: published -2.6 [-4.2, -0.8] better; corrected -2.2 [-4.0, -0.4] better; learned again -2.3 [-3.8, -0.5] better
+   2026: constant - rolling: published -8.5 [-11.3, -5.9] better; corrected -8.5 [-11.3, -5.8] better; learned again -8.4 [-11.2, -5.8] better
+   2026: ours - rolling: published -9.4 [-11.9, -6.7] better; corrected -9.0 [-11.2, -6.6] better; learned again -8.9 [-11.1, -6.5] better
+   2026: extended - rolling: published -12.3 [-14.5, -10.1] better; corrected -11.4 [-14.0, -9.2] better; learned again -11.6 [-14.0, -9.4] better
+   2026: ours - imm: published -8.0 [-10.4, -5.4] better; corrected -7.8 [-10.0, -5.3] better; learned again -7.3 [-9.5, -4.9] better
+   2026: ours - forgets: published -6.8 [-8.5, -4.9] better; corrected -6.8 [-8.4, -4.8] better; learned again -6.6 [-8.5, -4.3] better
+   2026: ours - constant: published -0.9 [-3.2, +1.0] no clear difference; corrected -0.5 [-2.2, +1.0] no clear difference; learned again -0.5 [-2.3, +1.0] no clear difference
+   2026: after the hit, path fit - ours: published -10.9 [-15.0, -6.7] better; corrected -11.0 [-15.4, -6.6] better; learned again -10.8 [-15.2, -6.4] better
+   2025: imm - rolling: published -3.2 [-6.4, -0.1] better; corrected -3.2 [-6.5, -0.1] better; learned again -3.4 [-6.6, -0.5] better
+   2025: forgets - rolling: published -6.6 [-9.9, -3.6] better; corrected -6.6 [-9.9, -3.6] better; learned again -7.0 [-10.0, -4.2] better
+   2025: constant - rolling: published -29.2 [-35.0, -23.4] better; corrected -29.4 [-35.0, -23.8] better; learned again -29.4 [-35.1, -23.7] better
+   2025: ours - rolling: published -28.8 [-34.1, -23.8] better; corrected -28.7 [-34.1, -23.5] better; learned again -28.7 [-34.1, -23.6] better
+   2025: extended - rolling: published -31.1 [-36.9, -25.5] better; corrected -30.9 [-36.8, -25.3] better; learned again -30.9 [-36.8, -25.3] better
+   2025: ours - imm: published -25.6 [-30.5, -21.0] better; corrected -25.5 [-30.4, -20.9] better; learned again -25.2 [-29.9, -20.7] better
+   2025: ours - forgets: published -22.2 [-25.2, -19.0] better; corrected -22.1 [-25.1, -18.7] better; learned again -21.7 [-24.8, -18.5] better
+   2025: ours - constant: published +0.4 [-0.9, +1.5] no clear difference; corrected +0.7 [-0.2, +1.6] no clear difference; learned again +0.7 [-0.2, +1.6] no clear difference
+   2025: after the hit, path fit - ours: published -10.6 [-12.9, -8.2] better; corrected -10.6 [-12.9, -8.1] better; learned again -10.6 [-12.9, -8.2] better
+
+########## FINAL TEST, corrected programs, published constants; the unchanged statistics program of the test (the catching test is not part of it)
+PRIMARY  C, all_real, 0.5 s, learned on B: slip+mu 54.7 mm, roll+mu 73.7 mm; difference -19.0 mm [-21.0, -17.1], better in 406 of 484, p = 8.7e-56  ->  CONFIRMED
+
+SECONDARY (Holm over the family of 7; the protocol has 8, so results are missing)
+  C, ideal                           against roll+mu+E -13.5 mm [-15.4, -11.8], better in 397 of 487, p = 6.7e-43, Holm 2.0e-42  ->  confirmed
+  C, noise                           against roll+mu   -15.0 mm [-16.5, -13.4], better in 417 of 487, p = 5.4e-53, Holm 2.7e-52  ->  confirmed
+  C, all_plane                       against roll+mu   -14.9 mm [-16.7, -13.0], better in 415 of 484, p = 8.1e-48, Holm 3.2e-47  ->  confirmed
+  C, dropout_silent_noisy            against roll      -8.7 mm [-11.4, -5.5], better in 388 of 487, p = 1.6e-36, Holm 3.2e-36  ->  confirmed
+  C, all_real, against KalmanNet     against knet      -21.1 mm [-23.9, -18.3], better in 408 of 484, p = 2.9e-60, Holm 1.7e-59  ->  confirmed
+  B, all_real                        against roll+mu   -15.7 mm [-17.7, -13.8], better in 428 of 492, p = 6.4e-63, Holm 4.5e-62  ->  confirmed
+  D, all_real                        against roll+mu   -8.3 mm [-9.6, -6.9], better in 315 of 409, p = 5.0e-32, Holm 5.0e-32  ->  confirmed
+
+CLAIM C4, network on the slip filter minus slip filter, 0.5 s (little = the whole 95 % interval within +-4 mm)
+
+ALWAYS REPORTED: mean error in mm at 0.5 s (0.2 / 1.0 s); networks: mean of 3 seeds
+
+  learned on B, tested on C: 500 launches, ideal: 487 scored, noise: 487 scored, all_real: 484 scored, all_plane: 484 scored, dropout_silent_noisy: 487 scored
+  method                                          ideal                    noise                 all_real                all_plane     dropout_silent_noisy
+  cv                               315.6 (90.3 / 767.7)    332.0 (100.5 / 792.2)    406.1 (152.7 / 894.1)    373.5 (131.5 / 845.5)    376.7 (127.5 / 863.5)
+  imm                               51.6 (16.9 / 111.3)      54.4 (19.9 / 114.2)      70.5 (33.3 / 132.3)      61.9 (26.0 / 122.1)      87.8 (45.1 / 152.8)
+  imm+mu                            50.0 (16.5 / 104.9)      54.3 (19.6 / 113.6)      71.2 (33.4 / 132.8)      59.6 (24.6 / 115.0)      88.1 (45.1 / 152.2)
+  roll                              53.6 (17.6 / 113.0)      58.1 (21.2 / 118.0)      75.3 (36.2 / 136.7)      64.2 (26.9 / 124.0)      88.2 (44.9 / 153.1)
+  roll+E                            54.3 (17.6 / 116.2)      58.8 (21.2 / 122.1)      75.8 (35.6 / 141.0)      65.0 (27.2 / 127.8)      89.1 (45.2 / 157.8)
+  roll+mu                           52.2 (17.0 / 109.7)      56.2 (20.4 / 114.6)      73.7 (35.3 / 133.1)      63.0 (26.6 / 121.3)      88.9 (47.1 / 151.4)
+  roll+mu+E                         52.7 (17.2 / 111.7)      56.9 (20.6 / 117.3)      74.5 (35.5 / 137.2)      63.6 (26.8 / 123.7)      89.0 (46.3 / 154.6)
+  slip                               42.2 (13.3 / 96.4)      45.8 (15.8 / 101.9)      61.5 (27.8 / 121.0)      52.8 (21.4 / 110.7)      80.2 (41.3 / 143.7)
+  slip+E                             43.1 (13.7 / 98.8)      46.3 (16.0 / 104.2)      61.9 (27.6 / 123.7)      53.2 (21.6 / 112.2)      81.0 (41.6 / 147.6)
+  slip+mu                            39.2 (12.7 / 87.4)       41.3 (14.9 / 88.3)      54.7 (25.1 / 104.8)       48.2 (20.2 / 97.8)      79.5 (42.4 / 139.9)
+  slip+mu+E                          38.9 (12.7 / 87.6)       41.5 (15.0 / 90.2)      55.0 (25.2 / 106.6)       48.4 (20.4 / 99.8)      81.3 (43.6 / 143.7)
+  gru                               80.0 (41.9 / 158.4)      81.4 (42.7 / 159.6)     109.6 (60.8 / 193.1)      94.8 (52.7 / 176.0)     106.5 (59.3 / 188.1)
+  gru+1500                          71.4 (32.3 / 141.9)      72.4 (32.9 / 143.2)      94.7 (50.6 / 171.7)      83.5 (43.3 / 157.8)      89.4 (46.9 / 162.8)
+  knet60                            57.3 (21.2 / 120.5)      59.5 (23.8 / 122.5)      76.5 (38.1 / 140.9)      69.7 (32.2 / 135.0)      84.8 (42.5 / 152.1)
+  knet                              55.5 (20.8 / 116.7)      59.1 (23.9 / 121.4)      75.9 (37.8 / 140.3)      68.4 (31.9 / 132.9)      83.8 (43.0 / 151.9)
+
+  learned on B, tested on B: 500 launches, ideal: 492 scored, noise: 492 scored, all_real: 492 scored, all_plane: 492 scored, dropout_silent_noisy: 492 scored
+  method                                          ideal                    noise                 all_real                all_plane     dropout_silent_noisy
+  cv                               290.2 (84.1 / 712.8)     306.9 (93.8 / 739.0)    373.7 (140.3 / 828.9)    343.2 (121.0 / 783.6)    344.1 (114.9 / 799.0)
+  imm                               45.1 (15.2 / 104.5)      49.0 (17.9 / 109.3)      63.2 (28.6 / 125.7)      53.7 (21.7 / 115.0)      75.1 (36.4 / 140.7)
+  imm+mu                             42.6 (14.6 / 96.0)      46.9 (17.4 / 102.8)      60.3 (27.8 / 117.1)      51.2 (21.0 / 106.0)      75.8 (37.1 / 140.3)
+  roll                              47.3 (15.6 / 108.1)      51.3 (18.6 / 112.7)      65.9 (30.1 / 129.2)      56.4 (22.6 / 118.3)      75.4 (36.2 / 140.9)
+  roll+E                            46.7 (15.3 / 106.8)      50.7 (18.3 / 111.5)      65.3 (29.6 / 128.1)      55.7 (22.3 / 116.7)      75.5 (36.4 / 141.4)
+  roll+mu                           45.1 (15.1 / 102.0)      49.0 (18.0 / 106.2)      62.5 (28.9 / 121.2)      53.9 (21.9 / 111.8)      75.6 (37.8 / 138.4)
+  roll+mu+E                         44.3 (14.7 / 100.9)      48.4 (17.7 / 105.4)      62.3 (28.8 / 121.1)      53.2 (21.6 / 110.6)      74.7 (37.1 / 137.8)
+  slip                               37.8 (11.7 / 92.5)       41.9 (14.2 / 97.9)      55.4 (24.0 / 113.6)      45.8 (17.3 / 102.4)      68.4 (32.9 / 129.5)
+  slip+E                             36.5 (11.2 / 90.0)       40.3 (13.7 / 95.0)      54.1 (23.4 / 111.6)       44.0 (16.5 / 99.1)      67.9 (32.8 / 128.3)
+  slip+mu                            32.0 (10.9 / 73.9)       34.8 (12.5 / 78.7)       46.8 (20.9 / 93.2)       38.7 (15.4 / 82.8)      69.4 (36.0 / 125.9)
+  slip+mu+E                          29.9 (10.1 / 69.4)       32.9 (11.9 / 75.1)       45.2 (20.3 / 90.0)       36.8 (14.7 / 79.2)      68.1 (36.3 / 123.1)
+  gru                               78.8 (40.5 / 159.3)      80.7 (41.4 / 161.3)     106.6 (56.8 / 192.0)      90.0 (48.1 / 172.6)     100.7 (53.3 / 183.5)
+  gru+1500                          70.6 (31.8 / 140.9)      71.7 (32.4 / 142.6)      91.5 (47.1 / 168.2)      79.8 (39.8 / 152.7)      85.6 (42.4 / 158.5)
+  knet60                            48.5 (17.5 / 109.9)      51.3 (19.9 / 112.4)      65.4 (31.1 / 128.5)      58.6 (25.2 / 121.9)      72.2 (34.7 / 138.3)
+  knet                              47.2 (17.2 / 107.4)      51.2 (19.9 / 112.4)      65.4 (31.1 / 128.5)      58.1 (25.0 / 121.1)      72.7 (36.1 / 137.3)
+
+  learned on B, tested on D: 422 launches, ideal: 410 scored, noise: 410 scored, all_real: 409 scored, all_plane: 409 scored, dropout_silent_noisy: 410 scored
+  method                                          ideal                    noise                 all_real                all_plane     dropout_silent_noisy
+  cv                               279.8 (78.5 / 703.7)     295.7 (88.3 / 728.0)    363.5 (134.4 / 821.5)    333.5 (115.6 / 776.0)    328.6 (107.9 / 780.3)
+  imm                                40.1 (12.6 / 96.8)      44.4 (15.7 / 102.3)      58.8 (26.0 / 120.1)      49.0 (19.1 / 107.4)      67.9 (33.5 / 130.2)
+  imm+mu                             37.2 (12.0 / 87.6)       41.6 (14.8 / 94.8)      53.9 (24.2 / 109.2)       43.8 (17.2 / 94.2)      68.2 (34.3 / 128.6)
+  roll                               41.0 (12.6 / 98.9)      45.9 (16.1 / 104.7)      60.5 (27.3 / 121.9)      50.4 (19.4 / 109.9)      68.1 (33.6 / 130.5)
+  roll+E                             39.6 (12.2 / 94.7)      44.6 (15.7 / 100.6)      58.8 (26.6 / 117.5)      48.7 (18.9 / 105.0)      67.2 (33.6 / 127.2)
+  roll+mu                            38.4 (12.0 / 92.0)       43.1 (15.2 / 97.7)      56.2 (25.6 / 112.7)      47.2 (18.4 / 102.3)      68.4 (34.6 / 128.9)
+  roll+mu+E                          37.0 (11.6 / 88.4)       41.7 (14.9 / 94.0)      54.7 (25.2 / 109.1)       45.5 (17.9 / 98.2)      67.3 (34.1 / 126.2)
+  slip                               37.8 (11.1 / 94.2)      42.3 (14.1 / 100.1)      56.1 (24.2 / 116.4)      46.7 (17.2 / 105.3)      65.8 (31.9 / 128.9)
+  slip+E                             36.5 (10.7 / 90.3)       40.8 (13.6 / 95.6)      54.7 (23.7 / 112.3)      45.0 (16.7 / 100.4)      66.1 (32.2 / 128.5)
+  slip+mu                            33.7 (10.8 / 79.5)       36.5 (12.9 / 82.6)       47.9 (21.3 / 96.7)       40.5 (15.8 / 87.3)      65.0 (32.6 / 124.0)
+  slip+mu+E                           31.1 (9.9 / 72.7)       34.9 (12.4 / 78.0)       46.2 (20.7 / 92.0)       38.5 (15.1 / 81.9)      65.4 (33.9 / 122.0)
+  gru                               64.4 (35.3 / 134.6)      65.9 (36.1 / 136.1)      92.3 (50.7 / 169.2)      75.4 (42.3 / 147.2)      88.1 (49.4 / 160.9)
+  gru+1500                          59.9 (27.6 / 123.4)      60.8 (28.1 / 124.6)      81.1 (42.3 / 151.4)      69.0 (34.8 / 134.2)      75.2 (39.0 / 141.5)
+  knet60                            42.9 (14.8 / 100.6)      47.0 (17.8 / 105.2)      61.7 (28.8 / 123.4)      52.1 (21.5 / 111.5)      68.8 (33.4 / 133.6)
+  knet                               42.0 (14.5 / 99.1)      47.1 (17.9 / 105.4)      61.7 (28.8 / 123.7)      52.0 (21.6 / 111.3)      66.4 (34.1 / 129.4)
+
+  learned on B, tested on A: 500 launches, ideal: 479 scored, noise: 479 scored, all_real: 477 scored, all_plane: 477 scored, dropout_silent_noisy: 479 scored
+  method                                          ideal                    noise                 all_real                all_plane     dropout_silent_noisy
+  cv                             416.2 (113.1 / 1047.6)   433.7 (123.8 / 1072.7)   531.2 (190.1 / 1198.0)   492.7 (164.6 / 1146.3)   496.3 (161.6 / 1166.7)
+  imm                               75.8 (20.4 / 188.1)      83.0 (24.0 / 198.0)     108.5 (41.3 / 227.8)      93.8 (31.3 / 210.1)     128.9 (58.1 / 248.2)
+  imm+mu                            61.6 (18.2 / 145.9)      69.6 (21.0 / 162.6)      90.3 (35.7 / 185.9)      68.4 (24.5 / 147.6)     123.3 (56.9 / 234.0)
+  roll                              74.4 (20.7 / 184.1)      81.6 (24.9 / 193.3)     111.9 (45.1 / 227.2)      91.5 (31.3 / 204.5)     127.1 (57.5 / 244.1)
+  roll+E                            68.1 (18.9 / 169.9)      74.5 (22.6 / 178.0)     102.1 (40.6 / 209.2)      84.3 (28.9 / 189.1)     120.6 (55.4 / 230.2)
+  roll+mu                           64.8 (18.8 / 157.5)      70.2 (21.9 / 165.7)      99.8 (40.9 / 202.8)      80.0 (28.3 / 176.4)     128.0 (59.9 / 240.8)
+  roll+mu+E                         59.0 (17.2 / 143.7)      63.7 (19.9 / 150.3)      91.2 (37.4 / 185.0)      73.1 (26.0 / 161.4)     120.4 (57.3 / 224.5)
+  slip                              88.6 (24.3 / 212.4)      96.5 (29.0 / 223.0)     122.7 (48.3 / 249.6)     107.5 (37.3 / 233.5)     139.6 (61.9 / 268.4)
+  slip+E                            85.6 (23.6 / 205.3)      92.6 (28.4 / 212.8)     117.9 (46.9 / 239.2)     103.4 (36.3 / 223.8)     136.0 (61.1 / 260.9)
+  slip+mu                           77.0 (23.2 / 174.3)      84.8 (27.7 / 187.8)     108.4 (45.5 / 211.9)      93.3 (34.9 / 193.2)     133.5 (62.4 / 250.2)
+  slip+mu+E                         71.4 (21.6 / 161.3)      81.4 (27.4 / 177.6)     103.6 (44.6 / 200.9)      89.4 (34.1 / 182.4)     129.5 (63.6 / 237.2)
+  gru                              131.1 (58.7 / 264.5)     132.2 (59.4 / 265.3)     163.4 (81.5 / 297.0)     151.1 (73.9 / 284.7)     160.8 (80.9 / 292.7)
+  gru+1500                         123.2 (48.6 / 251.7)     124.1 (49.1 / 252.5)     149.2 (69.6 / 279.8)     140.3 (63.6 / 270.7)     143.4 (66.5 / 271.5)
+  knet60                            83.9 (27.1 / 192.3)      90.4 (31.2 / 200.2)     116.9 (50.1 / 229.8)     101.0 (39.1 / 211.0)     122.6 (55.9 / 236.1)
+  knet                              84.3 (27.5 / 192.6)      91.8 (32.0 / 202.0)     117.4 (50.4 / 230.7)     101.7 (39.5 / 211.2)     129.0 (59.6 / 243.2)
+
+  learned on C, tested on C: 500 launches, ideal: 487 scored, noise: 487 scored, all_real: 484 scored, all_plane: 484 scored, dropout_silent_noisy: 487 scored
+  method                                          ideal                    noise                 all_real                all_plane     dropout_silent_noisy
+  cv                               315.6 (90.2 / 767.7)    332.0 (100.5 / 792.2)    406.0 (152.6 / 894.1)    373.6 (131.5 / 845.6)    376.7 (127.2 / 863.9)
+  imm                               46.0 (15.1 / 102.3)      49.3 (17.9 / 106.2)      64.3 (29.6 / 123.3)      56.2 (23.4 / 113.8)      83.6 (42.3 / 146.9)
+  imm+mu                             44.3 (14.4 / 96.7)      47.6 (17.5 / 100.6)      62.3 (29.3 / 117.4)      54.3 (22.8 / 107.5)      82.5 (42.1 / 143.3)
+  roll                              49.6 (15.3 / 107.8)      53.8 (18.7 / 112.4)      69.6 (32.1 / 128.9)      59.9 (24.3 / 118.3)      84.4 (43.1 / 147.4)
+  roll+E                            49.6 (15.4 / 108.1)      53.8 (18.7 / 112.4)      69.7 (32.0 / 129.3)      59.9 (24.3 / 118.3)      84.5 (42.8 / 147.8)
+  roll+mu                           48.3 (14.9 / 104.7)      52.3 (18.2 / 108.8)      68.1 (31.6 / 125.2)      58.7 (24.1 / 115.2)      84.7 (43.7 / 146.8)
+  roll+mu+E                         48.2 (14.9 / 104.6)      52.3 (18.2 / 108.9)      68.1 (31.6 / 125.2)      58.7 (24.1 / 115.3)      84.4 (42.9 / 147.0)
+  slip                               38.4 (11.9 / 90.7)       42.4 (14.8 / 95.8)      56.9 (25.7 / 113.0)      48.5 (19.7 / 103.5)      76.0 (39.7 / 137.1)
+  slip+E                             38.4 (11.9 / 90.7)       42.5 (14.8 / 96.0)      57.2 (25.9 / 113.2)      48.5 (19.6 / 103.4)      75.9 (39.4 / 137.0)
+  slip+mu                            33.4 (11.4 / 75.0)       36.7 (13.5 / 78.8)       49.6 (23.1 / 95.4)       42.5 (18.3 / 86.4)      75.2 (40.9 / 131.0)
+  slip+mu+E                          33.1 (11.4 / 74.2)       36.6 (13.5 / 78.6)       49.4 (23.1 / 95.2)       42.4 (18.2 / 86.4)      75.9 (41.9 / 131.5)
+  gru                               76.9 (40.0 / 151.3)      78.8 (41.0 / 153.1)     110.6 (61.1 / 190.6)      91.9 (51.2 / 168.5)     106.3 (58.6 / 184.3)
+  knet60                            51.9 (18.3 / 118.5)      57.3 (21.6 / 125.3)      76.0 (36.8 / 146.3)      65.8 (28.8 / 135.7)      83.5 (41.5 / 152.8)
+  knet                              51.2 (19.8 / 115.7)      55.7 (22.5 / 121.2)      73.5 (36.1 / 142.6)      63.6 (29.1 / 131.1)      81.6 (41.0 / 150.1)
+
+  learned on A, tested on A: 500 launches, ideal: 479 scored, noise: 479 scored, all_real: 477 scored, all_plane: 477 scored, dropout_silent_noisy: 479 scored
+  method                                          ideal                    noise                 all_real                all_plane     dropout_silent_noisy
+  cv                             416.5 (113.4 / 1048.4)   432.4 (123.1 / 1071.2)   527.2 (187.2 / 1194.2)   491.9 (164.1 / 1145.5)   497.2 (161.1 / 1170.9)
+  imm                               43.4 (15.6 / 130.7)      52.3 (17.2 / 141.5)      73.7 (29.6 / 168.6)      57.5 (21.0 / 147.7)     105.9 (51.4 / 204.6)
+  imm+mu                             35.4 (11.1 / 85.5)       39.1 (12.5 / 94.6)      56.7 (24.4 / 120.8)       43.2 (15.7 / 99.5)      93.5 (47.5 / 172.5)
+  roll                              55.2 (15.2 / 145.7)      60.1 (18.2 / 154.5)      80.1 (31.6 / 178.4)      67.8 (22.9 / 163.9)     106.2 (52.0 / 204.6)
+  roll+E                            50.5 (13.8 / 135.0)      54.8 (16.4 / 141.0)      74.2 (29.4 / 164.4)      62.1 (20.9 / 151.1)     101.5 (50.7 / 193.5)
+  roll+mu                            35.7 (11.3 / 85.9)       39.1 (12.6 / 94.5)      56.8 (24.4 / 120.9)      44.7 (16.7 / 101.2)     101.8 (55.9 / 182.8)
+  roll+mu+E                           24.5 (8.0 / 56.4)        29.3 (9.9 / 67.4)       47.6 (20.8 / 98.1)       33.3 (12.7 / 72.3)      96.2 (55.5 / 165.2)
+  slip                              59.1 (16.1 / 155.1)      64.3 (19.3 / 162.8)      85.0 (33.9 / 186.6)      72.0 (24.4 / 172.9)     109.8 (52.7 / 211.0)
+  slip+E                            54.7 (14.5 / 146.4)      59.3 (17.7 / 151.0)      79.4 (31.6 / 173.8)      67.6 (22.7 / 163.1)     106.8 (51.6 / 203.6)
+  slip+mu                           54.8 (15.2 / 145.0)      60.6 (18.3 / 153.3)      79.5 (32.2 / 175.1)      67.5 (22.8 / 161.3)     109.3 (55.0 / 202.6)
+  slip+mu+E                         49.7 (13.4 / 132.0)      55.3 (16.7 / 140.4)      76.3 (30.9 / 167.6)      63.1 (21.2 / 153.2)     106.6 (55.6 / 200.2)
+  gru                              116.9 (54.8 / 238.2)     119.9 (56.4 / 240.6)     162.7 (83.7 / 288.9)     136.9 (68.9 / 259.6)     156.4 (80.4 / 279.1)
+  gru+1500                          99.1 (43.0 / 195.4)     100.1 (43.7 / 196.9)     126.0 (63.1 / 230.2)     112.4 (55.0 / 212.4)     123.4 (61.7 / 225.2)
+  knet60                            55.3 (15.2 / 147.1)      61.1 (18.7 / 156.1)      79.7 (31.9 / 178.6)      70.1 (24.4 / 166.9)      92.7 (43.6 / 189.2)
+  knet                              54.3 (14.9 / 144.8)      59.8 (18.7 / 153.2)      79.6 (32.1 / 178.1)      68.9 (24.3 / 164.5)      87.2 (39.6 / 183.4)
+
+########## TEST OF THE CONSTANT SLIP, corrected programs, published constants; the unchanged statistics program of the test
+
+500 launches of C, learned on B, 0.5 s ahead
+PRIMARY TEST: CONFIRMED
+   realistic camera: ours 51.8 mm, constant slip 59.6 mm, difference -7.7 mm [-9.8, -6.1], better in 371 of 486 launches, p = 1.0e-40
+
+SECONDARY TESTS (Holm over 6)
+   confirmed (corrected p = 2.5e-22) ideal, against the constant slip: -5.0 mm [-6.0, -4.0], better in 331 of 488 launches, p = 1.3e-22
+   confirmed (corrected p = 5.4e-35) noise, against the constant slip: -5.7 mm [-6.8, -4.7], better in 361 of 488 launches, p = 9.0e-36
+   confirmed (corrected p = 1.0e-28) all_plane, against the constant slip: -6.8 mm [-8.7, -5.3], better in 346 of 486 launches, p = 2.5e-29
+   confirmed (corrected p = 4.3e-27) dropout_silent_noisy, against the constant slip: -6.5 mm [-8.9, -4.6], better in 351 of 488 launches, p = 1.4e-27
+   confirmed (corrected p = 8.2e-30) all_real, against the filter that forgets the spin: -7.9 mm [-9.3, -6.4], better in 357 of 486 launches, p = 1.6e-30
+   confirmed (corrected p = 7.2e-11) all_real, only forecasts for which the ball slid at a later bounce, against the constant slip: -28.6 mm [-39.9, -19.7], better in 65 of 79 launches, p = 7.2e-11
+
+ALWAYS REPORTED: mean error in mm, 0.2 / 0.5 / 1.0 s ahead
+   all_real: ours 23.8 / 51.8 / 100.0; rolling 33.7 / 70.8 / 130.0; rolling_mu 33.7 / 70.8 / 130.0; imm 32.0 / 68.7 / 128.9; constant 27.1 / 59.6 / 115.0; forgets 28.1 / 59.7 / 110.7; learned_share 23.7 / 51.6 / 99.6; assumed 26.4 / 58.7 / 114.8
+   ideal: ours 12.9 / 39.2 / 87.6; rolling 17.5 / 52.9 / 112.9; rolling_mu 17.3 / 52.1 / 110.7; imm 16.9 / 50.6 / 108.2; constant 14.4 / 44.1 / 99.0; forgets 15.0 / 44.6 / 95.4; learned_share 12.8 / 38.2 / 84.3
+   noise: ours 14.8 / 40.4 / 86.4; rolling 20.6 / 56.2 / 115.6; rolling_mu 20.6 / 56.2 / 115.6; imm 19.9 / 54.3 / 113.7; constant 16.5 / 46.1 / 98.9; forgets 17.3 / 46.7 / 96.4; learned_share 14.7 / 40.3 / 86.4
+   all_plane: ours 20.1 / 48.1 / 97.3; rolling 26.3 / 62.3 / 120.7; rolling_mu 26.3 / 62.3 / 120.7; imm 25.2 / 60.1 / 116.3; constant 22.9 / 54.9 / 111.2; forgets 23.1 / 53.7 / 103.9; learned_share 20.0 / 47.7 / 96.7
+   dropout_silent_noisy: ours 39.4 / 75.6 / 134.3; rolling 43.4 / 85.0 / 147.7; rolling_mu 45.9 / 87.0 / 148.7; imm 44.9 / 86.8 / 150.2; constant 42.4 / 82.1 / 145.2; forgets 43.1 / 82.3 / 142.5; learned_share 40.1 / 76.6 / 135.4
+
+Share of the lead over the rolling filter (+mu) that is lost, 0.5 s ahead (95 % interval over launches)
+   all_real, constant: 41 % [33, 51]
+   all_real, forgets: 42 % [36, 46]
+   ideal, constant: 39 % [32, 45]
+   ideal, forgets: 42 % [35, 50]
+   noise, constant: 36 % [30, 43]
+   noise, forgets: 40 % [35, 45]
+   all_plane, constant: 48 % [38, 60]
+   all_plane, forgets: 40 % [32, 47]
+   dropout_silent_noisy, constant: 57 % [41, 80]
+   dropout_silent_noisy, forgets: 59 % [44, 78]
+
+Where the difference arises (realistic camera, error of a launch over the forecasts of one class)
+   no bounce matters: 1432 forecasts, ours 42.6, constant 42.8, forgets 43.2, rolling 48.7 mm; ours - constant -0.2 mm [-0.8, +0.5], better in 93 of 173 launches, p = 1.4e-01
+   the ball rolled at every bounce that matters: 8077 forecasts, ours 44.0, constant 50.3, forgets 55.7, rolling 65.1 mm; ours - constant -6.3 mm [-7.5, -5.2], better in 297 of 348 launches, p = 5.1e-37
+   it slid, but only at the first bounce: 839 forecasts, ours 94.2, constant 110.3, forgets 103.4, rolling 125.4 mm; ours - constant -16.0 mm [-23.4, -9.7], better in 53 of 71 launches, p = 3.5e-07
+   it slid at a later bounce: 1731 forecasts, ours 95.0, constant 123.6, forgets 103.6, rolling 125.3 mm; ours - constant -28.6 mm [-39.9, -19.7], better in 65 of 79 launches, p = 7.2e-11
+
+Other comparisons (described, not tested)
+   ours - rolling, all_real: -18.9 mm [-20.9, -16.9], better in 400 of 486 launches, p = 3.7e-52
+   constant - rolling, all_real: -11.2 mm [-13.3, -8.8], better in 373 of 486 launches, p = 2.3e-35
+   ours - learned_share, all_real: +0.2 mm [+0.1, +0.3], better in 203 of 486 launches, p = 1.0e+00
+   ours - rolling, ideal: -13.7 mm [-15.5, -12.0], better in 409 of 488 launches, p = 2.9e-45
+   constant - rolling, ideal: -8.7 mm [-10.1, -7.3], better in 381 of 488 launches, p = 1.4e-33
+   ours - learned_share, ideal: +1.0 mm [+0.7, +1.3], better in 166 of 488 launches, p = 1.0e+00
+   ours - rolling, noise: -15.8 mm [-17.4, -14.3], better in 426 of 488 launches, p = 3.0e-55
+   constant - rolling, noise: -10.1 mm [-11.5, -8.6], better in 397 of 488 launches, p = 8.9e-38
+   ours - learned_share, noise: +0.0 mm [-0.1, +0.2], better in 207 of 488 launches, p = 9.9e-01
+   ours - rolling, all_plane: -14.2 mm [-16.0, -12.4], better in 401 of 486 launches, p = 1.3e-43
+   constant - rolling, all_plane: -7.4 mm [-9.2, -5.4], better in 367 of 486 launches, p = 5.0e-24
+   ours - learned_share, all_plane: +0.3 mm [+0.1, +0.7], better in 187 of 486 launches, p = 1.0e+00
+   ours - rolling, dropout_silent_noisy: -9.4 mm [-11.8, -6.9], better in 389 of 488 launches, p = 4.8e-32
+   constant - rolling, dropout_silent_noisy: -2.9 mm [-5.6, +0.2], better in 354 of 488 launches, p = 1.8e-18
+   ours - learned_share, dropout_silent_noisy: -1.0 mm [-2.4, -0.2], better in 266 of 488 launches, p = 4.1e-03
+   ours - assumed, all_real: -6.9 mm [-8.4, -5.4], better in 326 of 486 launches, p = 4.0e-25
+
+########## COMPARISONS THAT COUNT (published / corrected programs / learned again)
+   final test, C, realistic camera: ours - rolling (primary): published -19.0 [-20.9, -17.0] better; corrected -19.0 [-21.0, -17.1] better; learned again -19.0 [-21.0, -17.1] better
+   final test, C, ideal: ours - rolling: published -13.5 [-15.3, -11.7] better; corrected -13.5 [-15.4, -11.8] better
+   final test, C, noise: ours - rolling: published -14.9 [-16.4, -13.4] better; corrected -15.0 [-16.5, -13.4] better
+   final test, C, all_plane: ours - rolling: published -14.8 [-16.6, -12.9] better; corrected -14.9 [-16.7, -13.0] better
+   final test, C, dropout_silent_noisy: ours - rolling: published -8.7 [-11.4, -5.5] better; corrected -8.7 [-11.4, -5.5] better
+   final test, C, all_real, against KalmanNet: ours - KalmanNet: published -21.2 [-24.0, -18.3] better; corrected -21.1 [-23.9, -18.3] better; learned again -21.0 [-23.9, -18.2] better
+   final test, B, all_real: ours - rolling: published -15.6 [-17.6, -13.7] better; corrected -15.7 [-17.7, -13.8] better; learned again -15.5 [-17.7, -13.2] better
+   final test, D, all_real: ours - rolling: published -8.2 [-9.5, -6.8] better; corrected -8.3 [-9.6, -6.9] better; learned again -8.2 [-9.6, -6.8] better
+   constant-slip test, C, realistic camera: ours - constant (primary): published -7.7 [-9.7, -6.1] better; corrected -7.7 [-9.8, -6.1] better; learned again -8.2 [-10.2, -6.5] better
+   constant-slip test, ideal, against the constant slip: published -5.0 [-6.0, -4.0] better; corrected -5.0 [-6.0, -4.0] better
+   constant-slip test, noise, against the constant slip: published -5.7 [-6.8, -4.7] better; corrected -5.7 [-6.8, -4.7] better
+   constant-slip test, all_plane, against the constant slip: published -6.8 [-8.6, -5.3] better; corrected -6.8 [-8.7, -5.3] better
+   constant-slip test, dropout_silent_noisy, against the constant slip: published -6.5 [-8.8, -4.6] better; corrected -6.5 [-8.9, -4.6] better
+   constant-slip test, all_real, against the filter that forgets the spin: published -7.8 [-9.3, -6.4] better; corrected -7.9 [-9.3, -6.4] better; learned again -7.5 [-8.9, -6.0] better
+   constant-slip test, all_real, only forecasts for which the ball slid at a later bounce, against the constant slip: published -28.4 [-39.7, -19.6] better; corrected -28.6 [-39.9, -19.7] better; learned again -27.7 [-38.5, -19.1] better
+largest change of a mean 0.5 s ahead in the final test (corrected programs, published constants): (0.13667143466574316, 'B_C dropout_silent_noisy', 'roll+mu', 88.79059122391097, 88.92726265857671)
+mean errors, realistic camera: published / corrected / learned again:
+   final test, C: rolling 73.67 / 73.72 / 73.84, imm 71.16 / 71.21 / 70.96, forgets 62.24 / 62.27 / 61.87, constant 61.81 / 61.81 / 62.36, ours 54.69 / 54.73 / 54.81
+   final test, B: rolling 62.50 / 62.54 / 62.57, imm 60.31 / 60.35 / 60.26, forgets 56.06 / 56.03 / 55.82, constant 50.87 / 50.82 / 51.53, ours 46.89 / 46.83 / 47.08
+   final test, D: rolling 56.10 / 56.19 / 56.24, imm 53.90 / 53.92 / 53.71, forgets 50.26 / 50.31 / 50.18, constant 48.40 / 48.41 / 48.67, ours 47.95 / 47.93 / 48.04
+   constant-slip test, C: rolling 70.73 / 70.76 / 70.85, imm 68.67 / 68.67 / 68.44, forgets 59.63 / 59.69 / 59.35, constant 59.48 / 59.56 / 60.02, ours 51.80 / 51.82 / 51.87
+
+##########
+33 comparisons, 58 repetitions with corrected programs; answers that changed: 0 []
+reading rules of the sweep, learned again: {'2026, all': [True, True], '2026, after': [True, True], '2025, all': [True, True], '2025, after': [True, True]}

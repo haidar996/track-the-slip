@@ -2,26 +2,45 @@
 
 Code, learned constants, locked rules and results of the paper
 
-> Haidar Saad and Alaa Hussein, *Track the slip: forecasting rolling balls after wall bounces with a slip-aware Kalman
-> filter*, Manara University, Lattakia, Syria. Manuscript, 2026.
+> Haidar Saad and Alaa Hussein, *Track the slip: what a robot must know to forecast a rolling ball after a wall bounce*,
+> Manara University, Lattakia, Syria. Manuscript, 2026.
 
-A rolling ball has only one possible horizontal spin. The filter uses this fact, carries the spin through a wall bounce
-and predicts how the ball slides afterwards. It needs positions only.
+A ball that rolls to a wall still has its old spin after the bounce. It slides, slows down and rolls again. A camera sees
+only positions. The paper compares ways to forecast this motion: filters that ignore the slide, filters that let the ball
+slide by a wrong, a learned or a calculated amount, a curve fit, and neural networks. The calculated slip is our filter: a
+rolling ball has only one possible horizontal spin, so the filter knows the spin before the bounce and carries it through
+the bounce with a friction law.
 
-| Mean error 0.5 s ahead | Rolling filter | Slip filter |
+| Mean error 0.5 s ahead | Rolling filter | Slip filter (ours) |
 |---|---|---|
-| Simulation (MuJoCo, realistic camera) | 73.7 mm | **54.7 mm** |
-| Real golf balls, RoboCup 2026, 242 wall hits | 84.1 mm | **74.7 mm** |
-| Real golf balls, RoboCup 2025, 281 wall hits | 94.0 mm | **65.3 mm** |
+| Simulation (MuJoCo, realistic camera), locked test | 73.7 mm | **54.7 mm** |
+| Real golf balls, RoboCup 2026, 242 wall hits, locked test | 84.1 mm | **74.7 mm** |
+| Real golf balls, RoboCup 2025, 281 wall hits, locked test | 94.0 mm | **65.3 mm** |
+
+## What counts is the slip right after the bounce
+
+The same real hits, five filters that learned on the same hits (mean error 0.5 s ahead). Under locked rules only the rolling
+filter, the slip filter and an IMM were compared; the other rows are analyses after the tests.
+
+| Filter | Slip away from the wall right after the bounce | 2026 | 2025 |
+|---|---|---|---|
+| Rolling | none | 84.1 mm | 94.0 mm |
+| IMM | the ball slides, but the amount is not known | 82.7 mm | 90.9 mm |
+| Forgets the spin | 1 times the new speed (and as much along the wall) | 81.5 mm | 87.5 mm |
+| Constant slip, learned | 1.43 (2026) and 1.88 times (2025) | 75.5 mm | 64.9 mm |
+| Slip filter (ours) | calculated; 1.49 and 1.75 times for a head-on hit | 74.7 mm | 65.3 mm |
+
+If the slip is fixed at 12 values and all other constants are learned again, too little and too much slip are both worse. The
+error is lowest at about 1.5 times the new speed in 2026 and at 2 times in 2025 (`docs/slip_sweep_results.md`).
 
 ## What the results do not show
 
-- **The real balls do not show that a filter needs the memory of the spin.** They all rolled before the wall. There a
-  filter that slides after a bounce with a learned constant slip is as accurate (75.5 mm in 2026, 64.9 mm in 2025).
-  In simulation the memory helps. A locked test with 500 new launches confirmed this: 51.8 mm with the memory, 59.5 mm with
-  the constant slip (difference -7.7 mm, 95 % interval -9.7 to -6.1, better in 370 of 486 launches). About half of the
-  difference comes from balls that meet a second wall before they roll again. The rules of this test were uploaded before the
-  launches could exist: `docs/constant_slip_test_design.md`, `docs/constant_slip_test_results.md`, `LOCKS.md`.
+- **The real balls do not show that a filter needs the memory of the spin.** They all rolled before the wall, and there a
+  learned constant slip is as accurate. In simulation the memory helps. A locked test with 500 new launches confirmed this:
+  51.8 mm with the memory, 59.5 mm with the constant slip (difference -7.7 mm, 95 % interval -9.7 to -6.1, better in 370 of
+  486 launches). About half of the difference comes from balls that meet a second wall before they roll again. The rules of
+  this test were uploaded before the launches could exist: `docs/constant_slip_test_design.md`,
+  `docs/constant_slip_test_results.md`, `LOCKS.md`.
 - **Right after a bounce, a curve fit is more accurate.** The software of the RoboCup team TIGERs Mannheim fits a sliding and
   rolling path to the positions after a contact with a robot. We moved this idea to walls. From the fifth image after the hit
   on, and if the time of the hit is known, its error is 54.5 against 65.5 mm (2026) and 38.3 against 48.9 mm (2025). It
@@ -34,6 +53,27 @@ and predicts how the ball slides afterwards. It needs positions only.
   slide, and constants learned in simulation do not transfer to real balls.
 
 The paper reports these and the other limits.
+
+## A small error in the filter programs
+
+The slip filter, the rolling filter, the IMM and all their variants contain an error. We found it on 30 December 2026, after
+all tests. A measurement can put the estimate behind a wall while the ball hardly moves towards this wall. The program then
+calculates a time since the impact of seconds instead of milliseconds and shifts the ball along the wall, in rare cases by
+metres. The programs here stay as they were tested, and the paper reports their numbers.
+
+**If you want to use the filter, apply the correction (one line):**
+
+```bash
+patch -p1 < docs/impact_time.patch
+```
+
+It also corrects the IMM filter, which uses the same file. The copies of `slipkf_core.cpp` under `experiments/` contain the
+same line.
+
+We repeated the tests with corrected programs, first with the same constants and then with constants learned again. The mean
+errors 0.5 s ahead change by at most 0.5 mm in the first case and 0.7 mm in the second, and none of 33 comparisons changes its
+answer. The two catching tests and the networks on top of a filter were not repeated. Details:
+`docs/known_error_impact_time.md`, `docs/corrected_programs_results.md`.
 
 ## Where things are
 
@@ -51,6 +91,9 @@ The paper reports these and the other limits.
 | `experiments/review_6_2026-12-28/` | review of all results: headline numbers calculated again with other programs, time of the gain, angle of the hit, clock of the camera |
 | `experiments/constant_slip_test/` | locked test in simulation: memory of the spin against a learned constant slip |
 | `experiments/review_7_2026-12-29/` | comparison with the closest idea (path fit) and with a learned uncertainty for the place of the wall; a second program that checks it |
+| `experiments/all_methods_2026-12-29/` | all methods side by side on the same real hits |
+| `experiments/slip_sweep_2026-12-29/` | filter with the slip fixed at 12 values |
+| `experiments/crossing_time_2026-12-30/`, `experiments/corrected_programs_2026-12-30/` | the known error in the filter programs, and all comparisons again with corrected programs |
 | `experiments/corner_balls/` | rules and program for reading further public matches, to test the spin memory on balls that meet two walls (not run yet) |
 | `experiments/planner_2026-12-25/`, `experiments/catch_2/` | the two catching tests |
 | `docs/` | rules, amendments, checksums and results of the tests; results on the development launches (`step4` to `step6`) |
@@ -77,8 +120,8 @@ python3 example.py      # a ball rolls to a wall and back; the filter forecasts 
 - **The meshes of the robot arm** and the compiled libraries.
 - **The simulated launches.** The programs make them again.
 - **The manuscript.** `paper/check_numbers.py` needs it and therefore does not run from this repository alone.
-  `paper/make_tables.py` and four of the seven figures do; the figures `idea`, `matches` and `when` also need the motion of
-  single hits, which we count as a part of the logs.
+  `paper/make_tables.py` and four of the seven figures of `paper/make_figures.py` do (`tests`, `amount`, `hops`, `factors`);
+  the figures `idea`, `matches` and `when` also need the motion of single hits.
 - **Internal notes.** Some programs and documents name notes of our working repository that are not copied here.
 
 Locked programs are unchanged, so that their checksums still hold. Some of them contain absolute paths of our computer.

@@ -1,0 +1,642 @@
+{
+ "2026": {
+  "hits": 242,
+  "matches": 17,
+  "mean": {
+   "rolling": [
+    33.79047537707496,
+    84.09067011520712,
+    150.70270276152445
+   ],
+   "imm": [
+    33.267632865601016,
+    82.67218828903357,
+    150.84497301414075
+   ],
+   "forgets": [
+    33.009158911267356,
+    81.48003389812611,
+    148.4170402020696
+   ],
+   "constant": [
+    31.205038524322944,
+    75.54588136209811,
+    142.2240373877212
+   ],
+   "ours": [
+    30.85607212852313,
+    74.66386392582224,
+    139.55785497097537
+   ],
+   "rolling, then fit": [
+    null,
+    76.09079726561498,
+    null
+   ],
+   "ours, then fit": [
+    null,
+    72.83216999090905,
+    null
+   ],
+   "extended": [
+    28.832163181405438,
+    71.81404623755489,
+    133.06564485534207
+   ],
+   "network on rolling, few": [
+    27.90854263305664,
+    69.87065887451172,
+    136.39639282226562
+   ],
+   "network on rolling, many": [
+    26.67255210876465,
+    67.95509338378906,
+    132.67489624023438
+   ],
+   "network on ours, few": [
+    26.956796646118164,
+    67.61724853515625,
+    135.96563720703125
+   ],
+   "network on ours, many": [
+    25.750574111938477,
+    65.32270050048828,
+    132.31304931640625
+   ]
+  },
+  "median": {
+   "rolling": 67.07326643850931,
+   "imm": 67.309157868092,
+   "forgets": 70.57177058044697,
+   "constant": 62.45811538056303,
+   "ours": 61.38128407893292,
+   "rolling, then fit": 63.55744153010912,
+   "ours, then fit": 61.42426595319375,
+   "extended": 60.78276871264022,
+   "network on rolling, few": 56.21051788330078,
+   "network on rolling, many": 52.42431640625,
+   "network on ours, few": 54.57683563232422,
+   "network on ours, many": 52.71859359741211
+  },
+  "against_rolling": {
+   "rolling": null,
+   "imm": {
+    "difference": -1.4184818261735421,
+    "low": -1.7592844425726386,
+    "high": -1.0083776825710942,
+    "hits_better": 188,
+    "hits": 242,
+    "matches_better": 16,
+    "matches": 17
+   },
+   "forgets": {
+    "difference": -2.6106362170809887,
+    "low": -4.242740278699997,
+    "high": -0.7869126442647704,
+    "hits_better": 142,
+    "hits": 242,
+    "matches_better": 14,
+    "matches": 17
+   },
+   "ours": {
+    "difference": -9.42680618938487,
+    "low": -11.88368286423495,
+    "high": -6.749743403945839,
+    "hits_better": 174,
+    "hits": 242,
+    "matches_better": 17,
+    "matches": 17
+   },
+   "constant": {
+    "difference": -8.544788753108996,
+    "low": -11.287797644727695,
+    "high": -5.883451274115524,
+    "hits_better": 183,
+    "hits": 242,
+    "matches_better": 16,
+    "matches": 17
+   },
+   "rolling, then fit": {
+    "difference": -7.999872849592134,
+    "low": -10.345979245127754,
+    "high": -5.819251585575287,
+    "hits_better": 181,
+    "hits": 242,
+    "matches_better": 17,
+    "matches": 17
+   },
+   "network on rolling, few": {
+    "difference": -14.220005140332413,
+    "low": -18.338630610890686,
+    "high": -10.427959535537909,
+    "hits_better": 192,
+    "hits": 242,
+    "matches_better": 17,
+    "matches": 17
+   },
+   "network on rolling, many": {
+    "difference": -16.135573472374006,
+    "low": -19.798884871720148,
+    "high": -12.81232892901865,
+    "hits_better": 192,
+    "hits": 242,
+    "matches_better": 17,
+    "matches": 17
+   },
+   "ours, then fit": {
+    "difference": -11.258500124298074,
+    "low": -13.637619024931407,
+    "high": -8.579497962109254,
+    "hits_better": 193,
+    "hits": 242,
+    "matches_better": 17,
+    "matches": 17
+   },
+   "extended": {
+    "difference": -12.27662387765222,
+    "low": -14.519732763611037,
+    "high": -10.14113439666889,
+    "hits_better": 172,
+    "hits": 242,
+    "matches_better": 17,
+    "matches": 17
+   },
+   "network on ours, few": {
+    "difference": -16.47341876237675,
+    "low": -19.304681252911788,
+    "high": -13.535312961926932,
+    "hits_better": 199,
+    "hits": 242,
+    "matches_better": 16,
+    "matches": 17
+   },
+   "network on ours, many": {
+    "difference": -18.76796978811416,
+    "low": -21.67939419288515,
+    "high": -15.665738572942631,
+    "hits_better": 199,
+    "hits": 242,
+    "matches_better": 16,
+    "matches": 17
+   }
+  },
+  "known_against": {
+   "ours - rolling": {
+    "difference": -9.42680618938487,
+    "low": -11.88368286423495,
+    "high": -6.749743403945839,
+    "hits_better": 174,
+    "hits": 242,
+    "matches_better": 17,
+    "matches": 17
+   },
+   "ours - imm": {
+    "difference": -8.00832436321133,
+    "low": -10.448774598093614,
+    "high": -5.391557177628177,
+    "hits_better": 169,
+    "hits": 242,
+    "matches_better": 16,
+    "matches": 17
+   },
+   "ours - forgets": {
+    "difference": -6.816169972303882,
+    "low": -8.524600946500238,
+    "high": -4.855850059847435,
+    "hits_better": 165,
+    "hits": 242,
+    "matches_better": 14,
+    "matches": 17
+   },
+   "constant - rolling": {
+    "difference": -8.544788753108996,
+    "low": -11.287797644727695,
+    "high": -5.883451274115524,
+    "hits_better": 183,
+    "hits": 242,
+    "matches_better": 16,
+    "matches": 17
+   },
+   "constant - imm": {
+    "difference": -7.126306926935454,
+    "low": -9.671158937526824,
+    "high": -4.67554254838266,
+    "hits_better": 177,
+    "hits": 242,
+    "matches_better": 16,
+    "matches": 17
+   },
+   "constant - forgets": {
+    "difference": -5.934152536028008,
+    "low": -7.716575179107521,
+    "high": -4.128198140196139,
+    "hits_better": 178,
+    "hits": 242,
+    "matches_better": 16,
+    "matches": 17
+   },
+   "rolling, then fit - rolling": {
+    "difference": -7.999872849592134,
+    "low": -10.345979245127754,
+    "high": -5.819251585575287,
+    "hits_better": 181,
+    "hits": 242,
+    "matches_better": 17,
+    "matches": 17
+   },
+   "rolling, then fit - imm": {
+    "difference": -6.581391023418592,
+    "low": -8.816337040894593,
+    "high": -4.5033573516036425,
+    "hits_better": 173,
+    "hits": 242,
+    "matches_better": 17,
+    "matches": 17
+   },
+   "rolling, then fit - forgets": {
+    "difference": -5.389236632511145,
+    "low": -7.3298681264948,
+    "high": -3.3140915094459853,
+    "hits_better": 166,
+    "hits": 242,
+    "matches_better": 14,
+    "matches": 17
+   },
+   "network on rolling, few - rolling": {
+    "difference": -14.220005140332413,
+    "low": -18.338630610890686,
+    "high": -10.427959535537909,
+    "hits_better": 192,
+    "hits": 242,
+    "matches_better": 17,
+    "matches": 17
+   },
+   "network on rolling, few - imm": {
+    "difference": -12.801523314158867,
+    "low": -16.756871065158066,
+    "high": -9.185018963702783,
+    "hits_better": 191,
+    "hits": 242,
+    "matches_better": 17,
+    "matches": 17
+   },
+   "network on rolling, few - forgets": {
+    "difference": -11.609368923251424,
+    "low": -15.914901371983296,
+    "high": -7.465829536080384,
+    "hits_better": 186,
+    "hits": 242,
+    "matches_better": 16,
+    "matches": 17
+   },
+   "network on rolling, many - rolling": {
+    "difference": -16.135573472374006,
+    "low": -19.798884871720148,
+    "high": -12.81232892901865,
+    "hits_better": 192,
+    "hits": 242,
+    "matches_better": 17,
+    "matches": 17
+   },
+   "network on rolling, many - imm": {
+    "difference": -14.71709164620046,
+    "low": -18.228731998618304,
+    "high": -11.546242568883871,
+    "hits_better": 194,
+    "hits": 242,
+    "matches_better": 17,
+    "matches": 17
+   },
+   "network on rolling, many - forgets": {
+    "difference": -13.524937255293015,
+    "low": -17.320632455331747,
+    "high": -10.012562912656005,
+    "hits_better": 197,
+    "hits": 242,
+    "matches_better": 16,
+    "matches": 17
+   }
+  },
+  "one_second": {}
+ },
+ "2025": {
+  "hits": 281,
+  "matches": 20,
+  "mean": {
+   "rolling": [
+    33.10231656310374,
+    94.04740225266272,
+    138.959467513296
+   ],
+   "imm": [
+    33.5925002589709,
+    90.86627231382727,
+    133.80292846241343
+   ],
+   "forgets": [
+    30.180622198934074,
+    87.48628307820732,
+    156.32210573223045
+   ],
+   "constant": [
+    24.934495004989756,
+    64.85561304408846,
+    121.07713502732094
+   ],
+   "ours": [
+    24.99815030220576,
+    65.26025137655976,
+    119.67632920324921
+   ],
+   "rolling, then fit": [
+    null,
+    72.03510584010871,
+    null
+   ],
+   "ours, then fit": [
+    null,
+    62.4609136272127,
+    null
+   ],
+   "extended": [
+    24.033197129570283,
+    62.97482421971483,
+    119.99971246835487
+   ],
+   "network on rolling, few": [
+    27.54258918762207,
+    83.84065246582031,
+    140.59783935546875
+   ],
+   "network on rolling, many": [
+    24.061922073364258,
+    64.15123748779297,
+    127.41323852539062
+   ],
+   "network on ours, few": [
+    25.598215103149414,
+    65.82623291015625,
+    128.6402130126953
+   ],
+   "network on ours, many": [
+    23.28285789489746,
+    61.695045471191406,
+    123.10955047607422
+   ]
+  },
+  "median": {
+   "rolling": 70.78022818900865,
+   "imm": 72.03807726594063,
+   "forgets": 72.92763459277913,
+   "constant": 46.157222801178705,
+   "ours": 46.909074877538416,
+   "rolling, then fit": 52.53951785464925,
+   "ours, then fit": 44.75616690632466,
+   "extended": 45.87501844240313,
+   "network on rolling, few": 50.50390625,
+   "network on rolling, many": 42.91751480102539,
+   "network on ours, few": 47.1980094909668,
+   "network on ours, many": 42.66971969604492
+  },
+  "against_rolling": {
+   "rolling": null,
+   "imm": {
+    "difference": -3.1811299388354524,
+    "low": -6.449357680698684,
+    "high": -0.1261217127040261,
+    "hits_better": 155,
+    "hits": 279,
+    "matches_better": 12,
+    "matches": 20
+   },
+   "forgets": {
+    "difference": -6.561119174455406,
+    "low": -9.882799428076526,
+    "high": -3.5896419754607694,
+    "hits_better": 177,
+    "hits": 279,
+    "matches_better": 17,
+    "matches": 20
+   },
+   "ours": {
+    "difference": -28.787150876102963,
+    "low": -34.141192709861976,
+    "high": -23.793002367948837,
+    "hits_better": 250,
+    "hits": 279,
+    "matches_better": 20,
+    "matches": 20
+   },
+   "constant": {
+    "difference": -29.19178920857427,
+    "low": -35.01770057918869,
+    "high": -23.360621101604902,
+    "hits_better": 246,
+    "hits": 279,
+    "matches_better": 20,
+    "matches": 20
+   },
+   "rolling, then fit": {
+    "difference": -22.012296412554008,
+    "low": -25.989550927685343,
+    "high": -18.000281463864415,
+    "hits_better": 238,
+    "hits": 279,
+    "matches_better": 20,
+    "matches": 20
+   },
+   "network on rolling, few": {
+    "difference": -10.20674774276628,
+    "low": -21.494417851232136,
+    "high": 1.4096704257843053,
+    "hits_better": 216,
+    "hits": 279,
+    "matches_better": 17,
+    "matches": 20
+   },
+   "network on rolling, many": {
+    "difference": -29.89616603301733,
+    "low": -34.717405871977384,
+    "high": -25.672220832674626,
+    "hits_better": 256,
+    "hits": 279,
+    "matches_better": 20,
+    "matches": 20
+   },
+   "ours, then fit": {
+    "difference": -31.586488625450038,
+    "low": -36.84370535209614,
+    "high": -26.2227672203355,
+    "hits_better": 255,
+    "hits": 279,
+    "matches_better": 20,
+    "matches": 20
+   },
+   "extended": {
+    "difference": -31.0725780329479,
+    "low": -36.86124352646076,
+    "high": -25.547692243159783,
+    "hits_better": 244,
+    "hits": 279,
+    "matches_better": 20,
+    "matches": 20
+   },
+   "network on ours, few": {
+    "difference": -28.221162393331262,
+    "low": -33.967924383154624,
+    "high": -22.913109860622995,
+    "hits_better": 249,
+    "hits": 279,
+    "matches_better": 20,
+    "matches": 20
+   },
+   "network on ours, many": {
+    "difference": -32.35234958276842,
+    "low": -37.261403194961595,
+    "high": -27.728765268293447,
+    "hits_better": 255,
+    "hits": 279,
+    "matches_better": 20,
+    "matches": 20
+   }
+  },
+  "known_against": {
+   "ours - rolling": {
+    "difference": -28.787150876102963,
+    "low": -34.141192709861976,
+    "high": -23.793002367948837,
+    "hits_better": 250,
+    "hits": 279,
+    "matches_better": 20,
+    "matches": 20
+   },
+   "ours - imm": {
+    "difference": -25.606020937267512,
+    "low": -30.466591361694466,
+    "high": -21.021557855978894,
+    "hits_better": 236,
+    "hits": 279,
+    "matches_better": 20,
+    "matches": 20
+   },
+   "ours - forgets": {
+    "difference": -22.226031701647557,
+    "low": -25.158119010611447,
+    "high": -18.980448234406403,
+    "hits_better": 240,
+    "hits": 279,
+    "matches_better": 20,
+    "matches": 20
+   },
+   "constant - rolling": {
+    "difference": -29.19178920857427,
+    "low": -35.01770057918869,
+    "high": -23.360621101604902,
+    "hits_better": 246,
+    "hits": 279,
+    "matches_better": 20,
+    "matches": 20
+   },
+   "constant - imm": {
+    "difference": -26.01065926973882,
+    "low": -31.07143482363072,
+    "high": -20.89840432103761,
+    "hits_better": 235,
+    "hits": 279,
+    "matches_better": 20,
+    "matches": 20
+   },
+   "constant - forgets": {
+    "difference": -22.630670034118864,
+    "low": -26.153915738102725,
+    "high": -18.416675953779627,
+    "hits_better": 240,
+    "hits": 279,
+    "matches_better": 20,
+    "matches": 20
+   },
+   "rolling, then fit - rolling": {
+    "difference": -22.012296412554008,
+    "low": -25.989550927685343,
+    "high": -18.000281463864415,
+    "hits_better": 238,
+    "hits": 279,
+    "matches_better": 20,
+    "matches": 20
+   },
+   "rolling, then fit - imm": {
+    "difference": -18.831166473718554,
+    "low": -22.491299531758685,
+    "high": -15.113562559464551,
+    "hits_better": 213,
+    "hits": 279,
+    "matches_better": 20,
+    "matches": 20
+   },
+   "rolling, then fit - forgets": {
+    "difference": -15.451177238098598,
+    "low": -18.551115653487333,
+    "high": -12.454958227465132,
+    "hits_better": 221,
+    "hits": 279,
+    "matches_better": 20,
+    "matches": 20
+   },
+   "network on rolling, few - rolling": {
+    "difference": -10.20674774276628,
+    "low": -21.494417851232136,
+    "high": 1.4096704257843053,
+    "hits_better": 216,
+    "hits": 279,
+    "matches_better": 17,
+    "matches": 20
+   },
+   "network on rolling, few - imm": {
+    "difference": -7.025617803930828,
+    "low": -17.617058041114085,
+    "high": 3.858782358781577,
+    "hits_better": 210,
+    "hits": 279,
+    "matches_better": 16,
+    "matches": 20
+   },
+   "network on rolling, few - forgets": {
+    "difference": -3.6456285683108733,
+    "low": -13.4062237663348,
+    "high": 6.8451533758328456,
+    "hits_better": 204,
+    "hits": 279,
+    "matches_better": 15,
+    "matches": 20
+   },
+   "network on rolling, many - rolling": {
+    "difference": -29.89616603301733,
+    "low": -34.717405871977384,
+    "high": -25.672220832674626,
+    "hits_better": 256,
+    "hits": 279,
+    "matches_better": 20,
+    "matches": 20
+   },
+   "network on rolling, many - imm": {
+    "difference": -26.71503609418187,
+    "low": -31.099877021872324,
+    "high": -22.824072498124647,
+    "hits_better": 237,
+    "hits": 279,
+    "matches_better": 20,
+    "matches": 20
+   },
+   "network on rolling, many - forgets": {
+    "difference": -23.33504685856192,
+    "low": -25.85200621995097,
+    "high": -21.02052035863951,
+    "hits_better": 233,
+    "hits": 279,
+    "matches_better": 20,
+    "matches": 20
+   }
+  },
+  "one_second": {}
+ }
+}

@@ -1,0 +1,11 @@
+--- a/slipkf_core.cpp
++++ b/slipkf_core.cpp
+@@ -99,7 +99,7 @@
+     for (int a = 0; a < 2; a++) {
+         double sig = val(s[a]) >= 0 ? 1.0 : -1.0;
+         if (val(s[a]) * sig - g.L > 0 && val(s[2 + a]) * sig > 0) {
+-            T tau = (s[a] * sig - g.L) / (s[2 + a] * sig); s[0] = s[0] - s[2] * tau; s[1] = s[1] - s[3] * tau;
++            T tau = (s[a] * sig - g.L) / (s[2 + a] * sig); if (val(tau) > h) tau = T(h); s[0] = s[0] - s[2] * tau; s[1] = s[1] - s[3] * tau;
+             impact(s, a == 0 ? sig : 0.0, a == 1 ? sig : 0.0, th[E_WALL], th, slip); s[0] = s[0] + s[2] * tau; s[1] = s[1] + s[3] * tau; hit = true;
+         }
+     }

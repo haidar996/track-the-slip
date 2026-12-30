@@ -34,3 +34,24 @@ ROWS = [("Rolling\\,+\\,$\\mu$", one("rolling")), ("\\quad with $\\sigma_p$", on
 low = np.min([np.round(r[1], 1) for r in ROWS if r], 0)
 for r in ROWS: s += LINE if r is None else r[0] + "".join(cell(v, round(float(v), 1) == low[j]) for j, v in enumerate(r[1])) + END
 put("fit.tex", s)
+
+# ------------------------------------------------ all methods on the real balls (experiments/all_methods_2026-12-29)
+A = json.loads((root / "outputs/all_methods/real.json").read_text()); FEW, MANY = "90 / 40", "411 / 372"; s = ""
+ROWS = ["No slip", ("Rolling\\,+\\,$\\mu$ $\\dagger$", FEW, "rolling"), "Slip, but the amount is not known", ("IMM\\,+\\,$\\mu$", FEW, "imm"), ("Forgets the spin\\,+\\,$\\mu$", FEW, "forgets"),
+        "The amount is known", ("Slip\\,+\\,$\\mu$ (ours) $\\dagger$", FEW, "ours"), ("Constant slip\\,+\\,$\\mu$", FEW, "constant"), ("Rolling\\,+\\,$\\mu$, then path fit", FEW, "rolling, then fit"),
+        "Learned from recorded hits", ("Rolling\\,+\\,$\\mu$ with network", FEW, "network on rolling, few"), ("Rolling\\,+\\,$\\mu$ with network", MANY, "network on rolling, many"),
+        "Our filter and something more", ("Slip\\,+\\,$\\mu$, then path fit", FEW, "ours, then fit"), ("Extended slip filter $\\dagger$", "113 / 43", "extended"), ("Slip\\,+\\,$\\mu$ with network", FEW, "network on ours, few"), ("Slip\\,+\\,$\\mu$ with network", MANY, "network on ours, many")]
+low = {(y, j): min(round(v[j], 1) for v in A[y]["mean"].values() if v[j] is not None) for y in Y for j in range(3)}
+for r in ROWS:
+    if isinstance(r, str): s += (LINE if s else "") + "\\multicolumn{10}{@{}l}{\\emph{" + r + "}}" + END; continue
+    s += "\\quad " + r[0] + " & " + r[1]
+    for y in Y: d = A[y]["against_rolling"].get(r[2]); s += "".join(" & --" if v is None else cell(v, round(v, 1) == low[y, j]) for j, v in enumerate(A[y]["mean"][r[2]])) + (" & --" if d is None else f" & ${d['difference']:+.1f}$ $[{d['low']:+.1f},{d['high']:+.1f}]$")
+    s += END
+put("all.tex", s)
+# ------------------------------------------------ tested programs, corrected ones, and constants learned again; the slip fixed at 12 values (experiments/{crossing_time,corrected_programs}_2026-12-30)
+C, G = (json.loads((root / f"outputs/{d}/result.json").read_text()) for d in ("crossing_time", "corrected_programs")); s = ""; three = lambda v: "".join(f" & {x:.1f}" for x in v)
+for name, k in (("Rolling\\,+\\,$\\mu$", "rolling"), ("IMM\\,+\\,$\\mu$", "imm"), ("Forgets\\,+\\,$\\mu$", "forgets"), ("Constant slip\\,+\\,$\\mu$", "constant"), ("Slip\\,+\\,$\\mu$ (ours)", "ours"), ("Extended slip", "extended")):
+    q = G["sim"]["learned_again"]["constant-slip test, C"].get(k); s += name + "".join(three([C[y]["filters"][k][n][1] for n in ("original", "limited")] + [G["real"][y]["means"]["learned again"][k][1]]) for y in Y) + (three(q) if q else " & -- & -- & --") + END
+s += LINE
+for i, x in enumerate(C["2026"]["sweep"]["original, all"]["slip"]): s += f"Slip fixed at {x:.2f}" + "".join(three([C[y]["sweep"][n + ", all"]["mean"][i] for n in ("original", "limited")] + [G["real"][y]["sweep"]["all"]["mean"][i]]) for y in Y) + " & & &" + END
+put("error.tex", s)

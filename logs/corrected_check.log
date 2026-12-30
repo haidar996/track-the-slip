@@ -1,0 +1,34 @@
+16 jobs, 3 at the same time; rules 8196bebde95b21dc, started 2026-12-30 18:20:49
+1/16 original  2025 rolling start 0 is there   0.0 min
+2/16 original  2025 forgets start 0: learning error 87.56 mm (published 87.56), 16 s   0.3 min
+3/16 original  2025 imm start 0: learning error 90.09 mm (published 90.09), 24 s   0.4 min
+4/16 original  2025 constant start 0: learning error 71.02 mm (published 71.02), 25 s   0.4 min
+5/16 original  2025 ours start 0: learning error 70.61 mm (published 70.61), 25 s   0.7 min
+6/16 original  sim rolling start 0: learning error 62.08 mm (published 62.08), 49 s   1.2 min
+7/16 original  2025 extended start 0: learning error 63.56 mm (published 63.56), 60 s   1.4 min
+8/16 original  sim ours start 0: learning error 46.37 mm (published 46.37), 61 s   1.7 min
+9/16 original  2026 rolling start 0: learning error 70.46 mm (published 70.46), 18 s   2.0 min
+10/16 original  sim forgets start 0: learning error 56.30 mm (published 56.30), 65 s   2.3 min
+11/16 original  2026 ours start 0: learning error 61.36 mm (published 61.36), 34 s   2.6 min
+12/16 original  sim constant start 0: learning error 49.65 mm (published 49.65), 97 s   3.0 min
+13/16 original  2026 constant start 0: learning error 60.74 mm (published 60.74), 50 s   3.2 min
+14/16 original  2026 imm start 0: learning error 70.37 mm (published 70.37), 73 s   3.8 min
+15/16 original  2026 slip1.50 start 0: learning error 60.87 mm (published 60.87), 55 s   4.1 min
+16/16 original  2026 extended start 0: learning error 61.15 mm (published 61.15), 109 s   4.9 min
+   2025 rolling start 0: 10 constants, largest relative difference to the published ones 0.0e+00, learning error 98.3978 against 98.3978 mm
+   2025 imm start 0: 16 constants, largest relative difference to the published ones 0.0e+00, learning error 90.0903 against 90.0903 mm
+   2025 forgets start 0: 14 constants, largest relative difference to the published ones 0.0e+00, learning error 87.5562 against 87.5562 mm
+   2025 constant start 0: 17 constants, largest relative difference to the published ones 0.0e+00, learning error 71.0177 against 71.0177 mm
+   2025 ours start 0: 15 constants, largest relative difference to the published ones 0.0e+00, learning error 70.6082 against 70.6082 mm
+   2025 extended start 0: 21 constants, largest relative difference to the published ones 0.0e+00, learning error 63.5596 against 63.5596 mm
+   sim rolling start 0: 11 constants, largest relative difference to the published ones 0.0e+00, learning error 62.0826 against 62.0826 mm
+   sim ours start 0: 16 constants, largest relative difference to the published ones 0.0e+00, learning error 46.3692 against 46.3692 mm
+   sim forgets start 0: 16 constants, largest relative difference to the published ones 0.0e+00, learning error 56.2987 against 56.2987 mm
+   sim constant start 0: 18 constants, largest relative difference to the published ones 0.0e+00, learning error 49.6467 against 49.6467 mm
+   2026 rolling start 0: 10 constants, largest relative difference to the published ones 0.0e+00, learning error 70.4580 against 70.4580 mm
+   2026 ours start 0: 16 constants, largest relative difference to the published ones 0.0e+00, learning error 61.3565 against 61.3565 mm
+   2026 constant start 0: 17 constants, largest relative difference to the published ones 0.0e+00, learning error 60.7394 against 60.7394 mm
+   2026 imm start 0: 14 constants, largest relative difference to the published ones 0.0e+00, learning error 70.3738 against 70.3738 mm
+   2026 extended start 0: 21 constants, largest relative difference to the published ones 0.0e+00, learning error 61.1491 against 61.1491 mm
+   2026 slip1.50 start 0: 17 constants, largest relative difference to the published ones 0.0e+00, learning error 60.8710 against 60.8710 mm
+CHECK PASSED: learning with the original programs, called from here, gives the published constants

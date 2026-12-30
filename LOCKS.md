@@ -58,3 +58,8 @@ were committed before the first run whose result we report. The paper calls them
 | `332c0b6c5c2481b96b73e8f7679ea94af56fbd8e` | 2026-12-27 22:43:05 +0300 | GRU for one camera: same camera noise calculated in one step (checked number by number), launches of similar length in a batch; before the first finished epoch |
 | `80912bf65b1c9fc86603191b7a070048432e58e1` | 2026-12-27 22:45:01 +0300 | GRU for one camera: very short launches keep at least 60 pictures (the run stopped in the first epoch); number of the equation in the rules corrected |
 | `bb53440538b8c459d9b915aef71af5d7b367395f` | 2026-12-29 12:59:03 +0300 | Rules, programs and frozen constants of the comparison with the closest idea (path fit) and with an uncertain place of the wall; the test hits were not used yet |
+
+**Two analyses of 29 and 30 December 2026 have no such commit:** the slip fixed at 12 values (`docs/slip_sweep_design.md`) and
+the tests repeated with corrected programs (`docs/corrected_programs_design.md`). Their rules were written before the first run,
+but they were committed only together with the results. So the commits do not prove this order. The logs of the second analysis
+name the checksum of its rules (`8196bebde95b21dc`, the first 16 digits of the SHA-256 of that file).

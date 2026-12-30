@@ -4,7 +4,7 @@
   tests     Fig. 2: slip filter minus rolling filter and minus IMM, all tests (outputs/step8/final_*.json, outputs/real_ball_test/result.json, outputs/real_ball_2025/result.json)
   matches   Fig. 3: real balls, match by match: lead against the speed lost while sliding (outputs/real_ball_test, outputs/real_ball_2025)
   when      Fig. 4: real balls: one hit with one forecast, and the error against the time at which the forecast is made (outputs/review_6, written by experiments/review_6_2026-12-28/{example,when}.py)
-  memory    Fig. 5: forget the spin / learned constant slip / keep the spin (outputs/constant_slip_test/test, experiments/review_2026-12-25/spinmem, logs/real_ball_2025_memory.log, outputs/review_constant_slip)
+  amount    Fig. 5: the slip that a filter assumes after a bounce, and its error (outputs/all_methods/slip_amount.json)
   hops      Fig. 6: real balls, measured hop against the hop that the speeds on the floor demand (outputs/review_hop_spin)
   factors   Fig. 7: one physical effect at a time (outputs/step3_factors)
 Run from ball_estimation/:  python3 -W ignore -B paper/make_figures.py [idea,tests,...]      ->  paper/figures/<name>.pdf and .png"""
@@ -116,21 +116,25 @@ def tests():
 
 
 # ---------------------------------------------------------------- Fig. 5
-def memory():
-    S = root / "experiments/review_2026-12-25/spinmem"; N = root / "outputs/review_constant_slip"; q = np.load(N / "result.npz"); r = np.load(root / "outputs/real_ball_test/result.npz"); t = json.loads((root / "outputs/constant_slip_test/test/result.json").read_text())["means"]; own = {"keep": "ours", "constant": "constant", "forget": "forgets", "roll+mu": "rolling_mu"}
-    W = (("keep", SLIP, "Slides, keeps the spin (ours)", "o"), ("constant", FIFTH, "Slides, learned constant slip", "D"), ("forget", FOURTH, "Slides, forgets the spin", "o"), ("roll+mu", ROLL, "Rolls after a bounce", "o")); mean = lambda e: float(np.nanmean(e[:, 1]))
-    rows = [(n, {m: t[f"{c}|{own[m]}"][1] for m, *_ in W}) for c, n in CAMS] + [("Real balls 2026", {"roll+mu": mean(r["E|roll+mu"]), "forget": mean(np.load(S / "real_forget.npy")), "constant": mean(q["2026|constant"]), "keep": mean(r["E|slip+mu"])})]
-    G = [l.split("[")[1].strip(" ]\n").split() for n in ("rolling", "forgets", "ours, tested") for l in (root / "logs/real_ball_2025_memory.log").read_text().splitlines() if l.startswith(f"   {n:14s} [")]; assert len(G) == 3; rows.append(("Real balls 2025", {**{m: float(v[1]) for m, v in zip(("roll+mu", "forget", "keep"), G)}, "constant": mean(q["2025|constant"])}))
-    fig, ax = plt.subplots(1, 2, figsize=(6.85, 2.9), gridspec_kw=dict(width_ratios=(1.75, 1))); fig.subplots_adjust(left=0.145, right=0.97, top=0.825, bottom=0.15, wspace=0.40); y = [-i for i in range(5)] + [-5.5, -6.5]
-    for (n, e), v in zip(rows, y):
-        ax[0].plot([e["keep"], e["roll+mu"]], [v] * 2, color=GRID, lw=3, zorder=2)
-        for m, c, l, mark in W: ax[0].plot(e[m], v + (0.27 if m == "constant" else 0), mark, ms=6.5 if mark == "o" else 5, mfc=c, mec="white", mew=1.0 if mark == "o" else 0.6, zorder=5, label=l if n == "Real balls 2026" else None)          # the constant slip a little higher: on the real balls it lies on ours
-        print(f"  {n}: " + ", ".join(f"{m} {e[m]:.1f}" for m, *_ in W))
-    ax[0].set_yticks(y, [n for n, _ in rows]); ax[0].tick_params(axis="y", labelcolor=INK); ax[0].grid(axis="y", visible=False); ax[0].spines["left"].set_visible(False); ax[0].set_xlabel("Mean error 0.5 s ahead (mm)"); ax[0].set_xlim(35, 97); ax[0].axhline(-4.75, color=AXIS, lw=0.6); fig.legend(*ax[0].get_legend_handles_labels(), loc="upper left", bbox_to_anchor=(0.0, 1.015), ncol=4, handletextpad=0.2, columnspacing=1.0)
-    ax[0].set_title("Simulator C with five cameras, and two real events", pad=5); sim = [[json.loads((S / f"numbers/free_{c}_s{j}.json").read_text())["numbers"]["c_t"] for j in range(3)] for c, _ in CAMS]; re = [json.loads((S / f"numbers/real_free_s{j}.json").read_text())["numbers"]["c_t"] for j in range(3)]; re5 = [json.loads((root / f"outputs/real_ball_2025/memory/learns_s{j}.json").read_text())["numbers"]["c_t"] for j in range(3)]
-    for q, v in zip(sim + [re, re5], y): ax[1].plot(np.array(q) * 100, [v] * 3, "o", ms=5, mfc="white", mec=SLIP, mew=1.0, zorder=5)
-    ax[1].axvline(50, color=INK2, lw=0.8, ls=(0, (3, 2))); ax[1].text(48.5, -2.0, "start of\nthe learning", ha="right", va="center", color=INK2); ax[1].set_yticks(y, []); ax[1].grid(axis="y", visible=False); ax[1].spines["left"].set_visible(False); ax[1].set_xlim(0, 104); ax[1].set_xticks(range(0, 101, 25), [f"{x} %" for x in range(0, 101, 25)]); ax[1].axhline(-4.75, color=AXIS, lw=0.6)
-    ax[1].set_title("Learned share of the spin", pad=5); ax[1].set_xlabel("Share that stays after a bounce"); [a.set_ylim(-7.05, 0.6) for a in ax]; print("  learned share, simulator:", np.round(np.ravel(sim), 3), "real:", np.round(re, 3), np.round(re5, 3)); save(fig, "fig_memory")
+def amount():
+    """Slip that a filter assumes right after a bounce against its error; grey: the slip that the balls really had (outputs/all_methods/slip_amount.json, written by experiments/all_methods_2026-12-29/slip_amount.py).
+    Line: the filter with a constant slip, forced to 12 values (outputs/slip_sweep/result.json, written by experiments/slip_sweep_2026-12-29/sweep.py)."""
+    from matplotlib.patheffects import withStroke; J, SW = (json.loads((root / f).read_text()) for f in ("outputs/all_methods/slip_amount.json", "outputs/slip_sweep/result.json"))
+    fig, ax = plt.subplots(1, 3, figsize=(6.85, 2.55), sharey=True, gridspec_kw=dict(width_ratios=(2.13, 3.33, 3.33))); fig.subplots_adjust(left=0.066, right=0.995, top=0.81, bottom=0.16, wspace=0.06); halo = [withStroke(linewidth=2.2, foreground="white")]
+    W = (("rolling", ROLL, "o", 7, "rolling filter"), ("forgets", FOURTH, "s", 6, "forgets the spin"), ("constant", FIFTH, "D", 6, "constant slip, learned"), ("ours", SLIP, "o", 7, "slip from the spin (ours)"))
+    WHERE = {("C", "forgets"): (-7, 0), ("C", "constant"): (0, 9), ("C", "ours"): (-7, 0), ("2026", "rolling"): (8, 6), ("2026", "forgets"): (7, 7), ("2026", "constant"): (-6, -10), ("2026", "ours"): (6, -10), ("2025", "rolling"): (8, 5), ("2025", "forgets"): (8, 0), ("2025", "constant"): (6, -10), ("2025", "ours"): (-5, -10)}          # place of the number, points from the mark
+    for a, k, title, end in zip(ax, ("C", "2026", "2025"), ("Simulator C (locked test)", "Real balls, RoboCup 2026", "Real balls, RoboCup 2025"), (1.95, 3.15, 3.15)):
+        o = J[k]; a.axvspan(o["balls"][0], o["balls"][2], color="#ececec", lw=0, zorder=0); a.axvline(o["balls"][1], color=INK2, lw=0.8, ls=(0, (3, 2)), zorder=1); a.text(o["balls"][1], 103.3, "slip of the balls", ha="center", va="top", fontsize=7, color=INK2, path_effects=halo, zorder=6); base = o["filters"]["ours"]["mean"]
+        if k in SW:                                      # band: 95 % interval of the difference to the same filter with the learned constant
+            q = SW[k]["all"]; x = SW[k]["slip"]; a.fill_between(x, [q["learned"] + d["low"] for d in q["against_learned"]], [q["learned"] + d["high"] for d in q["against_learned"]], color=FIFTH, alpha=0.16, lw=0, zorder=2); a.plot(x, q["mean"], "-o", color=FIFTH, lw=1.1, ms=2.8, mew=0, zorder=3)
+        if k == "2026": a.annotate("one forecast,\nsee text", (0.97, 95.2), xytext=(-5, 0), textcoords="offset points", ha="right", va="center", fontsize=7, color=INK2, linespacing=1.05, path_effects=halo, zorder=6)
+        for m, c, mark, ms, _ in W:
+            f = o["filters"][m]; d = f["difference"]; dx, dy = WHERE.get((k, m), (7, 0))
+            if m != "ours": a.plot([f["slip"]] * 2, [base + d[1], base + d[2]], color=c, lw=1.6, zorder=4)
+            dot(a, f["slip"], f["mean"], c, ms, mark, mew=0.9); a.annotate(f"{f['mean']:.1f}", (f["slip"], f["mean"]), xytext=(dx, dy), textcoords="offset points", ha="left" if dx > 0 else "right" if dx < -4 else "center", va="center", fontsize=7.5, color=INK, path_effects=halo, zorder=7)
+        a.set_title(title, pad=5); a.set(xlim=(-0.18, end), ylim=(42, 105)); t = np.arange(0, end, 0.5); a.set_xticks(t, [f"{v:g}" for v in t]); a.set_yticks(range(50, 101, 10)); print("  ", k, {m: (round(f["slip"], 2), round(f["mean"], 1)) for m, f in o["filters"].items()})
+    fig.text(0.53, 0.025, "Slip away from the wall right after the bounce (multiple of the new speed)", ha="center", va="bottom", color=INK2); ax[0].set_ylabel("Mean error 0.5 s ahead (mm)"); ax[0].yaxis.labelpad = 3
+    L = [plt.Line2D([], [], ls="", marker=k, ms=5.5, mfc=c, mec="white", mew=0.7, label=l) for _, c, k, _, l in W]; L.insert(3, plt.Line2D([], [], ls="-", marker="o", ms=2.8, mew=0, lw=1.1, color=FIFTH, label="constant slip, fixed")); fig.legend(handles=L, loc="upper left", bbox_to_anchor=(0.045, 1.02), ncol=5, handletextpad=0.35, columnspacing=1.25, handlelength=1.5); save(fig, "fig_amount")
 
 
 # ---------------------------------------------------------------- Fig. 6
@@ -199,4 +203,4 @@ def factors():
 
 
 if __name__ == "__main__":
-    for f in (sys.argv[1].split(",") if len(sys.argv) > 1 else ("idea", "tests", "matches", "when", "memory", "hops", "factors")): dict(idea=idea, tests=tests, matches=matches, when=when, memory=memory, hops=hops, factors=factors)[f]()
+    for f in (sys.argv[1].split(",") if len(sys.argv) > 1 else ("idea", "tests", "matches", "when", "amount", "hops", "factors")): dict(idea=idea, tests=tests, matches=matches, when=when, amount=amount, hops=hops, factors=factors)[f]()

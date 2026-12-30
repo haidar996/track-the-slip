@@ -1,0 +1,5 @@
+4 jobs, 3 at the same time; rules 8196bebde95b21dc, started 2026-12-30 18:58:09
+1/4 real test hits, imm, learned again: 2026|imm 82.04; 2025|imm 90.43; 11 s   0.2 min
+2/4 real test hits, forgets, learned again: 2026|forgets 81.33; 2025|forgets 86.90; 11 s   0.2 min
+3/4 real test hits, main, learned again: 2026|rolling 83.62; 2026|ours 74.73; 2026|constant 75.23; 2025|rolling 93.86; 2025|ours 65.20; 2025|constant 64.48; 13 s   0.2 min
+4/4 real test hits, extended, learned again: 2026|extended 72.06; 2026|extended, sliding 113.61; 2025|extended 62.96; 2025|extended, sliding 108.11; 11 s   0.4 min
