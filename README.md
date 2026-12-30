@@ -94,6 +94,7 @@ answer. The two catching tests and the networks on top of a filter were not repe
 | `experiments/all_methods_2026-12-29/` | all methods side by side on the same real hits |
 | `experiments/slip_sweep_2026-12-29/` | filter with the slip fixed at 12 values |
 | `experiments/crossing_time_2026-12-30/`, `experiments/corrected_programs_2026-12-30/` | the known error in the filter programs, and all comparisons again with corrected programs |
+| `experiments/review_8_2026-12-30/` | headline numbers calculated again from the stored errors (`headline_numbers.py`, runs from this repository alone); do golf balls slide like solid balls after a wall (`floor_factor.py`), and the league's calibration for kicked balls (`league_calibration.py`): these two need the wall hits that the programs read from the match logs |
 | `experiments/corner_balls/` | rules and program for reading further public matches, to test the spin memory on balls that meet two walls (not run yet) |
 | `experiments/planner_2026-12-25/`, `experiments/catch_2/` | the two catching tests |
 | `docs/` | rules, amendments, checksums and results of the tests; results on the development launches (`step4` to `step6`) |
@@ -117,6 +118,8 @@ python3 example.py      # a ball rolls to a wall and back; the filter forecasts 
   checksums for the files of the locked tests, in `docs/real_ball_match_files.csv`. The programs that read the wall hits are included.
 - **The planner of the catching tests.** It belongs to our other paper, *Grasping Moving Objects with One Fixed
   Camera: A Preregistered Simulation Study of Self-Occlusion* (A. Hussein and H. Saad).
+- **The weights of most networks for real balls.** We stored only their errors (`outputs/real_ball_2025/net_fair/`); the
+  program that learns them is `experiments/real_ball_2025/net_fair.py`.
 - **The meshes of the robot arm** and the compiled libraries.
 - **The simulated launches.** The programs make them again.
 - **The manuscript.** `paper/check_numbers.py` needs it and therefore does not run from this repository alone.

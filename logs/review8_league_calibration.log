@@ -1,0 +1,25 @@
+
+RoboCup 2026
+   our slip filter learned: sliding 1.63 m/s2, rolling at 1 m/s 0.32 m/s2
+   field of 9 m: league: sliding / rolling / k_switch [(3.438, 0.319, 0.648)]
+      deceleration in the slide, single hits: 1.48 [1.36, 1.52] (169 hits, 13 matches);   with small hops only: (1 hits);   v >= 1 m/s: 1.52 [1.47, 1.58] (132 hits, 13 matches)
+      duration of the slide 0.21 s;   factor of the floor (v >= 1 m/s) 0.71 [0.71, 0.73] (132 hits, 13 matches)
+   field of 12 m: league: sliding / rolling / k_switch [(3.44, 0.32, 0.65)]
+      deceleration in the slide, single hits: 1.87 [1.57, 2.12] (71 hits, 4 matches);   with small hops only: (2 hits);   v >= 1 m/s: 2.06 [1.84, 2.27] (51 hits, 4 matches)
+      duration of the slide 0.16 s;   factor of the floor (v >= 1 m/s) 0.73 [0.72, 0.74] (51 hits, 4 matches)
+
+RoboCup 2025
+   our slip filter learned: sliding 2.97 m/s2, rolling at 1 m/s 0.28 m/s2
+   field of 9 m: league: sliding / rolling / k_switch [(3.341, 0.424, 0.73), (3.723, 0.354, 0.68)]
+      deceleration in the slide, single hits: 2.17 [2.11, 2.25] (153 hits, 12 matches);   with small hops only: 2.37 [2.34, 2.59] (47 hits, 12 matches);   v >= 1 m/s: 2.28 [2.24, 2.34] (115 hits, 12 matches)
+      duration of the slide 0.24 s;   factor of the floor (v >= 1 m/s) 0.72 [0.71, 0.72] (115 hits, 12 matches)
+   field of 12 m: league: sliding / rolling / k_switch [(3.341, 0.424, 0.73), (3.723, 0.354, 0.68)]
+      deceleration in the slide, single hits: 2.27 [2.16, 2.64] (127 hits, 8 matches);   with small hops only: 2.63 [2.34, 2.98] (19 hits, 7 matches);   v >= 1 m/s: 2.75 [2.57, 3.05] (90 hits, 8 matches)
+      duration of the slide 0.21 s;   factor of the floor (v >= 1 m/s) 0.73 [0.72, 0.74] (90 hits, 8 matches)
+
+Without any motion law: speed away from the wall (share of the speed before it) in windows after the hit, straight line through the positions of each window, median over the hits with v >= 1 m/s whose whole first 0.35 s are seen.
+Largest braking between neighbouring windows = lower limit of the deceleration in the slide.  With the calibration for kicked balls the whole loss would be over after the time in the last column.
+   2026, 9 m, 127 hits: speeds 49 53 46 38 35 32 %;  braking between the windows -3.04 0.98 1.87 0.80 0.68 m/s2;  loss 0.26 m/s, with 3.44 m/s2 over after 0.08 s
+   2026, 12 m, 51 hits: speeds 42 52 37 37 32 32 %;  braking between the windows -5.97 1.17 0.72 0.61 0.15 m/s2;  loss 0.20 m/s, with 3.44 m/s2 over after 0.06 s
+   2025, 9 m, 110 hits: speeds 64 56 46 39 35 33 %;  braking between the windows 2.79 2.67 2.18 1.66 0.60 m/s2;  loss 0.55 m/s, with 3.34 m/s2 over after 0.16 s
+   2025, 12 m, 90 hits: speeds 66 56 45 39 38 36 %;  braking between the windows 3.06 2.77 2.11 0.35 0.51 m/s2;  loss 0.47 m/s, with 3.34 m/s2 over after 0.14 s

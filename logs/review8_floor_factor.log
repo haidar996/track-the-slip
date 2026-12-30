@@ -1,0 +1,16 @@
+
+RoboCup 2026: 183 hits, 17 matches.  Medians: out 0.522, roll 0.322, hop 0.324, spin left by the hop 0.191
+   factor of the floor f = 0.722 [0.712, 0.731]   middle half 0.686 to 0.754   (solid ball 0.714)
+   f = 0.6: spin left from the speeds -0.019; hop needed 0.408; needed minus measured 0.086 [0.078, 0.091]
+   f = 0.58: spin left from the speeds -0.043; hop needed 0.417; needed minus measured 0.096 [0.087, 0.100]
+   f = 5/7: spin left from the speeds +0.177; hop needed 0.329; needed minus measured 0.008 [-0.002, 0.015]
+   second measurement of the hop (67 hits): f = 0.713 [0.703, 0.744];  first measurement on the same hits 0.712 [0.702, 0.725]
+   other inertia of the ball: 0.37: f = 0.695 (this ball: 0.730), 0.40: f = 0.722 (this ball: 0.714), 0.67: f = 0.809 (this ball: 0.600)
+
+RoboCup 2025: 205 hits, 20 matches.  Medians: out 0.664, roll 0.333, hop 0.208, spin left by the hop 0.479
+   factor of the floor f = 0.718 [0.715, 0.726]   middle half 0.691 to 0.748   (solid ball 0.714)
+   f = 0.6: spin left from the speeds +0.174; hop needed 0.330; needed minus measured 0.135 [0.129, 0.143]
+   f = 0.58: spin left from the speeds +0.129; hop needed 0.348; needed minus measured 0.149 [0.143, 0.162]
+   f = 5/7: spin left from the speeds +0.509; hop needed 0.196; needed minus measured 0.009 [0.001, 0.023]
+   second measurement of the hop (76 hits): f = 0.719 [0.694, 0.729];  first measurement on the same hits 0.726 [0.711, 0.737]
+   other inertia of the ball: 0.37: f = 0.710 (this ball: 0.730), 0.40: f = 0.718 (this ball: 0.714), 0.67: f = 0.758 (this ball: 0.600)
