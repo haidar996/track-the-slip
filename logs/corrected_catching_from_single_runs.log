@@ -1,0 +1,27 @@
+
+first test, 49 launches, three noise draws
+  tested    lifted while rolling: slip filter 43.5 %, rolling filter 34.0 %, IMM 36.1 %
+      slip filter minus rolling filter, motion  +9.52 [ -2.72, +21.09]   p = 0.078
+      slip filter minus rolling filter, lifted  +8.84 [ +2.04, +15.65]   p = 0.01
+      slip filter minus rolling filter, time    -0.45 [ -0.89,  -0.03]   p = 0.022
+      slip filter minus IMM, motion  +7.48 [ -2.72, +18.37]   p = 0.11
+  corrected lifted while rolling: slip filter 42.2 %, rolling filter 35.4 %, IMM 33.3 %
+      slip filter minus rolling filter, motion  +6.80 [ -4.76, +18.37]   p = 0.16
+      slip filter minus rolling filter, lifted  +6.80 [ +0.00, +14.29]   p = 0.053
+      slip filter minus rolling filter, time    -0.36 [ -0.82,  +0.08]   p = 0.065
+      slip filter minus IMM, motion  +8.84 [ -1.36, +19.05]   p = 0.07
+
+second test, 451 launches, three noise draws
+  tested    lifted while rolling: slip filter 45.3 %, rolling filter 32.9 %, IMM 36.7 %
+      slip filter minus rolling filter, motion +12.42 [ +9.16, +15.67]   p = 5e-05 (the smallest possible value here)
+      slip filter minus rolling filter, lifted  +3.55 [ +1.70,  +5.40]   p = 0.00025
+      slip filter minus rolling filter, time    -0.37 [ -0.49,  -0.25]   p = 5e-05 (the smallest possible value here)
+      slip filter minus IMM, motion  +8.57 [ +5.40, +11.75]   p = 5e-05 (the smallest possible value here)
+  corrected lifted while rolling: slip filter 45.3 %, rolling filter 33.1 %, IMM 37.0 %
+      slip filter minus rolling filter, motion +12.20 [ +8.94, +15.52]   p = 5e-05 (the smallest possible value here)
+      slip filter minus rolling filter, lifted  +3.70 [ +1.77,  +5.62]   p = 0.0002
+      slip filter minus rolling filter, time    -0.37 [ -0.49,  -0.26]   p = 5e-05 (the smallest possible value here)
+      slip filter minus IMM, motion  +8.28 [ +5.10, +11.46]   p = 5e-05 (the smallest possible value here)
+
+largest difference to result.json (points, or hundredths of a second): means 2.2e-12, limits of the intervals 1.2
+

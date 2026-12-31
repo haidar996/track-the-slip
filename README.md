@@ -5,7 +5,7 @@ Code, learned constants, locked rules and results of the paper
 > Haidar Saad and Alaa Hussein, *Track the slip: what a robot must know to forecast a rolling ball after a wall bounce*,
 > Manara University, Lattakia, Syria. Manuscript, 2026.
 
-A ball that rolls to a wall still has its old spin after the bounce. It slides, slows down and rolls again. A camera sees
+A ball that rolls to a wall retains spin in the bounce. It slides, loses speed once more and then rolls again. A camera sees
 only positions. The paper compares ways to forecast this motion: filters that ignore the slide, filters that let the ball
 slide by a wrong, a learned or a calculated amount, a curve fit, and neural networks. The calculated slip is our filter: a
 rolling ball has only one possible horizontal spin, so the filter knows the spin before the bounce and carries it through
@@ -17,7 +17,7 @@ the bounce with a friction law.
 | Real golf balls, RoboCup 2026, 242 wall hits, locked test | 84.1 mm | **74.7 mm** |
 | Real golf balls, RoboCup 2025, 281 wall hits, locked test | 94.0 mm | **65.3 mm** |
 
-## What counts is the slip right after the bounce
+## The key quantity: the slip right after the bounce
 
 The same real hits, five filters that learned on the same hits (mean error 0.5 s ahead). Under locked rules only the rolling
 filter, the slip filter and an IMM were compared; the other rows are analyses after the tests.
@@ -47,8 +47,10 @@ error is lowest at about 1.5 times the new speed in 2026 and at 2 times in 2025 
   cannot forecast earlier or across a second wall. The filter followed by the fit is better than the filter alone (72.8 and
   62.5 mm over all forecasts, calculated after the result was known). This comparison is an analysis after the tests:
   `docs/path_fit_and_wall_place_design.md`, `docs/path_fit_and_wall_place_results.md`.
-- **With several hundred real hits to learn from, a neural network is as good or better** (68.0 mm in 2026, 64.2 mm in
-  2025). The smallest errors come from the same network on top of the slip filter (65.3 and 61.7 mm).
+- **With enough real hits to learn from, a neural network is as good or better.** With several hundred hits the network on the
+  rolling filter has 68.0 mm (2026) and 64.2 mm (2025), but with the 40 hits of 2025 only 83.8 mm. The same network on top of
+  the slip filter has 65.3 and 61.7 mm. With corrected programs (see below) this small lead of our filter is no longer clear,
+  and in 2026 the network on the rolling filter is better than the slip filter already with 90 hits.
 - The filter does not help if balls slide before the first bounce, it is worse than the rolling filter where balls never
   slide, and constants learned in simulation do not transfer to real balls.
 
@@ -72,8 +74,15 @@ same line.
 
 We repeated the tests with corrected programs, first with the same constants and then with constants learned again. The mean
 errors 0.5 s ahead change by at most 0.5 mm in the first case and 0.7 mm in the second, and none of 33 comparisons changes its
-answer. The two catching tests and the networks on top of a filter were not repeated. Details:
-`docs/known_error_impact_time.md`, `docs/corrected_programs_results.md`.
+answer. Details: `docs/known_error_impact_time.md`, `docs/corrected_programs_results.md`.
+
+Then we also repeated the two catching tests and the networks on top of a filter (`docs/corrected_catching_results.md`):
+
+- **Catching, 4500 runs: neither test changes its answer.** In the larger test the simulated arm lifts 45.3 % of the balls while
+  they roll with the slip filter and 33.1 % with the rolling filter (tested programs: 45.3 and 32.9 %). The difference is +12.2
+  points, 95 % interval +8.9 to +15.5. The smaller test is again not confirmed (p = 0.16).
+- **Networks: 3 of 39 comparisons change their answer, all to the disadvantage of our filter** (see the point on networks
+  above). The paper claims only what holds with both programs.
 
 ## Where things are
 
@@ -95,6 +104,9 @@ answer. The two catching tests and the networks on top of a filter were not repe
 | `experiments/slip_sweep_2026-12-29/` | filter with the slip fixed at 12 values |
 | `experiments/crossing_time_2026-12-30/`, `experiments/corrected_programs_2026-12-30/` | the known error in the filter programs, and all comparisons again with corrected programs |
 | `experiments/review_8_2026-12-30/` | headline numbers calculated again from the stored errors (`headline_numbers.py`, runs from this repository alone); do golf balls slide like solid balls after a wall (`floor_factor.py`), and the league's calibration for kicked balls (`league_calibration.py`): these two need the wall hits that the programs read from the match logs |
+| `experiments/review_9_2026-12-31/` | does a real ball slide after a wall, answered without any filter at both events (`motion_law_both_events.py`); the hits that the selection leaves out; the text of the paper against the corrected programs |
+| `experiments/corrected_catching_2026-12-31/` | both catching tests and the networks on top of a filter again with corrected programs. `from_single_runs.py` (catching) and `networks.py table` (networks) calculate all comparisons again from this repository alone; the catching runs also need the planner |
+| `outputs/corrected_networks/` | weights and errors of the networks on top of a filter. `real_tested/`: the networks for real balls whose numbers are in the paper; `real_corrected/`, `sim/`, `sim_repeat/`: learned on corrected filters. The tested networks of the simulation are in `outputs/step4_residual/` |
 | `experiments/corner_balls/` | rules and program for reading further public matches, to test the spin memory on balls that meet two walls (not run yet) |
 | `experiments/planner_2026-12-25/`, `experiments/catch_2/` | the two catching tests |
 | `docs/` | rules, amendments, checksums and results of the tests; results on the development launches (`step4` to `step6`) |
@@ -118,8 +130,6 @@ python3 example.py      # a ball rolls to a wall and back; the filter forecasts 
   checksums for the files of the locked tests, in `docs/real_ball_match_files.csv`. The programs that read the wall hits are included.
 - **The planner of the catching tests.** It belongs to our other paper, *Grasping Moving Objects with One Fixed
   Camera: A Preregistered Simulation Study of Self-Occlusion* (A. Hussein and H. Saad).
-- **The weights of most networks for real balls.** We stored only their errors (`outputs/real_ball_2025/net_fair/`); the
-  program that learns them is `experiments/real_ball_2025/net_fair.py`.
 - **The meshes of the robot arm** and the compiled libraries.
 - **The simulated launches.** The programs make them again.
 - **The manuscript.** `paper/check_numbers.py` needs it and therefore does not run from this repository alone.

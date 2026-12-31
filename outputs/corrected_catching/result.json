@@ -1,0 +1,361 @@
+{
+ "first": {
+  "launches": 49,
+  "means": {
+   "tested": {
+    "slip+mu": {
+     "motion": 0.43537414965986393,
+     "lifted": 0.8571428571428571,
+     "time": 4.469251700680133
+    },
+    "roll+mu": {
+     "motion": 0.34013605442176864,
+     "lifted": 0.7687074829931972,
+     "time": 4.922176870748183
+    },
+    "imm+mu": {
+     "motion": 0.3605442176870748,
+     "lifted": 0.8231292517006802,
+     "time": 4.683673469387642
+    }
+   },
+   "corrected": {
+    "slip+mu": {
+     "motion": 0.42176870748299317,
+     "lifted": 0.8435374149659863,
+     "time": 4.521224489795777
+    },
+    "roll+mu": {
+     "motion": 0.3537414965986394,
+     "lifted": 0.7755102040816326,
+     "time": 4.878095238095115
+    },
+    "imm+mu": {
+     "motion": 0.3333333333333333,
+     "lifted": 0.8163265306122449,
+     "time": 4.71891156462574
+    }
+   }
+  },
+  "comparisons": {
+   "slip+mu - roll+mu, motion": {
+    "tested": {
+     "difference": 9.523809523809526,
+     "low": -2.0408163265306123,
+     "high": 21.08843537414966,
+     "better": 20,
+     "worse": 12,
+     "p": 0.07856181403622031
+    },
+    "corrected": {
+     "difference": 6.802721088435374,
+     "low": -4.761904761904762,
+     "high": 18.367346938775512,
+     "better": 18,
+     "worse": 13,
+     "p": 0.15898271184414625
+    }
+   },
+   "slip+mu - roll+mu, lifted": {
+    "tested": {
+     "difference": 8.843537414965988,
+     "low": 2.721088435374149,
+     "high": 15.646258503401361,
+     "better": 13,
+     "worse": 4,
+     "p": 0.01119232177734375
+    },
+    "corrected": {
+     "difference": 6.802721088435375,
+     "low": -0.6802721088435372,
+     "high": 14.285714285714285,
+     "better": 13,
+     "worse": 7,
+     "p": 0.05543041229248047
+    }
+   },
+   "slip+mu - roll+mu, time": {
+    "tested": {
+     "difference": -0.45292517006804967,
+     "low": -0.9004115646259091,
+     "high": -0.03754421768705283,
+     "better": 30,
+     "worse": 17
+    },
+    "corrected": {
+     "difference": -0.35687074829933685,
+     "low": -0.8270782312925335,
+     "high": 0.08599319727890213,
+     "better": 28,
+     "worse": 19
+    }
+   },
+   "slip+mu - imm+mu, motion": {
+    "tested": {
+     "difference": 7.48299319727891,
+     "low": -2.72108843537415,
+     "high": 18.367346938775512,
+     "better": 14,
+     "worse": 10,
+     "p": 0.10962682962417603
+    },
+    "corrected": {
+     "difference": 8.843537414965985,
+     "low": -1.3605442176870755,
+     "high": 19.727891156462583,
+     "better": 15,
+     "worse": 9,
+     "p": 0.06910133361816406
+    }
+   }
+  },
+  "changed": {
+   "slip+mu": {
+    "runs": 147,
+    "some_answer": 105,
+    "over_1_mm": 14,
+    "over_10_mm": 10,
+    "other_run": 36,
+    "now_caught": 0,
+    "no_longer": 2
+   },
+   "roll+mu": {
+    "runs": 147,
+    "some_answer": 117,
+    "over_1_mm": 13,
+    "over_10_mm": 13,
+    "other_run": 32,
+    "now_caught": 2,
+    "no_longer": 0
+   },
+   "imm+mu": {
+    "runs": 147,
+    "some_answer": 82,
+    "over_1_mm": 13,
+    "over_10_mm": 12,
+    "other_run": 31,
+    "now_caught": 1,
+    "no_longer": 5
+   }
+  }
+ },
+ "second": {
+  "launches": 451,
+  "means": {
+   "tested": {
+    "slip+mu": {
+     "motion": 0.45306725794530667,
+     "lifted": 0.8869179600886918,
+     "time": 4.031337767922995
+    },
+    "roll+mu": {
+     "motion": 0.32889874353288984,
+     "lifted": 0.8514412416851441,
+     "time": 4.401936437546067
+    },
+    "imm+mu": {
+     "motion": 0.36733185513673317,
+     "lifted": 0.8536585365853658,
+     "time": 4.3632372505542
+    }
+   },
+   "corrected": {
+    "slip+mu": {
+     "motion": 0.45306725794530667,
+     "lifted": 0.8883961566888395,
+     "time": 4.01868440502573
+    },
+    "roll+mu": {
+     "motion": 0.33111603843311155,
+     "lifted": 0.8514412416851441,
+     "time": 4.392342941611106
+    },
+    "imm+mu": {
+     "motion": 0.37028824833702884,
+     "lifted": 0.8566149297856614,
+     "time": 4.348573540280732
+    }
+   }
+  },
+  "comparisons": {
+   "slip+mu - roll+mu, motion": {
+    "tested": {
+     "difference": 12.416851441241686,
+     "low": 9.090909090909092,
+     "high": 15.816703621581674,
+     "better": 173,
+     "worse": 70,
+     "p": 7.283245625586719e-13
+    },
+    "corrected": {
+     "difference": 12.195121951219512,
+     "low": 8.869179600886918,
+     "high": 15.521064301552107,
+     "better": 171,
+     "worse": 70,
+     "p": 1.0531801678107363e-12
+    }
+   },
+   "slip+mu - roll+mu, lifted": {
+    "tested": {
+     "difference": 3.5476718403547673,
+     "low": 1.6999260901699924,
+     "high": 5.469327420546934,
+     "better": 70,
+     "worse": 38,
+     "p": 0.00017434344096316294
+    },
+    "corrected": {
+     "difference": 3.6954915003695494,
+     "low": 1.7738359201773837,
+     "high": 5.691056910569106,
+     "better": 72,
+     "worse": 38,
+     "p": 0.00010294710357113145
+    }
+   },
+   "slip+mu - roll+mu, time": {
+    "tested": {
+     "difference": -0.3705986696230713,
+     "low": -0.49128085735404214,
+     "high": -0.25396895787140233,
+     "better": 294,
+     "worse": 139
+    },
+    "corrected": {
+     "difference": -0.37365853658537657,
+     "low": -0.49238174427200243,
+     "high": -0.25742682926829963,
+     "better": 298,
+     "worse": 138
+    }
+   },
+   "slip+mu - imm+mu, motion": {
+    "tested": {
+     "difference": 8.573540280857356,
+     "low": 5.469327420546932,
+     "high": 11.825572801182556,
+     "better": 146,
+     "worse": 72,
+     "p": 9.604233692013654e-08
+    },
+    "corrected": {
+     "difference": 8.27790096082779,
+     "low": 5.173688100517369,
+     "high": 11.529933481152991,
+     "better": 144,
+     "worse": 73,
+     "p": 2.0605635724698123e-07
+    }
+   }
+  },
+  "changed": {
+   "slip+mu": {
+    "runs": 1353,
+    "some_answer": 877,
+    "over_1_mm": 116,
+    "over_10_mm": 103,
+    "other_run": 271,
+    "now_caught": 7,
+    "no_longer": 7
+   },
+   "roll+mu": {
+    "runs": 1353,
+    "some_answer": 989,
+    "over_1_mm": 127,
+    "over_10_mm": 124,
+    "other_run": 213,
+    "now_caught": 10,
+    "no_longer": 7
+   },
+   "imm+mu": {
+    "runs": 1353,
+    "some_answer": 610,
+    "over_1_mm": 133,
+    "over_10_mm": 127,
+    "other_run": 245,
+    "now_caught": 8,
+    "no_longer": 4
+   }
+  },
+  "program_of_the_test": {
+   "evaluated": "2027-01-01 02:08:16",
+   "launches": 3500,
+   "count": 451,
+   "means": {
+    "slip+mu": {
+     "motion": 0.45306725794530667,
+     "lifted": 0.8883961566888395,
+     "time": 4.01868440502573
+    },
+    "roll+mu": {
+     "motion": 0.33111603843311155,
+     "lifted": 0.8514412416851441,
+     "time": 4.392342941611106
+    },
+    "imm+mu": {
+     "motion": 0.37028824833702884,
+     "lifted": 0.8566149297856614,
+     "time": 4.348573540280732
+    }
+   },
+   "primary": {
+    "a": "slip+mu",
+    "b": "roll+mu",
+    "measure": "motion",
+    "difference": 12.195121951219512,
+    "low": 8.869179600886918,
+    "high": 15.521064301552107,
+    "p": 1.0531801678107363e-12,
+    "better": 171,
+    "worse": 70,
+    "interval_ok": true,
+    "confirmed": true
+   },
+   "secondary": [
+    {
+     "a": "slip+mu",
+     "b": "roll+mu",
+     "measure": "lifted",
+     "difference": 3.6954915003695494,
+     "low": 1.7738359201773837,
+     "high": 5.691056910569106,
+     "p": 0.00010294710357113145,
+     "better": 72,
+     "worse": 38,
+     "interval_ok": true,
+     "holm": 0.00010294710357113145,
+     "confirmed": true
+    },
+    {
+     "a": "slip+mu",
+     "b": "roll+mu",
+     "measure": "time",
+     "difference": -0.37365853658537657,
+     "low": -0.49238174427200243,
+     "high": -0.25742682926829963,
+     "p": 4.9999750001249995e-06,
+     "better": 298,
+     "worse": 138,
+     "interval_ok": true,
+     "holm": 9.999950000249999e-06,
+     "confirmed": true
+    },
+    {
+     "a": "slip+mu",
+     "b": "imm+mu",
+     "measure": "motion",
+     "difference": 8.27790096082779,
+     "low": 5.173688100517369,
+     "high": 11.529933481152991,
+     "p": 2.0605635724698123e-07,
+     "better": 144,
+     "worse": 73,
+     "interval_ok": true,
+     "holm": 6.181690717409437e-07,
+     "confirmed": true
+    }
+   ]
+  }
+ }
+}

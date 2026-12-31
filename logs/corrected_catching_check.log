@@ -1,0 +1,7 @@
+4500 runs, 0 missing
+no answer differs in 1720 runs, identical to the stored run: 1720, NOT identical: 0 []
+   slip+mu  some answer differs in 982 of 1500 runs, by more than 1 mm in 130, by more than 10 mm in 113; questions per run 6348
+   roll+mu  some answer differs in 1106 of 1500 runs, by more than 1 mm in 140, by more than 10 mm in 137; questions per run 6732
+   imm+mu   some answer differs in 692 of 1500 runs, by more than 1 mm in 146, by more than 10 mm in 139; questions per run 6652
+runs with an error: stored 0, new 0, only new: []
+CHECK A1 PASSED

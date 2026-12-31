@@ -1,0 +1,10 @@
+2027-01-01 02:23:31 files of the networks for real balls
+tested    2026 roll: 12 files, 242 hits, largest difference to the stored errors (mm): {'2026_pooled': '0e+00', '2026_tuned': '0e+00', '2026_other': '0e+00', '2026_90': '0e+00'} PASSED
+tested    2026 slip: 12 files, 242 hits, largest difference to the stored errors (mm): {'2026_own_slip': '0e+00', '2026_pooled_slip': '0e+00', '2026_tuned_slip': '0e+00', '2026_other_slip': '0e+00'} PASSED
+tested    2025 roll: 12 files, 281 hits, largest difference to the stored errors (mm): {'2025_pooled': '0e+00', '2025_tuned': '0e+00', '2025_other': '0e+00', '2025_40': '0e+00'} PASSED
+tested    2025 slip: 12 files, 281 hits, largest difference to the stored errors (mm): {'2025_own_slip': '0e+00', '2025_pooled_slip': '0e+00', '2025_tuned_slip': '0e+00', '2025_other_slip': '0e+00'} PASSED
+corrected 2026 roll: 12 files, 242 hits, largest difference to the stored errors (mm): {'2026_pooled': '0e+00', '2026_tuned': '0e+00', '2026_other': '0e+00', '2026_90': '0e+00'} PASSED
+corrected 2026 slip: 12 files, 242 hits, largest difference to the stored errors (mm): {'2026_own_slip': '0e+00', '2026_pooled_slip': '0e+00', '2026_tuned_slip': '0e+00', '2026_other_slip': '0e+00'} PASSED
+corrected 2025 roll: 12 files, 281 hits, largest difference to the stored errors (mm): {'2025_pooled': '0e+00', '2025_tuned': '0e+00', '2025_other': '0e+00', '2025_40': '0e+00'} PASSED
+corrected 2025 slip: 12 files, 281 hits, largest difference to the stored errors (mm): {'2025_own_slip': '0e+00', '2025_pooled_slip': '0e+00', '2025_tuned_slip': '0e+00', '2025_other_slip': '0e+00'} PASSED
+ALL FILES PASSED 47 s

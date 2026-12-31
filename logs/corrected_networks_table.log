@@ -1,0 +1,75 @@
+CHECK B1 passed in all 15 combinations (inside of eval); CHECK B2 passed: largest difference 0.0e+00 mm
+===== Real balls 2026: mean error at 0.2 / 0.5 / 1.0 s, tested -> corrected; scatter of the three seeds at 0.5 s
+   rolling                                    33.79 ->  33.55    84.09 ->  83.62   150.70 -> 150.74
+   slip                                       30.86 ->  30.86    74.66 ->  74.65   139.56 -> 139.59
+   network on rolling, few                    27.91 ->  26.90    69.87 ->  68.08   136.40 -> 136.50
+   network on rolling, many                   26.67 ->  25.99    67.96 ->  65.69   132.67 -> 131.87   seeds [67.3, 68.9, 67.6] -> [65.7, 65.5, 65.8]
+   network on rolling, only the other event   33.23 ->  32.96    84.54 ->  83.47   152.25 -> 153.43   seeds [83.3, 84.8, 85.5] -> [80.5, 84.9, 85.0]
+   network on slip, few                       26.96 ->  26.88    67.62 ->  67.65   135.97 -> 136.02   seeds [67.5, 67.3, 68.0] -> [67.5, 67.6, 67.9]
+   network on slip, many                      25.75 ->  25.67    65.32 ->  65.27   132.31 -> 133.83   seeds [65.4, 65.5, 65.0] -> [66.0, 64.9, 64.8]
+   chosen way for many hits: {'tested': {'roll': 'pooled', 'slip': 'pooled'}, 'corrected': {'roll': 'pooled', 'slip': 'pooled'}}
+   2026: slip minus network on rolling, few, 0.5 s                                 +4.79 [ -0.21,  +9.50] no clear difference          ->  +6.57 [ +3.53,  +9.96] worse                        <== CHANGED
+   2026: slip minus network on rolling, many, 0.5 s                                +6.71 [ +2.65, +10.62] worse                        ->  +8.96 [ +6.59, +11.93] worse                        
+   2026: slip minus network on rolling, only the other event, 0.5 s                -9.87 [-15.29,  -4.91] better                       ->  -8.82 [-12.06,  -5.34] better                       
+   2026: network on slip, few minus network on rolling, few, 0.5 s                 -2.25 [ -6.72,  +1.55] no clear difference          ->  -0.43 [ -2.69,  +1.96] no clear difference          
+   2026: network on slip, many minus network on rolling, many, 0.5 s               -2.63 [ -5.56,  -0.20] better                       ->  -0.42 [ -1.61,  +1.23] no clear difference          <== CHANGED
+   2026: network on slip, few minus slip, 0.5 s                                    -7.05 [ -9.18,  -5.32] better                       ->  -7.00 [ -9.19,  -5.28] better                       
+   2026: network on slip, many minus slip, 0.5 s                                   -9.34 [-11.76,  -7.23] better                       ->  -9.39 [-11.85,  -7.24] better                       
+   2026: network on rolling, few minus rolling, 0.5 s                             -14.22 [-18.34, -10.43] better                       -> -15.54 [-18.73, -12.96] better                       
+   2026: network on rolling, many minus rolling, 0.5 s                            -16.14 [-19.80, -12.81] better                       -> -17.93 [-21.07, -15.18] better                       
+   2026: network on slip, few minus rolling, 0.5 s                                -16.47 [-19.30, -13.54] better                       -> -15.97 [-18.68, -13.31] better                       
+   2026: network on slip, many minus rolling, 0.5 s                               -18.77 [-21.68, -15.67] better                       -> -18.36 [-21.24, -15.47] better                       
+===== Real balls 2025: mean error at 0.2 / 0.5 / 1.0 s, tested -> corrected; scatter of the three seeds at 0.5 s
+   rolling                                    33.10 ->  33.05    94.05 ->  93.86   138.96 -> 138.96
+   slip                                       25.00 ->  24.98    65.26 ->  65.21   119.68 -> 119.68
+   network on rolling, few                    27.54 ->  27.45    83.84 ->  83.66   140.60 -> 140.60
+   network on rolling, many                   24.06 ->  23.79    64.15 ->  63.33   127.41 -> 126.80   seeds [62.9, 64.3, 65.2] -> [62.9, 63.8, 63.3]
+   network on rolling, only the other event   29.67 ->  28.47    76.97 ->  76.00   148.49 -> 148.92   seeds [76.3, 77.3, 77.3] -> [78.7, 74.4, 74.9]
+   network on slip, few                       25.60 ->  25.57    65.83 ->  65.78   128.64 -> 128.64   seeds [67.0, 65.3, 65.3] -> [66.9, 65.2, 65.2]
+   network on slip, many                      23.28 ->  23.43    61.70 ->  61.83   123.11 -> 122.79   seeds [60.8, 62.0, 62.3] -> [61.4, 62.0, 62.1]
+   chosen way for many hits: {'tested': {'roll': 'tuned', 'slip': 'pooled'}, 'corrected': {'roll': 'tuned', 'slip': 'pooled'}}
+   2025: slip minus network on rolling, few, 0.5 s                                -18.58 [-28.51,  -9.49] better                       -> -18.45 [-28.30,  -9.45] better                       
+   2025: slip minus network on rolling, many, 0.5 s                                +1.11 [ -1.01,  +3.59] no clear difference          ->  +1.87 [ -0.21,  +4.35] no clear difference          
+   2025: slip minus network on rolling, only the other event, 0.5 s               -11.71 [-14.96,  -7.91] better                       -> -10.79 [-13.85,  -7.13] better                       
+   2025: network on slip, few minus network on rolling, few, 0.5 s                -18.01 [-26.77,  -9.88] better                       -> -17.88 [-26.52,  -9.83] better                       
+   2025: network on slip, many minus network on rolling, many, 0.5 s               -2.46 [ -4.23,  -0.60] better                       ->  -1.50 [ -3.26,  +0.24] no clear difference          <== CHANGED
+   2025: network on slip, few minus slip, 0.5 s                                    +0.57 [ -0.60,  +1.84] no clear difference          ->  +0.58 [ -0.60,  +1.89] no clear difference          
+   2025: network on slip, many minus slip, 0.5 s                                   -3.57 [ -5.12,  -2.27] better                       ->  -3.37 [ -4.95,  -2.11] better                       
+   2025: slip minus network on rolling, many, 1.0 s                                -7.74 [-13.63,  -1.59] better                       ->  -7.12 [-12.46,  -1.53] better                       
+   2025: network on rolling, few minus rolling, 0.5 s                             -10.21 [-21.49,  +1.41] no clear difference          -> -10.20 [-21.50,  +1.44] no clear difference          
+   2025: network on rolling, many minus rolling, 0.5 s                            -29.90 [-34.72, -25.67] better                       -> -30.52 [-35.61, -25.96] better                       
+   2025: network on slip, few minus rolling, 0.5 s                                -28.22 [-33.97, -22.91] better                       -> -28.07 [-33.92, -22.63] better                       
+   2025: network on slip, many minus rolling, 0.5 s                               -32.35 [-37.26, -27.73] better                       -> -32.02 [-37.04, -27.32] better                       
+===== Simulation, 0.5 s ahead, learned on B
+   B_C all_real              roll+mu 73.67 -> 73.72; slip+mu 54.69 -> 54.73; res(roll+mu) 60.16 -> 60.37; res(slip+mu) 55.48 -> 55.63
+   B_C all_real: slip filter minus network on rolling                              -5.46 [ -6.98,  -4.02] better                       ->  -5.64 [ -7.10,  -4.21] better                       
+      network on slip minus slip filter:  +0.79 [ +0.47,  +1.12] worse ->  +0.90 [ +0.57,  +1.24] worse; within 4 mm: True -> True
+   B_C ideal                 roll+mu 52.17 -> 52.17; slip+mu 39.22 -> 39.16; res(roll+mu) 41.56 -> 41.44; res(slip+mu) 38.75 -> 37.81
+      network on slip minus slip filter:  -0.48 [ -0.88,  -0.10] better ->  -1.34 [ -1.84,  -0.87] better; within 4 mm: True -> True
+   B_C noise                 roll+mu 56.22 -> 56.25; slip+mu 41.29 -> 41.27; res(roll+mu) 44.04 -> 44.03; res(slip+mu) 41.84 -> 41.83
+      network on slip minus slip filter:  +0.55 [ +0.25,  +0.84] worse ->  +0.56 [ +0.27,  +0.85] worse; within 4 mm: True -> True
+   B_C all_plane             roll+mu 62.99 -> 63.01; slip+mu 48.19 -> 48.16; res(roll+mu) 51.71 -> 51.59; res(slip+mu) 49.31 -> 49.33
+      network on slip minus slip filter:  +1.12 [ +0.81,  +1.46] worse ->  +1.17 [ +0.85,  +1.53] worse; within 4 mm: True -> True
+   B_C dropout_silent_noisy  roll+mu 88.79 -> 88.93; slip+mu 79.54 -> 79.54; res(roll+mu) 71.42 -> 71.88; res(slip+mu) 64.23 -> 63.93; slip+mu (test) 46.34 -> 46.32; res(slip+mu) (test) 46.92 -> 46.93
+   B_C dropout_silent_noisy: network on slip minus slip filter                    -15.31 [-19.47, -11.59] better                       -> -15.61 [-19.79, -11.85] better                       
+      with the test for repeated images: network on slip minus slip filter:  +0.58 [ +0.02,  +1.08] worse ->  +0.61 [ +0.04,  +1.10] worse; within 4 mm: True -> True
+   B_D all_real              roll+mu 56.10 -> 56.19; slip+mu 47.95 -> 47.93; res(roll+mu) 50.37 -> 50.46; res(slip+mu) 45.59 -> 45.60
+      network on slip minus slip filter:  -2.35 [ -2.71,  -2.01] better ->  -2.33 [ -2.69,  -1.98] better; within 4 mm: True -> True
+   B_B all_real              roll+mu 62.50 -> 62.54; slip+mu 46.89 -> 46.83; res(roll+mu) 52.92 -> 52.93; res(slip+mu) 46.02 -> 45.97
+      network on slip minus slip filter:  -0.87 [ -1.35,  -0.45] better ->  -0.86 [ -1.35,  -0.42] better; within 4 mm: True -> True
+   B_A all_real              roll+mu 99.72 -> 99.77; slip+mu 108.46 -> 108.45; res(roll+mu) 100.86 -> 100.79; res(slip+mu) 103.97 -> 104.04
+   B_B ideal                 roll+mu 45.11 -> 45.11; slip+mu 32.03 -> 32.02; res(slip+mu) 30.86 -> 30.54
+      network on slip minus slip filter:  -1.18 [ -1.65,  -0.68] better ->  -1.49 [ -2.01,  -0.92] better; within 4 mm: True -> True
+   B_B noise                 roll+mu 49.01 -> 49.02; slip+mu 34.80 -> 34.81; res(slip+mu) 34.33 -> 34.32
+      network on slip minus slip filter:  -0.47 [ -1.17,  +0.57] no clear difference ->  -0.50 [ -1.21,  +0.60] no clear difference; within 4 mm: True -> True
+   B_B all_plane             roll+mu 53.83 -> 53.85; slip+mu 38.75 -> 38.74; res(slip+mu) 38.03 -> 38.02
+      network on slip minus slip filter:  -0.72 [ -1.11,  -0.31] better ->  -0.72 [ -1.13,  -0.30] better; within 4 mm: True -> True
+   B_D ideal                 roll+mu 38.44 -> 38.43; slip+mu 33.67 -> 33.67; res(slip+mu) 30.93 -> 30.66
+      network on slip minus slip filter:  -2.75 [ -3.15,  -2.34] better ->  -3.01 [ -3.45,  -2.56] better; within 4 mm: True -> True
+   B_D noise                 roll+mu 43.10 -> 43.13; slip+mu 36.52 -> 36.51; res(slip+mu) 33.94 -> 33.94
+      network on slip minus slip filter:  -2.58 [ -2.94,  -2.23] better ->  -2.56 [ -2.92,  -2.21] better; within 4 mm: True -> True
+   B_D all_plane             roll+mu 47.17 -> 47.17; slip+mu 40.51 -> 40.51; res(slip+mu) 37.92 -> 37.87
+      network on slip minus slip filter:  -2.59 [ -2.98,  -2.20] better ->  -2.64 [ -3.04,  -2.25] better; within 4 mm: True -> True
+   dev_C all_real              roll+mu 72.79 -> 72.91; slip+mu 56.38 -> 56.43; res(roll+mu) 59.80 -> 60.09; res(slip+mu) 56.69 -> 57.04
+   dev_C all_real: slip filter minus network on rolling                            -3.42 [ -7.12,  +0.53] no clear difference          ->  -3.65 [ -7.31,  +0.27] no clear difference          
+===== 39 comparisons, 3 change their answer: ['2026: slip minus network on rolling, few, 0.5 s', '2026: network on slip, many minus network on rolling, many, 0.5 s', '2025: network on slip, many minus network on rolling, many, 0.5 s']

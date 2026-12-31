@@ -63,3 +63,9 @@ were committed before the first run whose result we report. The paper calls them
 the tests repeated with corrected programs (`docs/corrected_programs_design.md`). Their rules were written before the first run,
 but they were committed only together with the results. So the commits do not prove this order. The logs of the second analysis
 name the checksum of its rules (`8196bebde95b21dc`, the first 16 digits of the SHA-256 of that file).
+
+**The repetition of the catching tests and of the networks on top of a filter** (`docs/corrected_catching_design.md`, 31 December
+2026 and 1 January 2027): its rules were written before the first run at 19:08, but they were committed while the runs went on
+(`69952bba6701ea74c3593c510ea3a41f467b80c7`, 2026-12-31 20:04:33 +0300). At that time no share of the catching runs had been
+looked at. Of the networks one single result had been seen (`docs/corrected_catching_results.md`, "Seen too early"). The logs name
+the checksum of the rules (`eee5a47e3e14ea38`).

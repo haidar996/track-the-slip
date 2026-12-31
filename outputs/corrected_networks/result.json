@@ -1,0 +1,1644 @@
+{
+ "real": {
+  "2026": {
+   "mean": {
+    "tested": {
+     "rolling": [
+      33.79053983710852,
+      84.09067011520709,
+      150.70270276152436
+     ],
+     "slip": [
+      30.85607212852313,
+      74.66386392582227,
+      139.55785497097534
+     ],
+     "network on rolling, few": [
+      27.908546447753906,
+      69.87065887451172,
+      136.39639282226562
+     ],
+     "network on rolling, many": [
+      26.67254638671875,
+      67.95509338378906,
+      132.6749267578125
+     ],
+     "network on rolling, only the other event": [
+      33.22545623779297,
+      84.53533172607422,
+      152.25384521484375
+     ],
+     "network on slip, few": [
+      26.956789016723633,
+      67.61722564697266,
+      135.9656982421875
+     ],
+     "network on slip, many": [
+      25.750566482543945,
+      65.32269287109375,
+      132.3130340576172
+     ]
+    },
+    "corrected": {
+     "rolling": [
+      33.54673230220322,
+      83.62295090860614,
+      150.74466829781994
+     ],
+     "slip": [
+      30.858531564461572,
+      74.65364341881568,
+      139.59023052065234
+     ],
+     "network on rolling, few": [
+      26.898714065551758,
+      68.08345031738281,
+      136.50161743164062
+     ],
+     "network on rolling, many": [
+      25.99433708190918,
+      65.68877410888672,
+      131.87045288085938
+     ],
+     "network on rolling, only the other event": [
+      32.957584381103516,
+      83.46902465820312,
+      153.42820739746094
+     ],
+     "network on slip, few": [
+      26.87555694580078,
+      67.64997100830078,
+      136.01979064941406
+     ],
+     "network on slip, many": [
+      25.666728973388672,
+      65.26583862304688,
+      133.83163452148438
+     ]
+    }
+   },
+   "seeds": {
+    "tested": {
+     "network on rolling, many": [
+      67.33189392089844,
+      68.9189224243164,
+      67.61448669433594
+     ],
+     "network on rolling, only the other event": [
+      83.25772857666016,
+      84.84410858154297,
+      85.50419616699219
+     ],
+     "network on slip, few": [
+      67.48661804199219,
+      67.33988189697266,
+      68.02526092529297
+     ],
+     "network on slip, many": [
+      65.44963073730469,
+      65.48192596435547,
+      65.03654479980469
+     ]
+    },
+    "corrected": {
+     "network on rolling, many": [
+      65.73391723632812,
+      65.52985382080078,
+      65.80248260498047
+     ],
+     "network on rolling, only the other event": [
+      80.52722930908203,
+      84.896240234375,
+      84.98348999023438
+     ],
+     "network on slip, few": [
+      67.46864318847656,
+      67.60462951660156,
+      67.87664031982422
+     ],
+     "network on slip, many": [
+      66.0493392944336,
+      64.93751525878906,
+      64.81059265136719
+     ]
+    }
+   },
+   "way": {
+    "tested": {
+     "validation": {
+      "roll": {
+       "pooled": 42.60089248418808,
+       "other": 56.685127317905426,
+       "tuned": 43.582733720541
+      },
+      "slip": {
+       "own": 43.125798304875694,
+       "pooled": 41.705671697854996,
+       "other": 55.13114854693413,
+       "tuned": 42.9343618452549
+      }
+     },
+     "chosen": {
+      "roll": "pooled",
+      "slip": "pooled"
+     }
+    },
+    "corrected": {
+     "validation": {
+      "roll": {
+       "pooled": 42.45223601659139,
+       "other": 55.89578549067179,
+       "tuned": 43.560038010279335
+      },
+      "slip": {
+       "own": 43.00239309668541,
+       "pooled": 41.67720675468445,
+       "other": 54.89165832599004,
+       "tuned": 42.81611119707426
+      }
+     },
+     "chosen": {
+      "roll": "pooled",
+      "slip": "pooled"
+     }
+    }
+   },
+   "compare": {
+    "slip minus network on rolling, few, 0.5 s": {
+     "tested": {
+      "difference": 4.793198950947541,
+      "low": -0.21379594740145635,
+      "high": 9.500779303247976,
+      "matches_better": 2.0
+     },
+     "corrected": {
+      "difference": 6.570188557687025,
+      "low": 3.5336037458727394,
+      "high": 9.961260401260907,
+      "matches_better": 2.0
+     }
+    },
+    "slip minus network on rolling, many, 0.5 s": {
+     "tested": {
+      "difference": 6.708767282989132,
+      "low": 2.652437546033099,
+      "high": 10.616013915455257,
+      "matches_better": 1.0
+     },
+     "corrected": {
+      "difference": 8.964891224734195,
+      "low": 6.593558765903621,
+      "high": 11.926291352248727,
+      "matches_better": 0.0
+     }
+    },
+    "slip minus network on rolling, only the other event, 0.5 s": {
+     "tested": {
+      "difference": -9.871478223675807,
+      "low": -15.291099060610756,
+      "high": -4.911927538522891,
+      "matches_better": 15.0
+     },
+     "corrected": {
+      "difference": -8.815344968237026,
+      "low": -12.05502238989168,
+      "high": -5.3409798877115096,
+      "matches_better": 14.0
+     }
+    },
+    "network on slip, few minus network on rolling, few, 0.5 s": {
+     "tested": {
+      "difference": -2.253413677215576,
+      "low": -6.720131979576191,
+      "high": 1.5519008155834915,
+      "matches_better": 11.0
+     },
+     "corrected": {
+      "difference": -0.4334862232208252,
+      "low": -2.6879023788584453,
+      "high": 1.9606246672267678,
+      "matches_better": 10.0
+     }
+    },
+    "network on slip, many minus network on rolling, many, 0.5 s": {
+     "tested": {
+      "difference": -2.632396697998047,
+      "low": -5.561364736696229,
+      "high": -0.1974722597121933,
+      "matches_better": 11.0
+     },
+     "corrected": {
+      "difference": -0.4229348599910736,
+      "low": -1.606265778677034,
+      "high": 1.226227763830789,
+      "matches_better": 9.0
+     }
+    },
+    "network on slip, few minus slip, 0.5 s": {
+     "tested": {
+      "difference": -7.046612572991875,
+      "low": -9.181377291977052,
+      "high": -5.3158873990088695,
+      "matches_better": 16.0
+     },
+     "corrected": {
+      "difference": -7.003674617364528,
+      "low": -9.19060488391745,
+      "high": -5.275029948187456,
+      "matches_better": 16.0
+     }
+    },
+    "network on slip, many minus slip, 0.5 s": {
+     "tested": {
+      "difference": -9.34116359872929,
+      "low": -11.75683956798505,
+      "high": -7.228666935975964,
+      "matches_better": 16.0
+     },
+     "corrected": {
+      "difference": -9.387826040637535,
+      "low": -11.853680774591563,
+      "high": -7.23818001987412,
+      "matches_better": 16.0
+     }
+    },
+    "network on rolling, few minus rolling, 0.5 s": {
+     "tested": {
+      "difference": -14.220005140332413,
+      "low": -18.338630610890686,
+      "high": -10.427959535537912,
+      "matches_better": 17.0
+     },
+     "corrected": {
+      "difference": -15.539496047477543,
+      "low": -18.72531521696549,
+      "high": -12.963623045084235,
+      "matches_better": 17.0
+     }
+    },
+    "network on rolling, many minus rolling, 0.5 s": {
+     "tested": {
+      "difference": -16.135573472374006,
+      "low": -19.798884871720148,
+      "high": -12.81232892901865,
+      "matches_better": 17.0
+     },
+     "corrected": {
+      "difference": -17.93419871452471,
+      "low": -21.07261318400034,
+      "high": -15.179219224109781,
+      "matches_better": 17.0
+     }
+    },
+    "network on slip, few minus rolling, 0.5 s": {
+     "tested": {
+      "difference": -16.47341876237675,
+      "low": -19.304681252911788,
+      "high": -13.535312961926929,
+      "matches_better": 16.0
+     },
+     "corrected": {
+      "difference": -15.972982107155046,
+      "low": -18.68293642649077,
+      "high": -13.31233315915082,
+      "matches_better": 16.0
+     }
+    },
+    "network on slip, many minus rolling, 0.5 s": {
+     "tested": {
+      "difference": -18.76796978811416,
+      "low": -21.67939419288515,
+      "high": -15.665738572942631,
+      "matches_better": 16.0
+     },
+     "corrected": {
+      "difference": -18.357133530428055,
+      "low": -21.236263609711997,
+      "high": -15.465708009696309,
+      "matches_better": 16.0
+     }
+    }
+   }
+  },
+  "2025": {
+   "mean": {
+    "tested": {
+     "rolling": [
+      33.10231656310376,
+      94.04740225266276,
+      138.959467513296
+     ],
+     "slip": [
+      24.998150302205747,
+      65.26025137655971,
+      119.67632920324911
+     ],
+     "network on rolling, few": [
+      27.542587280273438,
+      83.84063720703125,
+      140.59783935546875
+     ],
+     "network on rolling, many": [
+      24.06192970275879,
+      64.1512222290039,
+      127.41319274902344
+     ],
+     "network on rolling, only the other event": [
+      29.66793441772461,
+      76.9721450805664,
+      148.48585510253906
+     ],
+     "network on slip, few": [
+      25.59821891784668,
+      65.82626342773438,
+      128.64016723632812
+     ],
+     "network on slip, many": [
+      23.282852172851562,
+      61.695045471191406,
+      123.10955047607422
+     ]
+    },
+    "corrected": {
+     "rolling": [
+      33.04726727424322,
+      93.85787433673681,
+      138.959467513296
+     ],
+     "slip": [
+      24.980526163826898,
+      65.20521296921372,
+      119.67632539489323
+     ],
+     "network on rolling, few": [
+      27.449851989746094,
+      83.65862274169922,
+      140.59783935546875
+     ],
+     "network on rolling, many": [
+      23.792003631591797,
+      63.33306884765625,
+      126.79821014404297
+     ],
+     "network on rolling, only the other event": [
+      28.466691970825195,
+      75.99649047851562,
+      148.91807556152344
+     ],
+     "network on slip, few": [
+      25.57453155517578,
+      65.78300476074219,
+      128.64016723632812
+     ],
+     "network on slip, many": [
+      23.432621002197266,
+      61.83447265625,
+      122.78907775878906
+     ]
+    }
+   },
+   "seeds": {
+    "tested": {
+     "network on rolling, many": [
+      62.92832946777344,
+      64.34063720703125,
+      65.18474578857422
+     ],
+     "network on rolling, only the other event": [
+      76.2903060913086,
+      77.28489685058594,
+      77.34124755859375
+     ],
+     "network on slip, few": [
+      66.95389556884766,
+      65.26241302490234,
+      65.26241302490234
+     ],
+     "network on slip, many": [
+      60.78984832763672,
+      61.96891784667969,
+      62.32638931274414
+     ]
+    },
+    "corrected": {
+     "network on rolling, many": [
+      62.927162170410156,
+      63.76317596435547,
+      63.308860778808594
+     ],
+     "network on rolling, only the other event": [
+      78.71044921875,
+      74.38687133789062,
+      74.89210510253906
+     ],
+     "network on slip, few": [
+      66.9342269897461,
+      65.2073745727539,
+      65.2073745727539
+     ],
+     "network on slip, many": [
+      61.42772674560547,
+      61.99869155883789,
+      62.07697677612305
+     ]
+    }
+   },
+   "way": {
+    "tested": {
+     "validation": {
+      "roll": {
+       "pooled": 57.42676121493181,
+       "other": 59.52482918898264,
+       "tuned": 56.392461682359375
+      },
+      "slip": {
+       "own": 60.65959483385086,
+       "pooled": 52.48031268517176,
+       "other": 57.89638186494509,
+       "tuned": 54.49461874862512
+      }
+     },
+     "chosen": {
+      "roll": "tuned",
+      "slip": "pooled"
+     }
+    },
+    "corrected": {
+     "validation": {
+      "roll": {
+       "pooled": 57.28928496440252,
+       "other": 58.72417613863945,
+       "tuned": 56.401982282598816
+      },
+      "slip": {
+       "own": 60.65959483385086,
+       "pooled": 52.998087679346405,
+       "other": 57.786901791890465,
+       "tuned": 58.00416631003221
+      }
+     },
+     "chosen": {
+      "roll": "tuned",
+      "slip": "pooled"
+     }
+    }
+   },
+   "compare": {
+    "slip minus network on rolling, few, 0.5 s": {
+     "tested": {
+      "difference": -18.58040313333669,
+      "low": -28.512945485150954,
+      "high": -9.487689406500273,
+      "matches_better": 16.0
+     },
+     "corrected": {
+      "difference": -18.45343126604854,
+      "low": -28.299614794906788,
+      "high": -9.449253498390643,
+      "matches_better": 16.0
+     }
+    },
+    "slip minus network on rolling, many, 0.5 s": {
+     "tested": {
+      "difference": 1.1090151569143534,
+      "low": -1.011742354889821,
+      "high": 3.5919319217632797,
+      "matches_better": 6.0
+     },
+     "corrected": {
+      "difference": 1.872147956763907,
+      "low": -0.20683126485115746,
+      "high": 4.352843157426035,
+      "matches_better": 6.0
+     }
+    },
+    "slip minus network on rolling, only the other event, 0.5 s": {
+     "tested": {
+      "difference": -11.71190158634706,
+      "low": -14.964505381606532,
+      "high": -7.914172751321575,
+      "matches_better": 18.0
+     },
+     "corrected": {
+      "difference": -10.791261505347917,
+      "low": -13.850343686895489,
+      "high": -7.126711201180906,
+      "matches_better": 18.0
+     }
+    },
+    "network on slip, few minus network on rolling, few, 0.5 s": {
+     "tested": {
+      "difference": -18.014413833618164,
+      "low": -26.769106601595677,
+      "high": -9.879832510158602,
+      "matches_better": 18.0
+     },
+     "corrected": {
+      "difference": -17.87565040588379,
+      "low": -26.517108879278602,
+      "high": -9.833498710223179,
+      "matches_better": 18.0
+     }
+    },
+    "network on slip, many minus network on rolling, many, 0.5 s": {
+     "tested": {
+      "difference": -2.456183433532715,
+      "low": -4.229090986060026,
+      "high": -0.5978361701791867,
+      "matches_better": 13.0
+     },
+     "corrected": {
+      "difference": -1.4986016750335693,
+      "low": -3.2628351118881675,
+      "high": 0.23806773659004918,
+      "matches_better": 12.0
+     }
+    },
+    "network on slip, few minus slip, 0.5 s": {
+     "tested": {
+      "difference": 0.5659884827717115,
+      "low": -0.5955000002699024,
+      "high": 1.8427618491459046,
+      "matches_better": 13.0
+     },
+     "corrected": {
+      "difference": 0.5777793117258077,
+      "low": -0.6017008490378527,
+      "high": 1.8908651992244114,
+      "matches_better": 13.0
+     }
+    },
+    "network on slip, many minus slip, 0.5 s": {
+     "tested": {
+      "difference": -3.565198706665444,
+      "low": -5.121027691454704,
+      "high": -2.26757761182029,
+      "matches_better": 18.0
+     },
+     "corrected": {
+      "difference": -3.370749593342867,
+      "low": -4.945939978077523,
+      "high": -2.1123553336059073,
+      "matches_better": 18.0
+     }
+    },
+    "slip minus network on rolling, many, 1.0 s": {
+     "tested": {
+      "difference": -7.73690870526663,
+      "low": -13.629904536720876,
+      "high": -1.5850589812947105,
+      "matches_better": 13.0
+     },
+     "corrected": {
+      "difference": -7.121860364867361,
+      "low": -12.459946261892568,
+      "high": -1.525569697706124,
+      "matches_better": 14.0
+     }
+    },
+    "network on rolling, few minus rolling, 0.5 s": {
+     "tested": {
+      "difference": -10.206747742766291,
+      "low": -21.494417851232154,
+      "high": 1.409670425784285,
+      "matches_better": 17.0
+     },
+     "corrected": {
+      "difference": -10.199230101474482,
+      "low": -21.49915172187734,
+      "high": 1.4378299761171012,
+      "matches_better": 17.0
+     }
+    },
+    "network on rolling, many minus rolling, 0.5 s": {
+     "tested": {
+      "difference": -29.89616603301733,
+      "low": -34.71740587197739,
+      "high": -25.672220832674657,
+      "matches_better": 20.0
+     },
+     "corrected": {
+      "difference": -30.52480932428693,
+      "low": -35.60677768162377,
+      "high": -25.957457017269032,
+      "matches_better": 20.0
+     }
+    },
+    "network on slip, few minus rolling, 0.5 s": {
+     "tested": {
+      "difference": -28.22116239333127,
+      "low": -33.96792438315464,
+      "high": -22.913109860623006,
+      "matches_better": 20.0
+     },
+     "corrected": {
+      "difference": -28.074882055797215,
+      "low": -33.9167127037228,
+      "high": -22.629052522078986,
+      "matches_better": 20.0
+     }
+    },
+    "network on slip, many minus rolling, 0.5 s": {
+     "tested": {
+      "difference": -32.35234958276843,
+      "low": -37.261403194961595,
+      "high": -27.728765268293458,
+      "matches_better": 20.0
+     },
+     "corrected": {
+      "difference": -32.02341096086589,
+      "low": -37.043291519528005,
+      "high": -27.315956194646283,
+      "matches_better": 20.0
+     }
+    }
+   }
+  }
+ },
+ "simulation": {
+  "mean": {
+   "B_C all_real": {
+    "roll+mu": [
+     73.6662025027568,
+     73.72419735577493
+    ],
+    "slip+mu": [
+     54.6927593227733,
+     54.73169345044283
+    ],
+    "res(roll+mu)": [
+     60.155717456039106,
+     60.372214533355105
+    ],
+    "res(slip+mu)": [
+     55.479525007528544,
+     55.628958782062526
+    ]
+   },
+   "B_C ideal": {
+    "roll+mu": [
+     52.16972442482322,
+     52.17017261553207
+    ],
+    "slip+mu": [
+     39.224522042660986,
+     39.15722211211847
+    ],
+    "res(roll+mu)": [
+     41.558851288674276,
+     41.439167917599605
+    ],
+    "res(slip+mu)": [
+     38.74641731350947,
+     37.813575142759284
+    ]
+   },
+   "B_C noise": {
+    "roll+mu": [
+     56.22472220311082,
+     56.24559414198792
+    ],
+    "slip+mu": [
+     41.288552416713394,
+     41.27492751757039
+    ],
+    "res(roll+mu)": [
+     44.03588064630333,
+     44.03061192674353
+    ],
+    "res(slip+mu)": [
+     41.83860085882222,
+     41.83458707942866
+    ]
+   },
+   "B_C all_plane": {
+    "roll+mu": [
+     62.9874822417153,
+     63.013979267075314
+    ],
+    "slip+mu": [
+     48.19412069222819,
+     48.160606646913436
+    ],
+    "res(roll+mu)": [
+     51.70522681898262,
+     51.58755991841756
+    ],
+    "res(slip+mu)": [
+     49.309729039892666,
+     49.33400803074048
+    ]
+   },
+   "B_C dropout_silent_noisy": {
+    "roll+mu": [
+     88.79059122391097,
+     88.92726265857671
+    ],
+    "slip+mu": [
+     79.53948893660545,
+     79.54487243271005
+    ],
+    "res(roll+mu)": [
+     71.41864694823478,
+     71.87942687746487
+    ],
+    "res(slip+mu)": [
+     64.22789151249886,
+     63.92990983451219
+    ],
+    "slip+mu (test)": [
+     46.33510042860408,
+     46.322499081432184
+    ],
+    "res(slip+mu) (test)": [
+     46.91966255789924,
+     46.93166165242267
+    ]
+   },
+   "B_D all_real": {
+    "roll+mu": [
+     56.09922946558774,
+     56.18792683815278
+    ],
+    "slip+mu": [
+     47.9470088666059,
+     47.93208104785194
+    ],
+    "res(roll+mu)": [
+     50.372073010247504,
+     50.46109724208382
+    ],
+    "res(slip+mu)": [
+     45.593753950110326,
+     45.60279113156217
+    ]
+   },
+   "B_B all_real": {
+    "roll+mu": [
+     62.50149634880932,
+     62.53565833109901
+    ],
+    "slip+mu": [
+     46.890942400241,
+     46.82879742403926
+    ],
+    "res(roll+mu)": [
+     52.92430048584446,
+     52.92801954298446
+    ],
+    "res(slip+mu)": [
+     46.01844667234333,
+     45.97339394051237
+    ]
+   },
+   "B_A all_real": {
+    "roll+mu": [
+     99.71673047473146,
+     99.76661228138639
+    ],
+    "slip+mu": [
+     108.45561233683004,
+     108.44552464300305
+    ],
+    "res(roll+mu)": [
+     100.86445008981065,
+     100.79262025569936
+    ],
+    "res(slip+mu)": [
+     103.97426389606359,
+     104.04306532703775
+    ]
+   },
+   "B_B ideal": {
+    "roll+mu": [
+     45.114801809549235,
+     45.1138590390271
+    ],
+    "slip+mu": [
+     32.03199364589779,
+     32.02281144215223
+    ],
+    "res(slip+mu)": [
+     30.85658778107223,
+     30.537021633684716
+    ]
+   },
+   "B_B noise": {
+    "roll+mu": [
+     49.01050542410669,
+     49.01684470213164
+    ],
+    "slip+mu": [
+     34.80160227027053,
+     34.8135425663651
+    ],
+    "res(slip+mu)": [
+     34.32781698756582,
+     34.316209175109975
+    ]
+   },
+   "B_B all_plane": {
+    "roll+mu": [
+     53.83084557330188,
+     53.85190760618477
+    ],
+    "slip+mu": [
+     38.74758775645638,
+     38.73580685524932
+    ],
+    "res(slip+mu)": [
+     38.03149745185606,
+     38.01555213372628
+    ]
+   },
+   "B_D ideal": {
+    "roll+mu": [
+     38.43685066765525,
+     38.429763785753494
+    ],
+    "slip+mu": [
+     33.673542938368584,
+     33.667916649175275
+    ],
+    "res(slip+mu)": [
+     30.92511393731661,
+     30.661658640210078
+    ]
+   },
+   "B_D noise": {
+    "roll+mu": [
+     43.10330391711097,
+     43.12509021658188
+    ],
+    "slip+mu": [
+     36.51998807071474,
+     36.50909913659098
+    ],
+    "res(slip+mu)": [
+     33.93934163442901,
+     33.944893707082485
+    ]
+   },
+   "B_D all_plane": {
+    "roll+mu": [
+     47.16822861167977,
+     47.17451641815805
+    ],
+    "slip+mu": [
+     40.505907353409256,
+     40.512874703060994
+    ],
+    "res(slip+mu)": [
+     37.91735368280445,
+     37.87295100188941
+    ]
+   },
+   "dev_C all_real": {
+    "roll+mu": [
+     72.79155091905776,
+     72.9060390785404
+    ],
+    "slip+mu": [
+     56.381238598624854,
+     56.43364416006898
+    ],
+    "res(roll+mu)": [
+     59.8009413763624,
+     60.08510535479585
+    ],
+    "res(slip+mu)": [
+     56.689781033451524,
+     57.03766885806839
+    ]
+   }
+  },
+  "seeds": {
+   "B_C all_real": {
+    "res(roll+mu)": [
+     [
+      60.34111640200385,
+      59.786984033746016,
+      60.339051932367454
+     ],
+     [
+      60.26157856837601,
+      60.20442573540172,
+      60.65063929628761
+     ]
+    ],
+    "res(slip+mu)": [
+     [
+      55.40323245311045,
+      55.43945711992766,
+      55.595885449547524
+     ],
+     [
+      55.58478197431053,
+      55.81703828570974,
+      55.4850560861673
+     ]
+    ]
+   },
+   "B_C ideal": {
+    "res(roll+mu)": [
+     [
+      41.59919780852077,
+      41.346520919532466,
+      41.73083513796957
+     ],
+     [
+      41.26146031304072,
+      41.39878623819996,
+      41.65725720155814
+     ]
+    ],
+    "res(slip+mu)": [
+     [
+      38.7219396167735,
+      38.546069388763186,
+      38.97124293499173
+     ],
+     [
+      37.439792802520984,
+      37.05668676348008,
+      38.94424586227681
+     ]
+    ]
+   },
+   "B_C noise": {
+    "res(roll+mu)": [
+     [
+      43.97969923407761,
+      44.026032698749184,
+      44.1019100060832
+     ],
+     [
+      43.85989027863472,
+      44.054813383275096,
+      44.17713211832077
+     ]
+    ],
+    "res(slip+mu)": [
+     [
+      41.75464894563926,
+      41.689259847299894,
+      42.07189378352753
+     ],
+     [
+      41.87950077180643,
+      41.595512473743824,
+      42.02874799273574
+     ]
+    ]
+   },
+   "B_C all_plane": {
+    "res(roll+mu)": [
+     [
+      51.55451789075564,
+      51.48025993796633,
+      52.080902628225886
+     ],
+     [
+      51.498930307446265,
+      51.520459972226256,
+      51.74328947558016
+     ]
+    ],
+    "res(slip+mu)": [
+     [
+      49.40820759207549,
+      49.104584111527274,
+      49.41639541607523
+     ],
+     [
+      49.393181747308,
+      49.267575819517766,
+      49.34126652539569
+     ]
+    ]
+   },
+   "B_C dropout_silent_noisy": {
+    "res(roll+mu)": [
+     [
+      74.26454642826194,
+      69.43512967799352,
+      70.55626473844889
+     ],
+     [
+      74.21878316677173,
+      69.33618948709132,
+      72.08330797853155
+     ]
+    ],
+    "res(slip+mu)": [
+     [
+      64.12575401792309,
+      64.2101033839631,
+      64.34781713561037
+     ],
+     [
+      64.47509328517597,
+      63.20636894766633,
+      64.10826727069427
+     ]
+    ],
+    "res(slip+mu) (test)": [
+     [
+      46.9817232522726,
+      46.84309349080522,
+      46.934170930619885
+     ],
+     [
+      47.107786528541915,
+      46.7514750174391,
+      46.93572341128699
+     ]
+    ]
+   },
+   "B_D all_real": {
+    "res(roll+mu)": [
+     [
+      50.36419784370644,
+      50.40452628014517,
+      50.34749490689094
+     ],
+     [
+      50.44066511004373,
+      50.4819319763331,
+      50.460694639874625
+     ]
+    ],
+    "res(slip+mu)": [
+     [
+      45.56933183313033,
+      45.74728233976772,
+      45.46464767743294
+     ],
+     [
+      45.553699892924634,
+      45.64696274340157,
+      45.60771075836033
+     ]
+    ]
+   },
+   "B_B all_real": {
+    "res(roll+mu)": [
+     [
+      52.95697355455924,
+      52.741767305939455,
+      53.07416059703468
+     ],
+     [
+      52.95730629836083,
+      52.70211704083297,
+      53.124635289759595
+     ]
+    ],
+    "res(slip+mu)": [
+     [
+      45.86160307277654,
+      46.16310814261091,
+      46.03062880164256
+     ],
+     [
+      45.836055124912484,
+      46.05853269360356,
+      46.02559400302109
+     ]
+    ]
+   },
+   "B_A all_real": {
+    "res(roll+mu)": [
+     [
+      100.50272195748086,
+      101.24598993741232,
+      100.84463837453873
+     ],
+     [
+      100.9840632514784,
+      100.62377868659112,
+      100.77001882902857
+     ]
+    ],
+    "res(slip+mu)": [
+     [
+      104.02481823978624,
+      103.99939172348263,
+      103.89858172492184
+     ],
+     [
+      103.95239572612343,
+      103.98334277057577,
+      104.19345748441405
+     ]
+    ]
+   },
+   "B_B ideal": {
+    "res(slip+mu)": [
+     [
+      30.776482301950544,
+      30.907612130490797,
+      30.88566891077534
+     ],
+     [
+      30.47396611256615,
+      30.198981853359683,
+      30.938116935128313
+     ]
+    ]
+   },
+   "B_B noise": {
+    "res(slip+mu)": [
+     [
+      34.259311451504985,
+      34.4324694868418,
+      34.29167002435065
+     ],
+     [
+      34.30394905123373,
+      34.36686731930151,
+      34.27781115479468
+     ]
+    ]
+   },
+   "B_B all_plane": {
+    "res(slip+mu)": [
+     [
+      38.00244995111034,
+      38.03152972177233,
+      38.06051268268551
+     ],
+     [
+      38.07069039163962,
+      37.997613373768644,
+      37.97835263577057
+     ]
+    ]
+   },
+   "B_D ideal": {
+    "res(slip+mu)": [
+     [
+      30.888256977884623,
+      30.797722703282094,
+      31.0893621307831
+     ],
+     [
+      30.60550226670646,
+      30.373848931777427,
+      31.00562472214636
+     ]
+    ]
+   },
+   "B_D noise": {
+    "res(slip+mu)": [
+     [
+      33.95420287831618,
+      33.98235300371736,
+      33.881469021253494
+     ],
+     [
+      33.99933470187912,
+      33.94854505219366,
+      33.88680136717466
+     ]
+    ]
+   },
+   "B_D all_plane": {
+    "res(slip+mu)": [
+     [
+      37.911626733896455,
+      37.99363500817564,
+      37.84679930634129
+     ],
+     [
+      37.80615831438279,
+      37.92171481773603,
+      37.89097987354942
+     ]
+    ]
+   },
+   "dev_C all_real": {
+    "res(roll+mu)": [
+     [
+      59.84572128311713,
+      59.71874521813051,
+      59.83835762783963
+     ],
+     [
+      60.058627945782405,
+      59.87055188296603,
+      60.32613623563911
+     ]
+    ],
+    "res(slip+mu)": [
+     [
+      56.61638166494097,
+      56.68505413727608,
+      56.76790729813752
+     ],
+     [
+      57.024986104130576,
+      57.315034141024235,
+      56.77298632905038
+     ]
+    ]
+   }
+  },
+  "compare": {
+   "B_C all_real: slip filter minus network on rolling": [
+    {
+     "difference": -5.462958133265804,
+     "low": -6.9804978837666,
+     "high": -4.016971952909294
+    },
+    {
+     "difference": -5.640521082912268,
+     "low": -7.0997932907894095,
+     "high": -4.211760554436787
+    }
+   ],
+   "B_C all_real: network on slip minus slip filter": [
+    {
+     "difference": 0.7867656847552493,
+     "low": 0.47089363876628754,
+     "high": 1.1224085735725262
+    },
+    {
+     "difference": 0.8972653316196813,
+     "low": 0.5699398672312779,
+     "high": 1.2391227869411392
+    }
+   ],
+   "B_C ideal: network on slip minus slip filter": [
+    {
+     "difference": -0.47810472915151414,
+     "low": -0.8757387728923824,
+     "high": -0.10066227509508106
+    },
+    {
+     "difference": -1.3436469693591797,
+     "low": -1.8369504951342017,
+     "high": -0.8666469870542961
+    }
+   ],
+   "B_C noise: network on slip minus slip filter": [
+    {
+     "difference": 0.5500484421088353,
+     "low": 0.2530866493706225,
+     "high": 0.8449649013089859
+    },
+    {
+     "difference": 0.5596595618582637,
+     "low": 0.2678269379440141,
+     "high": 0.8542399624825822
+    }
+   ],
+   "B_C all_plane: network on slip minus slip filter": [
+    {
+     "difference": 1.1156083476644818,
+     "low": 0.8062906704017685,
+     "high": 1.4576757406678844
+    },
+    {
+     "difference": 1.173401383827051,
+     "low": 0.8486931950334434,
+     "high": 1.5309475244921844
+    }
+   ],
+   "B_C dropout_silent_noisy: network on slip minus slip filter": [
+    {
+     "difference": -15.311597424106601,
+     "low": -19.47454508049003,
+     "high": -11.587031212752594
+    },
+    {
+     "difference": -15.614962598197879,
+     "low": -19.785305966049116,
+     "high": -11.853748228192442
+    }
+   ],
+   "B_C dropout_silent_noisy: with the test for repeated images: network on slip minus slip filter": [
+    {
+     "difference": 0.5845621292951544,
+     "low": 0.01809114361099947,
+     "high": 1.0760093266555566
+    },
+    {
+     "difference": 0.6091625709904812,
+     "low": 0.03994350403011833,
+     "high": 1.1049090332022835
+    }
+   ],
+   "B_D all_real: network on slip minus slip filter": [
+    {
+     "difference": -2.3532549164955645,
+     "low": -2.7053014883735944,
+     "high": -2.008338168498944
+    },
+    {
+     "difference": -2.3292899162897727,
+     "low": -2.6853053591978426,
+     "high": -1.9750828668893952
+    }
+   ],
+   "B_B all_real: network on slip minus slip filter": [
+    {
+     "difference": -0.872495727897674,
+     "low": -1.3504915581179189,
+     "high": -0.45462585078150203
+    },
+    {
+     "difference": -0.855403483526881,
+     "low": -1.353169976110826,
+     "high": -0.4229232448547118
+    }
+   ],
+   "B_B ideal: network on slip minus slip filter": [
+    {
+     "difference": -1.1754058648255625,
+     "low": -1.6541693107573519,
+     "high": -0.6755956566418961
+    },
+    {
+     "difference": -1.4857898084675152,
+     "low": -2.014441987499791,
+     "high": -0.9204908730837026
+    }
+   ],
+   "B_B noise: network on slip minus slip filter": [
+    {
+     "difference": -0.473785282704715,
+     "low": -1.1716857129432188,
+     "high": 0.5676662316457802
+    },
+    {
+     "difference": -0.49733339125511516,
+     "low": -1.2117974699773968,
+     "high": 0.603032774359784
+    }
+   ],
+   "B_B all_plane: network on slip minus slip filter": [
+    {
+     "difference": -0.7160903046003171,
+     "low": -1.1124948988487595,
+     "high": -0.3117454045739765
+    },
+    {
+     "difference": -0.720254721523045,
+     "low": -1.1320808036246777,
+     "high": -0.3015919306810506
+    }
+   ],
+   "B_D ideal: network on slip minus slip filter": [
+    {
+     "difference": -2.7484290010519747,
+     "low": -3.147860828138566,
+     "high": -2.340636698764495
+    },
+    {
+     "difference": -3.006258008965197,
+     "low": -3.449926837512685,
+     "high": -2.5640042911486765
+    }
+   ],
+   "B_D noise: network on slip minus slip filter": [
+    {
+     "difference": -2.580646436285731,
+     "low": -2.939816346511633,
+     "high": -2.2347344010312713
+    },
+    {
+     "difference": -2.5642054295084984,
+     "low": -2.922124481793369,
+     "high": -2.212473919512065
+    }
+   ],
+   "B_D all_plane: network on slip minus slip filter": [
+    {
+     "difference": -2.5885536706047936,
+     "low": -2.98293092760353,
+     "high": -2.2021230893725208
+    },
+    {
+     "difference": -2.6399237011715737,
+     "low": -3.04444445018583,
+     "high": -2.2461178811616898
+    }
+   ],
+   "dev_C all_real: slip filter minus network on rolling": [
+    {
+     "difference": -3.4197027777375726,
+     "low": -7.117177402070357,
+     "high": 0.5260145598332375
+    },
+    {
+     "difference": -3.6514611947268665,
+     "low": -7.311963186466971,
+     "high": 0.27221998881168635
+    }
+   ]
+  }
+ },
+ "answers": {
+  "2026: slip minus network on rolling, few, 0.5 s": {
+   "tested": "no clear difference",
+   "corrected": "worse",
+   "same": false
+  },
+  "2026: slip minus network on rolling, many, 0.5 s": {
+   "tested": "worse",
+   "corrected": "worse",
+   "same": true
+  },
+  "2026: slip minus network on rolling, only the other event, 0.5 s": {
+   "tested": "better",
+   "corrected": "better",
+   "same": true
+  },
+  "2026: network on slip, few minus network on rolling, few, 0.5 s": {
+   "tested": "no clear difference",
+   "corrected": "no clear difference",
+   "same": true
+  },
+  "2026: network on slip, many minus network on rolling, many, 0.5 s": {
+   "tested": "better",
+   "corrected": "no clear difference",
+   "same": false
+  },
+  "2026: network on slip, few minus slip, 0.5 s": {
+   "tested": "better",
+   "corrected": "better",
+   "same": true
+  },
+  "2026: network on slip, many minus slip, 0.5 s": {
+   "tested": "better",
+   "corrected": "better",
+   "same": true
+  },
+  "2026: network on rolling, few minus rolling, 0.5 s": {
+   "tested": "better",
+   "corrected": "better",
+   "same": true
+  },
+  "2026: network on rolling, many minus rolling, 0.5 s": {
+   "tested": "better",
+   "corrected": "better",
+   "same": true
+  },
+  "2026: network on slip, few minus rolling, 0.5 s": {
+   "tested": "better",
+   "corrected": "better",
+   "same": true
+  },
+  "2026: network on slip, many minus rolling, 0.5 s": {
+   "tested": "better",
+   "corrected": "better",
+   "same": true
+  },
+  "2025: slip minus network on rolling, few, 0.5 s": {
+   "tested": "better",
+   "corrected": "better",
+   "same": true
+  },
+  "2025: slip minus network on rolling, many, 0.5 s": {
+   "tested": "no clear difference",
+   "corrected": "no clear difference",
+   "same": true
+  },
+  "2025: slip minus network on rolling, only the other event, 0.5 s": {
+   "tested": "better",
+   "corrected": "better",
+   "same": true
+  },
+  "2025: network on slip, few minus network on rolling, few, 0.5 s": {
+   "tested": "better",
+   "corrected": "better",
+   "same": true
+  },
+  "2025: network on slip, many minus network on rolling, many, 0.5 s": {
+   "tested": "better",
+   "corrected": "no clear difference",
+   "same": false
+  },
+  "2025: network on slip, few minus slip, 0.5 s": {
+   "tested": "no clear difference",
+   "corrected": "no clear difference",
+   "same": true
+  },
+  "2025: network on slip, many minus slip, 0.5 s": {
+   "tested": "better",
+   "corrected": "better",
+   "same": true
+  },
+  "2025: slip minus network on rolling, many, 1.0 s": {
+   "tested": "better",
+   "corrected": "better",
+   "same": true
+  },
+  "2025: network on rolling, few minus rolling, 0.5 s": {
+   "tested": "no clear difference",
+   "corrected": "no clear difference",
+   "same": true
+  },
+  "2025: network on rolling, many minus rolling, 0.5 s": {
+   "tested": "better",
+   "corrected": "better",
+   "same": true
+  },
+  "2025: network on slip, few minus rolling, 0.5 s": {
+   "tested": "better",
+   "corrected": "better",
+   "same": true
+  },
+  "2025: network on slip, many minus rolling, 0.5 s": {
+   "tested": "better",
+   "corrected": "better",
+   "same": true
+  },
+  "B_C all_real: slip filter minus network on rolling": {
+   "tested": "better",
+   "corrected": "better",
+   "same": true
+  },
+  "B_C all_real: network on slip minus slip filter": {
+   "tested": true,
+   "corrected": true,
+   "same": true
+  },
+  "B_C ideal: network on slip minus slip filter": {
+   "tested": true,
+   "corrected": true,
+   "same": true
+  },
+  "B_C noise: network on slip minus slip filter": {
+   "tested": true,
+   "corrected": true,
+   "same": true
+  },
+  "B_C all_plane: network on slip minus slip filter": {
+   "tested": true,
+   "corrected": true,
+   "same": true
+  },
+  "B_C dropout_silent_noisy: network on slip minus slip filter": {
+   "tested": "better",
+   "corrected": "better",
+   "same": true
+  },
+  "B_C dropout_silent_noisy: with the test for repeated images: network on slip minus slip filter": {
+   "tested": true,
+   "corrected": true,
+   "same": true
+  },
+  "B_D all_real: network on slip minus slip filter": {
+   "tested": true,
+   "corrected": true,
+   "same": true
+  },
+  "B_B all_real: network on slip minus slip filter": {
+   "tested": true,
+   "corrected": true,
+   "same": true
+  },
+  "B_B ideal: network on slip minus slip filter": {
+   "tested": true,
+   "corrected": true,
+   "same": true
+  },
+  "B_B noise: network on slip minus slip filter": {
+   "tested": true,
+   "corrected": true,
+   "same": true
+  },
+  "B_B all_plane: network on slip minus slip filter": {
+   "tested": true,
+   "corrected": true,
+   "same": true
+  },
+  "B_D ideal: network on slip minus slip filter": {
+   "tested": true,
+   "corrected": true,
+   "same": true
+  },
+  "B_D noise: network on slip minus slip filter": {
+   "tested": true,
+   "corrected": true,
+   "same": true
+  },
+  "B_D all_plane: network on slip minus slip filter": {
+   "tested": true,
+   "corrected": true,
+   "same": true
+  },
+  "dev_C all_real: slip filter minus network on rolling": {
+   "tested": "no clear difference",
+   "corrected": "no clear difference",
+   "same": true
+  }
+ },
+ "changed": [
+  "2026: slip minus network on rolling, few, 0.5 s",
+  "2026: network on slip, many minus network on rolling, many, 0.5 s",
+  "2025: network on slip, many minus network on rolling, many, 0.5 s"
+ ]
+}
