@@ -1,0 +1,10 @@
+text of section 4 with the limit against the programs, error 0.5 s ahead of every real hit
+2026 slip    filter, text  74.65 mm, corrected programs  74.65 mm; per hit: median 0.0002, largest   0.025 mm; more than 0.03 mm at 0 of 242 hits
+2026 slip    filter, text  74.65 mm, tested    programs  74.66 mm; per hit: median 0.0002, largest   6.668 mm; more than 0.03 mm at 11 of 242 hits
+2026 rolling filter, text  83.62 mm, corrected programs  83.62 mm; per hit: median 0.0000, largest   0.000 mm; more than 0.03 mm at 0 of 242 hits
+2026 rolling filter, text  83.62 mm, tested    programs  84.09 mm; per hit: median 0.0000, largest  89.864 mm; more than 0.03 mm at 13 of 242 hits
+2025 slip    filter, text  65.21 mm, corrected programs  65.21 mm; per hit: median 0.0000, largest   0.002 mm; more than 0.03 mm at 0 of 281 hits
+2025 slip    filter, text  65.21 mm, tested    programs  65.26 mm; per hit: median 0.0000, largest   6.471 mm; more than 0.03 mm at 6 of 281 hits
+2025 rolling filter, text  93.86 mm, corrected programs  93.86 mm; per hit: median 0.0000, largest   0.000 mm; more than 0.03 mm at 0 of 281 hits
+2025 rolling filter, text  93.86 mm, tested    programs  94.05 mm; per hit: median 0.0000, largest  12.199 mm; more than 0.03 mm at 9 of 281 hits
+ALL 523 HITS, both filters: largest difference to the corrected programs 0.025 mm, to the tested programs 89.9 mm
