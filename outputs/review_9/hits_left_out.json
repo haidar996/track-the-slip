@@ -1,0 +1,12 @@
+{
+ "left_out": 61,
+ "brake": 56,
+ "faster": 5,
+ "matches": 14,
+ "matches_brake": 13,
+ "test_balls": 43,
+ "test_matches": 13,
+ "test_balls_fit_in": true,
+ "hits": 242,
+ "smallest_angle_to_the_wall": 14.414495608871471
+}
