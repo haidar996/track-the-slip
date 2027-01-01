@@ -19,6 +19,8 @@ What must be said with it:
 - The balls turn 9.6 mm behind the place that follows from the field size (2026: 12 mm before it). The rule for this was fixed before the test.
 - Same league, same kind of ball and wall as in 2026. "Another event and floor", not "any floor".
 
+**Note of 2027-01-01: the fifth test and Holm's correction.** The locked program corrects for the tests that are carried out, here four. In the final test in simulation, the test that was not run stayed in the correction with p = 1. If the missing fifth test is counted in the same way here, test 1 (extended against ours) has p = 0.058 instead of 0.029 and is not confirmed. Tests 2, 3 and 4 stay confirmed (6.1e-37, 1.2e-43 and 0.0039). The paper says this next to the result.
+
 ## Afterwards: where does the gain come from? (analysis, no test)
 
 `experiments/real_ball_2025/memory25.py`, `logs/real_ball_2025_memory.log`. A slip filter that forgets the spin at every bounce, learned on the same 40 hits, has 87.5 mm (rolling 94.0, ours 65.3).

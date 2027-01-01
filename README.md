@@ -94,7 +94,7 @@ Then we also repeated the two catching tests and the networks on top of a filter
 | `arena_sim.py`, `sim_c.py`, `sensing/`, `scenes/`, `dataset.py` | simulators and camera |
 | `experiments/step_*.py` | learning, final test and analyses in simulation |
 | `experiments/real_ball/`, `experiments/real_ball_2025/` | reading the logs, learning, tests and networks on real balls |
-| `experiments/limits_2026-12-25/` | extended filter and the test on sliding balls |
+| `experiments/limits_2026-12-25/` | extended filter. Its comparison on 43 balls that still slide before the wall (`docs/sliding_test_results.md`) is an analysis: the rules were fixed before the run, but the matches were already known |
 | `experiments/review_2026-12-25/`, `_12-26/`, `_12-27/` | analyses after the tests: filters that forget the spin or use a constant slip, hops, uncertainty, worse camera, other kinds of filters |
 | `experiments/review_paper_2026-12-27/` | checks of the paper: both filters written again from its text alone (`from_the_paper.py`), hits that the selection leaves out, learned inertia, GRU for one camera |
 | `experiments/review_6_2026-12-28/` | review of all results: headline numbers calculated again with other programs, time of the gain, angle of the hit, clock of the camera |
@@ -102,7 +102,7 @@ Then we also repeated the two catching tests and the networks on top of a filter
 | `experiments/review_7_2026-12-29/` | comparison with the closest idea (path fit) and with a learned uncertainty for the place of the wall; a second program that checks it |
 | `experiments/all_methods_2026-12-29/` | all methods side by side on the same real hits |
 | `experiments/slip_sweep_2026-12-29/` | filter with the slip fixed at 12 values |
-| `experiments/crossing_time_2026-12-30/`, `experiments/corrected_programs_2026-12-30/` | the known error in the filter programs, and all comparisons again with corrected programs |
+| `experiments/crossing_time_2026-12-30/`, `experiments/corrected_programs_2026-12-30/` | the known error in the filter programs, and all comparisons again with corrected programs; `all_methods_corrected.py` puts all methods with corrected programs side by side |
 | `experiments/review_8_2026-12-30/` | headline numbers calculated again from the stored errors (`headline_numbers.py`, runs from this repository alone); do golf balls slide like solid balls after a wall (`floor_factor.py`), and the league's calibration for kicked balls (`league_calibration.py`): these two need the wall hits that the programs read from the match logs |
 | `experiments/review_9_2026-12-31/` | does a real ball slide after a wall, answered without any filter at both events (`motion_law_both_events.py`); the hits that the selection leaves out; the text of the paper against the corrected programs |
 | `experiments/corrected_catching_2026-12-31/` | both catching tests and the networks on top of a filter again with corrected programs. `from_single_runs.py` (catching) and `networks.py table` (networks) calculate all comparisons again from this repository alone; the catching runs also need the planner |

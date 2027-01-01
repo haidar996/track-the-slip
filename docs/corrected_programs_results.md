@@ -5,6 +5,7 @@ Rules: `corrected_programs_design.md` (written before the first run, checksum `8
 This is an analysis on known data. The locked tests stay as they were evaluated.
 
 ## Answer
+- **Added on 2027-01-01:** all twelve methods side by side with corrected programs, the twin of the table in the paper: `experiments/corrected_programs_2026-12-30/all_methods_corrected.py` -> `outputs/corrected_programs/all_methods.json`. No difference to the rolling filter changes its answer.
 - **33 comparisons, repeated 58 times with corrected programs (once with the published constants, 25 of them also with constants learned again): no answer changes.**
 - Corrected programs, published constants: the 330 means of the final test (11 filters, 6 pairs of simulators, 5 cameras) change by at most 0.14 mm, the 25 means of the constant-slip test by at most 0.08 mm, the means on the real balls by at most 0.5 mm.
 - Constants learned again: the means change by at most 0.7 mm (real balls: at most 0.64 mm, IMM 2026; simulation: at most 0.66 mm, constant slip on B).

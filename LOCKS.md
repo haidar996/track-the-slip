@@ -15,6 +15,9 @@ original commits. The dates are those of our own computer, not of a public regis
 | `3bf6915c9c1dba22b84f96a9e468cc945e1fb44f` | 2026-12-26 13:09:20 +0300 | Rules and program of the test on sliding balls, before the extended filter was run on them; email to the league with RoboCup 2025 |
 | `0d1466097f7aa618854cb9919e8ad34e8eafcdc3` | 2026-12-26 14:03:16 +0300 | Larger catch test locked: rules, program and rehearsal; no launch of the test exists yet |
 
+The comparison on sliding balls (`3bf6915`) is not a locked test in the sense of the paper: its rules are older than the run, but
+the matches were already known. The paper calls it an analysis.
+
 Checksum lists: `docs/protocol_v2_files.txt` (final test in simulation), `docs/real_ball_test_files.txt` (RoboCup 2026),
 `docs/real_ball_2025_files.txt` (RoboCup 2025), `docs/catch_mppi_lock.json` and `docs/catch_test_2_files.json` (catching).
 Some files in these lists are not in this repository: see "What is not here" in `README.md`.

@@ -12,3 +12,5 @@ What must be said with it:
 - The filter of the paper alone has no lead on these balls: 138.7 -> 134.0, -4.7 [-9.5, +2.8] (no test).
 - 1.0 s ahead the extended filter is not better than rolling + hop (258.3 against 247.9, no test).
 - An error of 114 mm is still large. Same event as the learning hits.
+
+**Note of 2027-01-01, after an outside review of the paper.** The word "confirmed" in the table follows the rules of this comparison. The paper now uses it only for locked tests on new data. Here the rules were fixed before the run, but the matches, the errors of two of the filters on these balls and the result on 2025 were already known. The paper therefore calls this comparison an analysis after the tests: both differences meet the decision rule, but this does not confirm them. The numbers are unchanged. With the public programs, a new event can test it.
